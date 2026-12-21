@@ -1,10 +1,10 @@
 ---
 title: Core concepts
-description: Organizations, workspaces, sites, prompts, agents and credits — and how they relate.
+description: Organizations, workspaces, sites, prompts, runs, agents and credits — and how they relate.
 icon: diagram-project
 ---
 
-Six ideas explain almost everything in Botric.
+Seven ideas explain almost everything in Botric.
 
 ## Organization
 
@@ -19,7 +19,7 @@ One brand, one website. A workspace holds its own brand profile, audits, prompts
 Workspace URLs look like `/w/<workspaceId>/…`. Switching workspaces changes every page in the sidebar.
 
 <Note>
-  Creating a workspace costs credits, because it kicks off a Site Audit and a GEO run. See [How credits work](/reference/credits).
+  Creating a workspace costs credits, because it kicks off a Site Audit and a GEO run. See [How credits work](/reference/credits#workspace-creation).
 </Note>
 
 ## Site
@@ -37,10 +37,10 @@ The questions Botric asks the AI platforms on your behalf. There are two kinds:
 
 | Type | Who manages it | Behaviour |
 | --- | --- | --- |
-| **Tracked prompts** | Generated and refilled by Botric | The set refills to your plan's cap on every run |
-| **Add-on prompts** | You add them | Fixed slots per site; a paid-plan extra |
+| **Tracked prompts** | Generated and refilled by Botric | The set refills to your site's tracked cap on every run |
+| **Fixed prompts** | You add them | Fixed slots per site on paid plans (the plans table calls them add-on prompts) |
 
-Every GEO run bills for the full tracked cap plus your add-on prompts — not just the prompts currently visible.
+Every GEO run bills for the full tracked cap plus your fixed prompts — not just the prompts currently visible.
 
 <Card title="Prompt Research" icon="telescope" href="/discoverability/prompt-research">
   Test a prompt before you commit a tracked slot to it.
@@ -70,10 +70,10 @@ Botric's agents are the things that do work for you:
 
 Runs cost credits. Your balance has two parts:
 
-- **Plan credits** — granted each billing cycle, reset when the cycle rolls over.
+- **Plan credits** — on paid plans, granted each billing cycle and reset when the cycle rolls over. On Free they're a one-time grant.
 - **Add-on credits** — bought as packs; they don't expire with the cycle.
 
-Add-on credits are consumed after plan credits. When a run would exceed your balance, Botric blocks it and offers to top up.
+Plan credits are used first, then add-on packs, oldest first. When a run would exceed your balance, Botric blocks it and offers to buy add-on credits (on an active paid plan) or to upgrade.
 
 <Card title="Credits reference" icon="coins" href="/reference/credits">
   Per-feature costs and how the balance is spent.
@@ -91,3 +91,14 @@ Organization  ──  plan, credits, invoices, team
          ├── Knowledge sources ── Chat agents ── Conversations
          └── Content Brain ── Topics ── Blogs / Page fixes
 ```
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="Quickstart" icon="rocket" href="/getting-started/quickstart">
+    From sign-up to your first AI visibility report.
+  </Card>
+  <Card title="How credits work" icon="coins" href="/reference/credits">
+    What every run costs and where the balance comes from.
+  </Card>
+</CardGroup>

@@ -4,38 +4,54 @@ description: How often AI engines name and cite your brand — the GEO score, an
 icon: sparkles
 ---
 
-AI Visibility runs your tracked prompts across the AI platforms on your plan, reads every answer, and scores how your brand shows up. It's the core report in Botric.
+AI Visibility runs your tracked prompts across the AI platforms on your plan, reads every answer, and scores how your brand shows up. It's the core report in Botric. Open **AI Visibility (GEO)** under **Visibility** in the sidebar.
 
-{/* IMAGE: AI Visibility overview, hero score */}
+<Frame>
+  <img src="/images/visibility/ai-visibility-overview.jpg" alt="AI Visibility Overview with the score gauge, per-platform scores and this scan's mentions and citations" />
+</Frame>
 
 ## Running an analysis
 
-**Run Analysis** starts a scan. The button shows the credit cost before you commit — a run bills for your plan's full tracked-prompt cap plus any add-on prompts, because the tracked set is refilled to the cap on every run.
+**Run Analysis** starts a scan. Hover over it to see the credit cost. A run bills your full tracked-prompt cap plus your fixed prompts, because Botric refills the tracked set to the cap on every run. See [the GEO billing rule](/reference/credits#the-geo-billing-rule).
 
-While it runs, a progress banner reports the stage:
+While it runs, a progress banner steps through ten stages:
 
 | Stage | What's happening |
 | --- | --- |
-| Identifying questions your customers ask AI | Intent generation |
-| Clustering what your market asks about | Grouping topics |
-| Looking up who else sells what you sell | Finding competitors |
-| Querying your plan's AI engines | Running prompts |
-| Pulling competitor names from AI responses | Identifying competitors in answers |
-| Indexing pages and mapping your content | Content coverage |
-| Mapping every mention back to source domains | Citations |
-| Scoring tone for each mention | Sentiment analysis |
-| Computing share-of-voice across LLMs | Benchmarking |
-| Compiling the final report | Finalising |
+| Reading website | Indexing pages and mapping your content |
+| Finding rivals | Looking up who else sells what you sell |
+| Topics | Clustering what your market asks about |
+| Buyer questions | Identifying questions your customers ask AI |
+| LLM prompts | Querying your plan's AI engines |
+| Citations | Mapping every mention back to source domains |
+| Competitors | Pulling competitor names from AI responses |
+| Sentiment | Scoring tone for each mention |
+| Competitive analysis | Computing share-of-voice across LLMs |
+| Report | Compiling the final report |
 
-The top bar shows **Scanning…**, then **Scan Complete**. If a run fails, the page explains why and offers **Retry Analysis**.
+Some stages run at the same time, so the banner can show more than one at once. The top bar shows **Scanning…**, then **Scan Complete**. If a run fails, the page shows **Analysis failed** with the reason, and a **Retry Analysis** button.
 
 ## AI platforms
 
-Depending on your plan, prompts are run across ChatGPT, Gemini, Claude, Perplexity, Copilot, Grok, DeepSeek, Meta AI, Mistral, Poe and Google's AI Overview. Results are broken out per platform throughout the report.
+Botric runs your prompts on up to five AI platforms. Your plan sets which ones:
+
+| Plan | Platforms |
+| --- | --- |
+| Free | ChatGPT |
+| Bit | ChatGPT, AI Overview |
+| Byte | ChatGPT, AI Overview, Perplexity |
+| Infinity | All five: ChatGPT, AI Overview, Perplexity, Claude, Gemini |
+
+**AI Overview** means Google AI Overviews. Results are broken out per platform throughout the report. See [Plans](/account/plans).
 
 ## The GEO score
 
-Your headline number, 0–100, on a gauge.
+Your headline number, 0–100, on a gauge in the **AI Visibility** card. It combines two parts:
+
+- **Visibility** (up to 80 points): how often and how well AI answers recommend you. An answer that recommends you and links to you earns the most.
+- **Reach** (up to 20 points): the share of engines and topics that recommended you at least once.
+
+Select the help icon next to the card title to open **How your GEO score works**.
 
 | Score | Band | What it means |
 | --- | --- | --- |
@@ -44,64 +60,66 @@ Your headline number, 0–100, on a gauge.
 | 70–79 | **Fair** | Needs attention. Targeted content improvements lift mention frequency. |
 | 0–69 | **Needs improvement** | AI platforms rarely surface you. Work the action plan. |
 
-Under the score: the date of the last scan, how many prompts were tested and across how many platforms.
+Above the card you see the date of the last scan, how many prompts were tested and across how many platforms. Under the gauge is the change since your previous scan. Beside it, **AI platforms** gives each engine's mentions and score. **This scan** gives the raw counts: **AI Mentions**, **Citations**, **AI Mention Rate**, **Sentiment** and, once it's ready, **Content Coverage**.
+
+<Note>
+  The [Prompts](/discoverability/ai-visibility/prompts) page shows the same number as a **Visibility Score**, on five levels from **Unseen** to **Authority**.
+</Note>
 
 ## Tabs
 
 | Tab | Contents |
 | --- | --- |
-| **Overview** | Score, history, competitor charts, citations, priority cards |
-| **Prompts** | Every prompt and how each platform answered it — see [Prompts](/discoverability/ai-visibility/prompts) |
-| **Content Gaps** | Prompts where you lose — see [Content gaps](/discoverability/ai-visibility/content-gaps) |
-| **Recommendations** | Ranked fixes — see [Recommendations & actions](/discoverability/ai-visibility/recommendations) |
-| **Actions** | The prioritised action plan |
+| **Overview** | Score, brand perception, top prompts, fixes, competitor charts and report history |
+| **Recommendations** | What to change, with impact and effort — see [Recommendations & actions](/discoverability/ai-visibility/recommendations) |
+| **Actions** | Expected impact, top priorities and implementation phases — see [Recommendations & actions](/discoverability/ai-visibility/recommendations#actions) |
+
+Prompts, citations and competitors each have their own page under **Visibility** in the sidebar: [Prompts](/discoverability/ai-visibility/prompts), [Citations](/discoverability/citations) and [Competitors](/discoverability/competitors). Content gaps no longer have a tab. See [Content gaps](/discoverability/ai-visibility/content-gaps) for where they show now.
 
 ## What's on the Overview tab
 
-<AccordionGroup>
-  <Accordion title="Brand perception">
-    Whether the models describe your brand the way you actually position it. Visibility tells you if they mention you; perception tells you whether what they say is *right*.
+From top to bottom. The competitor charts average over the scans you pick in the top bar's scan window (**Latest scan**, **Last 4 scans** or **Last 8 scans**). The score always shows the scan on screen.
 
-    - How every engine describes your brand, best understanding first — open a card for the full answer.
-    - Where the models diverge from your [brand profile](/workspace/brand-profile).
-    - Statements that are wrong or missing, ranked by how much they cost your positioning score.
+<AccordionGroup>
+  <Accordion title="Fastest path to a better score">
+    A banner with the number of high-impact fixes, the content opportunities they may unlock, and the estimated GEO points you could gain. **See Recommendations** opens the Recommendations tab, and **View Priority Fixes** opens Actions. It only appears when the report finds a measurable gain.
   </Accordion>
-  <Accordion title="Score history">
-    Your GEO score across every run, so you can tie movements to the work you shipped.
+  <Accordion title="AI Visibility">
+    The score card described in [The GEO score](#the-geo-score).
   </Accordion>
-  <Accordion title="Prompt and mention summary">
-    Prompts tested, AI mentions, mention rate, intents analysed and per-platform statistics.
+  <Accordion title="Brand Perception">
+    Whether the models describe your brand the way you actually position it. Visibility tells you whether they mention you; perception tells you whether what they say is right.
+
+    - **Positioning clarity**: the share of checks the engines got right, scored against your [brand profile](/workspace/brand-profile).
+    - One summary per engine, best understanding first. Select **See details** for the full answer.
+    - **What each AI gets right about you**: each fact from your profile, with a check or a cross per engine.
   </Accordion>
-  <Accordion title="Priority fixes and critical gaps">
-    The highest-impact recommendations and the most damaging gaps, each with a link to the full tab.
+  <Accordion title="Top AI Prompts Mentioning You">
+    Up to five prompts where you were named or cited, best result first. Select a row to read the answers, or **View All** to open [Prompts](/discoverability/ai-visibility/prompts).
   </Accordion>
-  <Accordion title="Top competitors">
-    Your GEO score and mentions against your benchmarked competitors, per platform.
+  <Accordion title="Fixes">
+    Two groups: **Brand accuracy** (what the models get wrong or leave out about you) and **GEO visibility** (what would lift how often AI engines surface you). **View all fixes** opens the Recommendations tab.
   </Accordion>
-  <Accordion title="Competitor heatmap">
-    You and each competitor scored on every platform in one grid — it makes platform-specific weaknesses obvious.
+  <Accordion title="Competitive Landscape">
+    Your GEO score and mentions against your competitors, per platform, with a link to [Competitors](/discoverability/competitors).
   </Accordion>
-  <Accordion title="Top cited sources and citation domains">
-    Which URLs and domains the answers pulled from, including YouTube and Reddit citations, with a link into [Citations](/discoverability/citations).
+  <Accordion title="Where You Rank vs Competitors">
+    You and each competitor scored on every platform in one grid. It makes platform-specific weaknesses obvious.
   </Accordion>
-  <Accordion title="Report history">
-    Your three most recent runs, with a link to the full history in [Reports](/workspace/reports).
+  <Accordion title="Report History">
+    Your three most recent runs. Select **View** to open an older run on this tab, or follow the link at the bottom to the full history in [Reports](/workspace/reports).
   </Accordion>
 </AccordionGroup>
 
 ## Banners you may see
 
-- **Stale prompts** — you've saved prompts that the latest completed report doesn't reflect yet. Re-run to include them.
-- **Site Audit** — a nudge to run or review the technical audit, since crawlability limits citability.
-- **Fast path** — a shortcut straight to your content gaps or priority fixes when the report finds something urgent.
+- **New prompts aren't in this report yet**: you've saved prompts the latest report doesn't include. They join your next full analysis. To see results sooner, test them in [Prompt Research](/discoverability/prompt-research).
+- **Your AI Visibility is low partly because of fixable site issues**: your latest [Site Audit](/search/site-audit) has critical or high-priority issues that may stop AI assistants crawling your content. **See Site Audit** opens it.
+- **You're viewing an older report**: shown when you open a past run from Report History. **View latest report** takes you back.
 
-## Prompt Explorer
+## Managing your prompts
 
-**Prompt Explorer** opens the tracked prompt set for the site: which prompts are being run, which slots are add-ons, and which are managed by Botric. The badge shows tracked plus add-on prompts.
-
-<Card title="Prompt Research" icon="telescope" href="/discoverability/prompt-research">
-  Test candidate prompts before spending a tracked slot on them.
-</Card>
+**Prompt Explorer**, where you add, lock and remove the prompts each run uses, is on the [Prompts](/discoverability/ai-visibility/prompts) page. To try a prompt before you track it, use [Prompt Research](/discoverability/prompt-research).
 
 ## Next steps
 
@@ -109,7 +127,7 @@ Under the score: the date of the last scan, how many prompts were tested and acr
   <Card title="Prompts" icon="messages" href="/discoverability/ai-visibility/prompts">
     Read the actual answers, platform by platform.
   </Card>
-  <Card title="Content gaps" icon="puzzle-piece" href="/discoverability/ai-visibility/content-gaps">
-    Where a competitor gets cited and you don't.
+  <Card title="Recommendations & actions" icon="list-check" href="/discoverability/ai-visibility/recommendations">
+    Turn the report into a ranked plan.
   </Card>
 </CardGroup>

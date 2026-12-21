@@ -1,51 +1,61 @@
 ---
 title: Credits
-description: Your balance, what each feature costs, and how to top up.
+description: Settings → Credits — your credit balance, add-on packs and credit history.
 icon: coins
 ---
 
-Credits are the currency for every run Botric does on your behalf. **Settings → Credits** shows your balance, your history and the cost of each feature.
+Credits are the currency for every run Botric does on your behalf. **Settings → Credits** shows your balance, the main feature costs, the add-on packs you can buy, and your credit history. For what every action costs and how charges work, see [How credits work](/reference/credits).
 
-Your balance is also always visible as the **credit pill** in the top bar — amber when it's running low, red when it's nearly out.
+Your balance is also always visible as the **credit pill** in the top bar. It turns amber below 50 credits and red at zero. Selecting it opens this page.
 
-{/* IMAGE: Credits page */}
+<Frame>
+  <img src="/images/account/credits.jpg" alt="Credits page with credit balance, feature costs and add-on credit packs" />
+</Frame>
 
-## Where credits come from
+## Your balance
+
+The **Credit balance** card shows three numbers:
+
+| Number | What it is |
+| --- | --- |
+| **Available credits** | Plan credits remaining plus every add-on pack's remaining balance. Below it: how many plan credits you've used this cycle |
+| **Plan credits** | Your plan's grant for this cycle |
+| **Addon credits** | What's left in your add-on packs, and how many packs are active |
 
 <CardGroup cols={2}>
   <Card title="Plan credits" icon="repeat">
-    Granted at the start of each billing cycle and reset when the cycle rolls over. Unused plan credits don't carry forward.
+    On paid plans, granted at the start of each billing cycle and reset when the cycle rolls over. Unused plan credits don't carry forward. On Free, they're a one-time grant of 800.
   </Card>
   <Card title="Add-on credits" icon="cart-shopping">
     Bought as packs. They don't expire with the billing cycle, and each purchase is tracked separately.
   </Card>
 </CardGroup>
 
-Your **total available** is plan credits remaining plus every add-on pack's remaining balance. Plan credits are spent first, so a cycle reset never wastes credits you paid extra for.
+Plan credits are used first, then add-on packs, oldest first. So a cycle reset never wastes credits you paid extra for.
 
 ## Feature costs
 
-| Feature | Charged |
-| --- | --- |
-| **Site Audit** | Per run |
-| **GEO Agent** | Per prompt |
-| **Chat Agent** | Per 200 messages |
-| **Topic discovery** | 20 credits per run |
-| **Blog generation** | 200 credits per blog |
-| **Prompt Research** | 20 credits per prompt, up to 10 per run |
-| **Creating a workspace** | The combined Site Audit and GEO cost of its first runs |
+The **Feature costs** card shows the current price of the three main features:
 
-Current per-unit prices are shown on the Credits page under **Feature costs**, and on the relevant action button before you commit.
+| Feature | Cost |
+| --- | --- |
+| **Site Audit** | 100 credits per run |
+| **GEO Agent** | 20 credits per prompt |
+| **Chat Agent** | 100 credits per 200 messages |
+
+Other features, such as Page Agent (200 credits per page), show their cost on the action before you commit.
 
 <Warning>
-  A GEO run bills your plan's **full tracked-prompt cap plus your add-on prompts** — not just the prompts you can currently see. Botric refills the tracked set to the cap on every run.
+  A GEO run bills your site's **full tracked-prompt cap plus your fixed prompts**, not just the prompts you can see. See [the GEO billing rule](/reference/credits#the-geo-billing-rule).
 </Warning>
 
-## Transaction history
+For every action's cost, see [What costs what](/reference/credits#what-costs-what).
 
-Every movement, filterable by type:
+## Credit history
 
-| Type | Meaning |
+**History** lists every credit movement in your organization. Filter it by type:
+
+| Filter | Meaning |
 | --- | --- |
 | **Usage** | Credits spent on a run |
 | **Refunds** | Credits returned when a run failed |
@@ -54,29 +64,41 @@ Every movement, filterable by type:
 | **Plan resets** | The cycle rollover |
 | **Plan expiry** | Credits removed when a plan ended |
 
-Each entry shows the feature, the amount, and the balance before and after.
+Each entry shows the **Activity**, **Amount**, **Source**, **Status** (**Consumed** or **Refunded**), the **Balance** after it, and the **Date**.
 
 <Note>
-  Failed runs are refunded automatically. A failed blog generation, for example, appears as **Failed · refunded**.
+  Failed runs are refunded automatically. The refund appears as its own line (for example *Site Audit refund*), and the original charge is marked **Refunded**.
 </Note>
-
-## Running out
-
-When a run would exceed your balance, Botric blocks it before it starts and opens a dialog showing what's required, what's available and the shortfall — broken down by the parts of the run. From there you can buy a pack or upgrade your plan.
 
 ## Buying add-on credits
 
-Choose a pack from the credit catalogue and confirm the purchase. Credits are added to your balance and the receipt appears under [Invoices](/account/invoices).
+Under **Buy credits**, choose **Buy** on a pack and confirm. Packs are one-time purchases that stack on top of your plan credits.
+
+| Pack | Price |
+| --- | --- |
+| 1,000 credits | $10 |
+| 2,000 credits | $20 |
+| 10,000 credits | $100 |
+
+Credits are added to your balance, and the purchase appears under [Invoices](/account/invoices). If your bank needs extra approval, the payment opens in a new tab.
+
+<Note>
+  Add-on packs need an active paid plan. You can't buy them on Free, during a trial, or when your subscription is cancelled, expired or payment due.
+</Note>
 
 <Tip>
-  If you're consistently topping up every month, the plan with a bigger credit grant is almost always cheaper than repeated packs. Compare on [Plans](/account/plans).
+  Packs cost about the same per credit as plan credits. If you top up every month, compare [Plans](/account/plans): a higher plan also raises your limits.
 </Tip>
+
+## Running out
+
+When a run would exceed your balance, Botric blocks it before it starts and offers to buy add-on credits or upgrade. See [When you run out](/reference/credits#when-you-run-out).
 
 ## Next steps
 
 <CardGroup cols={2}>
-  <Card title="Credits reference" icon="calculator" href="/reference/credits">
-    Worked examples of what a run costs.
+  <Card title="How credits work" icon="calculator" href="/reference/credits">
+    What every action costs, with worked examples.
   </Card>
   <Card title="Plans" icon="credit-card" href="/account/plans">
     Credit grants by tier.

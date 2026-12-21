@@ -1,0 +1,114 @@
+---
+title: API & MCP
+description: Create read-only API keys and connect Botric to Claude Code, Cursor, Claude Desktop or your own scripts through MCP or the REST API.
+icon: key
+---
+
+**Settings → API & MCP** (Beta) lets you read your Botric data from other tools. You can ask an AI assistant about it over MCP, or call the REST API from scripts and dashboards. Open it from the user menu at the bottom of the sidebar, or from the Settings sidebar.
+
+<Frame>
+  <img src="/images/account/api.jpg" alt="API & MCP page with an API key and the Connect options for Claude Code, Cursor, Claude Desktop and REST" />
+</Frame>
+
+<Info>
+  **Plan:** MCP & API access is included on Byte and Infinity. On other plans the page shows what you'd get and an **Upgrade to Byte** button. See [Plans](/account/plans).
+</Info>
+
+## What a key can read
+
+Every key is **read-only**. It can't change anything in Botric. A key can read:
+
+| Area | What you get |
+| --- | --- |
+| **AI Visibility** | Scores, prompts, run-over-run changes, citations and competitors |
+| **Site Audit** | Scores, issues, page reports and suggested fixes |
+| **Traffic** | AI assistant referrals, Google Analytics and Search Console |
+| **Chat agent** | Conversations, leads, tickets and bookings |
+
+## Creating a key
+
+<Steps>
+  <Step title="Choose Create key">
+    If you have no keys yet, the button reads **Create API key**. If you don't see it, ask your organization's owner to create a key for you.
+  </Step>
+  <Step title="Name the key">
+    Name it after where you'll use it — for example *Claude Code* or *Looker Studio* — so it's easy to find and revoke later. Names can be up to 64 characters.
+  </Step>
+  <Step title="Choose its access">
+    **All workspaces** lets the key read every workspace in your organization. Pick a single workspace to stop the key reading any other.
+  </Step>
+  <Step title="Copy the key">
+    Choose **Create key**, then **Copy**. The full key is shown once. After you choose **Done** you can't see it again.
+  </Step>
+</Steps>
+
+<Warning>
+  Treat a key like a password. Store it in a password manager or your server's environment, never in front-end code or a shared document. If a key is lost or leaked, revoke it and create a new one.
+</Warning>
+
+## Your keys
+
+The **API keys** table lists every key with its **Name**, a shortened **Key**, its **Access** (*All workspaces* or one workspace), when it was **Created** and when it was **Last used**.
+
+To revoke a key, use the bin icon on its row and confirm **Revoke key**. Anything using that key stops working on its next request. You can't undo this.
+
+<Note>
+  If your plan stops including API access, your keys are paused rather than deleted. They work again as soon as you upgrade.
+</Note>
+
+## Connecting a tool
+
+The **Connect** section has a ready-made setup for each tool:
+
+| Option | Connects over | Use it to |
+| --- | --- | --- |
+| **Claude Code** | MCP | Add Botric as an MCP server from your terminal |
+| **Cursor** | MCP | Connect the MCP server in Cursor's settings |
+| **Claude Desktop** | MCP | Use Botric from the Claude desktop app (needs Node.js) |
+| **REST API** | HTTP | Read your data from scripts and dashboards |
+
+<Steps>
+  <Step title="Pick your tool">
+    Select it in the **Connect** section.
+  </Step>
+  <Step title="Paste your key">
+    Paste your key into the box at step 1. The command or config below fills it in for you. The key stays in that browser tab and is never sent or saved.
+  </Step>
+  <Step title="Copy the command or config">
+    Copy the snippet exactly as the page shows it and run it, or add it to the file the page names.
+  </Step>
+  <Step title="Restart the tool">
+    Follow the page's last step. For example, start a new Claude Code session and run `/mcp` to check that **botric** is connected.
+  </Step>
+</Steps>
+
+For Claude Code, the command looks like this:
+
+```bash
+claude mcp add --transport http botric <API host>/mcp --header "Authorization: Bearer YOUR_API_KEY"
+```
+
+<Note>
+  `<API host>` stands in for the Botric API address, and `YOUR_API_KEY` for your key. Always copy the exact command from the **Connect** section. It already has the right address for your account, and your key if you pasted it.
+</Note>
+
+Once you're connected, just ask — for example *"How did our AI visibility change since the last run?"* or *"Which Site Audit issues should we fix first?"* If you use other tools with similar names, mention Botric in your question.
+
+### REST API
+
+Every REST endpoint is a `GET` request, limited to the workspaces the key can see. Responses are JSON, and lists are paged. Choose **API reference** in the **Connect** section to browse every endpoint.
+
+## Usage
+
+The **Usage** card shows API and MCP requests across all your keys: the last 30 days, today and your busiest day. Each key can make up to 120 requests a minute.
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="Plans" icon="credit-card" href="/account/plans">
+    Which plans include MCP & API access.
+  </Card>
+  <Card title="Manage admins" icon="users" href="/account/manage-admins">
+    Your organization's team.
+  </Card>
+</CardGroup>

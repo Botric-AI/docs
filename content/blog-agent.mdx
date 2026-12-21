@@ -1,89 +1,119 @@
 ---
 title: Blog Agent
-description: Discover topics from your visibility gaps and generate blog posts built to be cited by AI engines.
+description: Find blog ideas from your search and AI visibility data, write posts built to be cited by AI engines, and track them once they're live.
 icon: pen-nib
 ---
 
-Blog Agent is the writing half of the Content Agent. It works from your [Content Brain](/content/content-brain), so topics come from your actual gaps rather than from a generic keyword tool.
+Blog Agent is the writing half of the Content Agent. [Page Agent](/content/page-agent) is the other half. It works from your [Content Brain](/content/content-brain), so ideas come from your own search and AI visibility data rather than from a generic keyword tool. The first time you open Blog Agent, you build the Brain.
 
-{/* IMAGE: Content Studio, Discover tab */}
+<Frame>
+  <img src="/images/content/blog-agent-ideas.jpg" alt="Blog Agent Ideas tab listing topics with opportunity score and search volume" />
+</Frame>
+
+<Info>
+  **Before you start:** a [Content Brain](/content/content-brain), which needs a completed Site Audit and AI Visibility (GEO) run. **Plan:** Bit, Byte or Infinity. The Content Agent isn't on Free. On Free, Blog Agent shows a lock icon in the sidebar, and the page offers **Upgrade plan**. See [Plans](/account/plans).
+</Info>
 
 ## Tabs
 
-| Tab | Purpose |
+| Tab | What's there |
 | --- | --- |
-| **Overview** | Latest topic ideas, recent blogs, and a shortcut to create the next one |
-| **Discover** | Run topic discovery and review the suggestions |
-| **My Topics** | Topics you've saved for generation |
-| **Blogs** | Everything generated, with status |
-| **History** | Past discovery runs |
+| **Overview** | Stats (**Ideas to write**, **Saved topics**, **Ready to publish**, **Published**), your next step, **Have a topic in mind?**, **Top ideas**, **Your blogs** and the Content Brain card |
+| **Ideas** | Every idea, with **All ideas** and **Saved** filters. Find new ideas or add your own topic here |
+| **Blogs** | Blogs **Being written**, **Ready to publish**, **Couldn't finish** and **Published** |
 
-## Discovering topics
+<Frame>
+  <img src="/images/content/blog-agent-overview.jpg" alt="Blog Agent Overview tab with idea and blog counts and the next step, Publish it, for a finished blog" />
+</Frame>
 
-**Discover blog topics** runs a discovery pass against your Brain and returns ranked ideas. Each idea is scored for how likely it is to earn AI citations, and shows the context it came from — a content gap, a competitor's advantage, a Search Console query.
+Overview shows where you are in three steps: **Find ideas** → **Write a blog** → **Publish it**. Below that, a card shows your next step, with the button for it.
 
-Discovery costs **20 credits** per run.
+## Finding ideas
 
-You can also **add a custom topic** if you already know what you need to write.
+Choose **Find blog ideas** the first time, or **Find new ideas** on the Ideas tab after that. Each run costs **20 credits** and takes a couple of minutes. You can keep working while it runs.
 
-Save the ideas worth writing to **My Topics**.
+Ideas are grouped into up to three lists: **Improve pages you already have**, **Write for AI prompts you track** and **More ideas**. Each idea shows:
 
-## Generating a blog
+- **Opportunity Score** — how much a blog on this topic could do for you, out of 100. It's based on search demand, competition and how visible you are today. Write ideas scoring 90 to 100 first.
+- **Search Volume** — how often people search for it.
+- Signal icons from your own Search Console and analytics data: **Striking distance**, **Low CTR**, **No clicks yet**, **Declining**, **Rising** and **AI referrals**.
+
+The help icon above the list (**How to read this list**) explains the scores and signals. Open any idea to see why it's worth writing.
+
+Choose the bookmark (**Save for later**) to keep an idea under **Saved**. You don't need to save an idea to write it.
+
+### Your own topics
+
+Choose **Add your own topic** on Ideas, or use **Have a topic in mind?** on Overview. Type a topic, then choose **Write blog**, or **Save for later instead**. **Prompts you track** lists prompts from AI Visibility that you can use as a starting point.
+
+Other pages can add topics here too: **Send to Content Agent** on [Prompts](/discoverability/ai-visibility/prompts) and [Prompt Research](/discoverability/prompt-research), and **Write answers** on [Competitors](/discoverability/competitors).
+
+## Writing a blog
 
 <Steps>
-  <Step title="Pick a saved topic">
-    From **My Topics**, choose a topic and start generation.
+  <Step title="Choose Write blog">
+    On any idea, choose **Write blog** (the pen icon). On Overview, you can also choose **Write this blog** in the next-step card.
   </Step>
-  <Step title="Wait for the draft">
-    Generation costs **200 credits** and takes a few minutes. Status moves through **Generating** to **Ready**. If it fails, the credits are refunded — the entry is marked **Failed · refunded**.
+  <Step title="Check the brief">
+    A **Blog brief** window opens with four steps: **Brief** (optional notes for the writer, plus audience, tone, country, language, length and reference links), **Angle** (topic and format), **Keywords** and **Summary**. Botric fills in the angle and keywords for you, and you can edit any of them.
   </Step>
-  <Step title="Review the audit scores">
-    Every generated post is scored before you publish it.
+  <Step title="Write it">
+    Choose **Write blog · 200 credits**. Writing takes a few minutes and moves through **Researching**, **Outlining**, **Writing**, **Optimizing**, **Fact-checking** and **Final review**. You can leave the page. Botric writes one blog at a time.
   </Step>
-  <Step title="Publish and record the URL">
-    Publish to your site, then paste the live URL back into Botric so the post can be tracked.
+  <Step title="Read it">
+    When it's done, the idea shows **Blog ready** and the blog moves to **Ready to publish**. Choose **Read it** to open the blog with its **Blog metrics**.
   </Step>
 </Steps>
 
-## Blog audit scores
+If writing fails, your credits are refunded and the blog appears under **Couldn't finish** on the Blogs tab. Choose **Try again**.
 
-Each draft is scored on four dimensions:
+## Blog metrics
+
+When you open a finished blog, a **Blog metrics** panel sits beside it. It shows an overall score, word count, read time, and the scores the blog's report includes:
 
 | Score | Question it answers |
 | --- | --- |
+| **Humanization** | Does it read as written rather than generated? |
 | **Citability** | Would an AI engine quote this as a source? |
 | **Readability** | Is it clear at a glance? |
 | **Originality** | Does it say something the existing sources don't? |
-| **Humanization** | Does it read as written rather than generated? |
+| **Google (SEO)** | Is it set up to rank in Google search? |
+| **LLM (GEO)** | Is it set up to be used and cited by AI engines? |
+
+<Frame>
+  <img src="/images/content/blog-agent-blog.jpg" alt="A finished blog with its overall score, Google (SEO) and LLM (GEO) scores and per-check metrics" />
+</Frame>
 
 Use the scores as a review gate. A post that scores well on readability but poorly on citability usually buries its answer too deep.
 
 ## Downloading
 
-Generated posts export as **Markdown (.md)**, **HTML (.html)**, **Word (.docx)** or **PDF (.pdf)** — so they drop into whatever CMS you use.
+Choose **Download** on an open blog, or in the **Publish your blog** window. Blogs download as **Markdown (.md)**, **PDF (.pdf)**, **Word (.docx)** or **HTML (.html)**, so they drop into whatever CMS you use.
 
 ## Statuses
 
-| Status | Meaning |
-| --- | --- |
-| **Saved** | Topic saved, not yet generated |
-| **Generating** | Draft in progress |
-| **Ready** / **Blog ready** | Draft complete and scored |
-| **Completed** | Published, with a live URL recorded |
-| **Failed · refunded** | Generation failed; credits returned |
-| **Skipped** / **Out of scope** | Not pursued |
+Ideas show a badge once you've acted on them:
 
-## Closing the loop
+| Badge | Meaning |
+| --- | --- |
+| **Saved** | Kept for later, not written yet |
+| **Generating** | Being written |
+| **Blog ready** | Written. Read it and publish it |
+| **Failed** | Writing failed. Your credits were refunded |
+
+The Blogs tab sorts blogs into **Being written**, **Ready to publish**, **Couldn't finish** (credits refunded) and **Published** (live on your site).
+
+## Publishing and tracking
 
 <Steps>
-  <Step title="Publish">
-    Put the post live on your own domain.
+  <Step title="Publish it">
+    Choose **I've published it** on Overview, or **Publish** on an open blog. The **Publish your blog** window walks you through it: get the blog with **Download**, post it on your website, paste the live link, then choose **Mark as published**. The blog moves to **Published**. It's AI-generated, so read it through for accuracy before you post it.
   </Step>
   <Step title="Confirm crawlability">
-    Check the page is reachable in [Site Audit → AI Crawlability](/search/site-audit).
+    In [Site Audit](/search/site-audit), check **Crawl readiness** on the Overview tab to make sure AI crawlers can reach the page.
   </Step>
   <Step title="Re-run AI Visibility">
-    Verify the target prompt moved from a gap to *named and cited*.
+    Choose **Run Analysis** on [AI Visibility](/discoverability/ai-visibility/overview), then check whether the target prompt moved from a gap to *named and cited*.
   </Step>
 </Steps>
 
@@ -91,9 +121,7 @@ Generated posts export as **Markdown (.md)**, **HTML (.html)**, **Word (.docx)**
   AI engines take time to pick up new pages. Allow a couple of weeks between publishing and expecting a citation.
 </Note>
 
-## Availability
-
-Blog Agent requires a plan that includes the Content Agent. Without it, the sidebar item shows an **Upgrade** badge.
+## Next steps
 
 <CardGroup cols={2}>
   <Card title="Content gaps" icon="puzzle-piece" href="/discoverability/ai-visibility/content-gaps">

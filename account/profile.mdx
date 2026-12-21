@@ -1,20 +1,26 @@
 ---
 title: Profile
-description: Your personal details and organization name.
+description: Your name, sign-in email and organization name, how to sign out, and how to delete your account.
 icon: id-card
 ---
 
 **Settings → Profile** is the first page in the account sidebar. It holds the two things that identify you and your company across Botric.
 
-{/* IMAGE: Profile settings */}
+<Frame>
+  <img src="/images/account/profile.jpg" alt="Profile settings with name, email and organization name" />
+</Frame>
 
 ## Your details
 
+The card at the top shows your **Role**, **Organization** and **Member since** date. Below it, **Details** holds the fields you can edit.
+
 | Field | Notes |
 | --- | --- |
-| **First name** | Shown in the sidebar and used as the default blog author |
+| **First name** | Shown in the sidebar user menu and on your profile card |
 | **Last name** | As above |
-| **Email address** | Your sign-in identifier — managed through your authentication method |
+| **Email** | Used to sign in. It's locked here — contact support to change it |
+
+When you change a field, a bar appears with **Discard** and **Save changes**.
 
 ## Organization
 
@@ -33,12 +39,25 @@ Your role determines what you can do at the account level:
 Rename and delete controls are hidden from members rather than shown and rejected.
 
 <Card title="Manage admins" icon="users" href="/account/manage-admins">
-  Invite teammates and manage roles.
+  Invite teammates and remove members.
 </Card>
 
 ## Signing out
 
-**Log out** sits in the sidebar user menu. It clears cached workspace data on that device.
+**Sign out** sits in the user menu at the bottom of the sidebar. Confirm, and Botric signs you out and clears cached workspace data on that device. See [Account setup](/getting-started/account-setup).
+
+## Deleting your account
+
+**Delete account** is at the bottom of the page.
+
+<Warning>
+  Deleting your account can't be undone, and nothing can be recovered afterwards.
+</Warning>
+
+- **If you're the organization's owner**, it deletes the organization and all its workspaces, agents, reports and data. Your subscription is cancelled immediately and billing stops. Unused credits are lost. You must remove every other member first.
+- **If you're a member**, you're removed from the organization and lose access to its workspaces. Your sign-in is deleted. To come back, you'd need a new invitation.
+
+If you have a paid plan or a trial, the dialog first suggests cancelling from [Subscription](/account/subscription) instead, so you keep access until the period ends. To go ahead, choose **I still want to delete my account**, slide to continue, type `DELETE` and choose **Delete my account**.
 
 ## Next steps
 

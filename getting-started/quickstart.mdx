@@ -16,24 +16,23 @@ Go to [app.botric.ai](https://app.botric.ai) and sign up with **Google** or with
 
 ## 2. Complete onboarding
 
-Onboarding is a four-step wizard. Give it your website URL and it does most of the rest.
+Onboarding is a short wizard. Give it your website URL and it does most of the rest.
 
 <Steps>
-  <Step title="Website">
-    Name the workspace, paste your website URL, and pick your target market (one country).
+  <Step title="Website Setup">
+    Paste your website URL — the workspace name fills in from it. Then choose where your customers are (one country) and your search language.
   </Step>
-  <Step title="Brand">
-    Botric reads your site and drafts your brand name, summary, up to five core topics and your brand colours. Correct anything that's wrong — every later agent reads this.
+  <Step title="Brand Context">
+    Botric reads your site and drafts your brand name, summary, up to five topics and your brand colours. Correct anything that's wrong — every later agent reads this.
   </Step>
   <Step title="Competitors">
     Botric finds competitors for each of your topics. Keep up to five, add your own, drop the rest.
   </Step>
-  <Step title="Pages">
-    Choose which of your site's pages the first audit should crawl.
-  </Step>
 </Steps>
 
-If you're a brand-new account you'll pick a plan straight after — free, or a paid plan with a 7-day trial. Your workspace and first runs are created once the plan is active.
+New accounts also see two optional questions, **About You** and **How You Found Us**. You can skip both. There's no page step: Botric picks the pages for your first audit itself.
+
+If you're a brand-new account, the last step is **Choose Plan**. Choose **Continue with Free** (no card needed), or start a paid plan with a 7-day free trial (you add a card). Your workspace and first runs are created once the plan is active.
 
 <Card title="Onboarding, step by step" icon="wand-magic-sparkles" href="/getting-started/onboarding">
   What each step collects and how to change it later.
@@ -41,40 +40,38 @@ If you're a brand-new account you'll pick a plan straight after — free, or a p
 
 ## 3. Let the first runs finish
 
-The moment your workspace exists, Botric fires two jobs in parallel:
+As soon as your workspace exists, Botric starts two jobs:
 
-- **Site Audit** — crawls the pages you selected and scores technical health.
+- **Site Audit** — crawls the pages Botric picked (your home page first, up to your plan's page limit) and scores technical health.
 - **AI Visibility (GEO)** — asks your tracked prompts across the AI platforms on your plan and scores how often you're named and cited.
 
-Both take a few minutes. You can leave the page; progress banners and the sidebar badges pick up where you left off.
+Both take a few minutes. You land on the dashboard straight away, and its cards fill in as each run finishes. You can leave the page. While a run is in progress, **Site Audit** and **AI Visibility (GEO)** show a spinner in the sidebar.
 
 ## 4. Read your scores
 
-Open **Dashboard** in the workspace sidebar. You get two headline numbers:
+Open **Dashboard** in the workspace sidebar ([how the sidebar is organised](/getting-started/navigation)). The top row shows **AI Mention Rate**, **AI Agent Visits · 7d**, **Share of Voice** and **Fixes**. Below it, two panels each give a 0–100 score:
 
-- **Site Health** — 0–100, from the latest Site Audit.
-- **AI Visibility (GEO)** — 0–100, from the latest GEO run.
+- **AI Visibility (GEO)** — from the latest GEO run.
+- **Site Audit** — from the latest Site Audit.
 
 <Card title="Workspace dashboard" icon="gauge" href="/workspace/dashboard">
   What every card on the dashboard means.
 </Card>
 
-## 5. Work the Get Started checklist
+## 5. Finish setting up your workspace
 
-**Get Started** in the sidebar tracks six tasks and shows your progress as a ring:
+The **Set up your workspace** cards at the top of your Dashboard track four steps and show your progress as *N of 4 done*:
 
-| Task | Where it goes |
-| --- | --- |
-| Run Site Audit | [Site Audit](/search/site-audit) |
-| Review AI Visibility (GEO) | [AI Visibility](/discoverability/ai-visibility/overview) |
-| Add Knowledge Sources | [Knowledge Source](/workspace/knowledge-source) |
-| See Agents Traffic | [Integrations](/workspace/integrations) → connect GA4 |
-| Launch Chat Agent | [Chat Agent](/support/chat-agent/overview) |
-| Generate a Blog | [Blog Agent](/content/blog-agent) |
+| Step | Button | Where it goes |
+| --- | --- | --- |
+| See Agents Traffic | **Connect GA4** | [Integrations](/workspace/integrations#connecting-google-analytics) |
+| Connect Search Console | **Connect GSC** | [Integrations](/workspace/integrations#connecting-google-search-console) |
+| Launch Chat Agent | **Launch** | [Chat Agent](/support/chat-agent/overview) |
+| Generate a Blog | **Generate** | [Blog Agent](/content/blog-agent) |
 
-Steps that your plan doesn't include show an **Upgrade** button instead and link to [Plans](/account/plans).
+**Skip** sends a card to the back of the stack. Steps your plan doesn't include show an **Upgrade** button instead and link to [Plans](/account/plans). When all four are done, the cards shrink to a one-line **Setup complete** message you can dismiss.
 
-## 6. Pick your next move
+## Next steps
 
 <CardGroup cols={2}>
   <Card title="Close a content gap" icon="puzzle-piece" href="/discoverability/ai-visibility/content-gaps">

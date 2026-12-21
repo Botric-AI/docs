@@ -4,53 +4,57 @@ description: A readiness check on how citable your site is to AI answer engines.
 icon: gauge-high
 ---
 
-Where [Site Audit](/search/site-audit) asks *is this site technically sound?*, GEO Audit asks *is this site something an AI engine would confidently cite?* Different question, different findings.
+Where [Site Audit](/search/site-audit) asks *is this site technically sound?*, GEO Audit asks *is this site something an AI engine would confidently cite?* Different question, different findings. Site Audit also has an **AI Readiness** section of its own. GEO Audit gives you a separate score and report, built around how citable your site is.
 
-{/* IMAGE: GEO Audit report */}
+<Frame>
+  <img src="/images/search/geo-audit.jpg" alt="GEO Audit report with the AI Readiness gauge, Citability score, Trust stack and AI crawler access" />
+</Frame>
 
 ## Running it
 
-GEO Audit runs automatically the first time you open the page for a site that's never been audited. After that, **Re-run** starts a fresh scan. A running scan shows live progress; the finished report can be downloaded.
+GEO Audit checks the first site in your workspace. It runs automatically the first time you open the page for a site that's never been audited. After that, **Re-run** starts a fresh scan.
+
+While a scan runs, the page shows **Scanning AI readiness signals** with a progress bar. On the finished report, the download icon gives you a **PDF** or **JSON** copy. On some plans downloads are locked.
 
 If a workspace has no site yet, the page prompts you to add one first.
 
 ## What it scores
 
-The report opens with an overall citability score and a band — **Excellent**, **Strong**, **Fair** or **Needs work** — then breaks the score into sections.
+The report, titled **AI Readiness Score for** *your domain*, opens with two scores side by side:
 
-<AccordionGroup>
-  <Accordion title="Technical readiness">
-    The mechanics an answer engine depends on: clean markup, structured data, and content it can parse without executing your application.
-  </Accordion>
-  <Accordion title="AI crawler access">
-    Whether the crawlers behind the major AI platforms are permitted to fetch your pages, and whether anything in your configuration blocks them.
-  </Accordion>
-  <Accordion title="AI platform readiness">
-    How well your content is shaped for the way each platform assembles answers.
-  </Accordion>
-  <Accordion title="Trust stack">
-    The corroborating pages that make a brand safe for a model to cite: an **About page**, **contact information**, a **LinkedIn** presence and similar signals. Models prefer sources they can verify.
-  </Accordion>
-  <Accordion title="Knowledge-graph presence">
-    Whether your brand exists as an entity where models look it up — **Wikipedia**, **Wikidata**, **Crunchbase**. Missing entries are called out with a **Claim listing** action.
-  </Accordion>
-  <Accordion title="Query intent coverage">
-    Which intent types your content covers, shown on a radar chart. Gaps here map directly to prompts you're likely to lose.
-  </Accordion>
-  <Accordion title="Freshness risks">
-    **Content decay** — pages stale enough that a model may prefer a more recently updated source.
-  </Accordion>
-  <Accordion title="Risk flags">
-    Things that actively work against you:
+- **AI Readiness** — your headline score out of 100, with a band: **Excellent**, **Strong**, **Fair** or **Needs work**.
+- **Citability** — a separate score out of 100, with a letter grade, for how likely AI engines are to quote your site as a source.
 
-    - **Hallucination bait** — vague or contradictory claims a model may reword into something wrong.
-    - **Keyword stuffing** — patterns that read as manipulation.
-    - **Prompt-injection surface** — page content that could be interpreted as instructions by a model reading it.
-  </Accordion>
-  <Accordion title="Top citability gains">
-    The ranked list of changes that would most improve your citability. Start here.
-  </Accordion>
-</AccordionGroup>
+The sections below break the result down. A **Score breakdown** at the bottom shows how much each area added to the AI Readiness score, and any penalties.
+
+### Trust stack
+
+The signals that make a brand safe for a model to cite, with an overall grade. Five pillars are each scored out of a maximum: technical, identity, social, academic and consistency. Models prefer sources they can verify.
+
+### AI crawler access
+
+Each AI crawler is listed by name as **Reachable** or **Blocked**.
+
+### Query intent coverage
+
+Which intent types your content covers, shown on a radar chart with a score out of 100 and a short summary of the gaps. Gaps here map directly to prompts you're likely to lose.
+
+### Technical readiness
+
+A checklist of the mechanics an answer engine depends on: crawlers allowed in robots.txt, not blocked to AI bots, a page title, a meta description, a canonical URL, structured data (schema.org), llms.txt, content readable without JavaScript, a declared language, and AI discovery or FAQ files.
+
+### Risk flags
+
+Things that actively work against you, each rated by level:
+
+- **Prompt-injection surface** — hidden or injectable text that a model reading the page could take as instructions.
+- **Keyword stuffing** — a word repeated so often it reads as manipulation.
+- **Content decay** — how stale your content looks, with an evergreen score out of 100. A model may prefer a more recently updated source.
+- **Hallucination bait** — unsourced or ambiguous claims a model may reword into something wrong.
+
+### Top citability gains
+
+Up to eight changes that would most improve your citability, biggest gain first. Start here.
 
 ## Using the results
 
@@ -59,7 +63,7 @@ The report opens with an overall citability score and a band — **Excellent**, 
     AI crawler access and prompt-injection surface first. Nothing else matters if engines can't or won't read you.
   </Step>
   <Step title="Build the trust stack">
-    An About page, real contact details and a knowledge-graph entry are cheap wins with outsized effect.
+    Find the lowest-scoring pillar in **Trust stack** and raise that one first.
   </Step>
   <Step title="Close intent coverage">
     Use the radar chart to find the intents you don't answer, then send those to the [Blog Agent](/content/blog-agent).
@@ -71,7 +75,9 @@ The report opens with an overall citability score and a band — **Excellent**, 
 
 ## If a scan fails
 
-A network or scan error stops the audit and the page offers **Retry**. A previously completed report stays available in the meantime.
+If a network or scan error stops the audit, the page says **The audit didn't finish** and offers **Try again**. If you already have a completed report, it stays on screen instead.
+
+## Next steps
 
 <CardGroup cols={2}>
   <Card title="AI Visibility (GEO)" icon="sparkles" href="/discoverability/ai-visibility/overview">

@@ -6,45 +6,40 @@ icon: list-check
 
 Two tabs turn analysis into a plan. **Recommendations** lists what to change. **Actions** sequences it.
 
-{/* IMAGE: Recommendations tab */}
+<Frame>
+  <img src="/images/visibility/recommendations.jpg" alt="Recommendations tab with impact totals, category filters and the Brand accuracy list" />
+</Frame>
 
 ## Recommendations
 
-Every recommendation carries:
+At the top, a summary of the whole report: **Total**, **Critical Impact**, **High Impact**, **Quick Wins** and **Expected Improvement** (how much the plan should move your GEO score).
 
-- **Impact** — Critical, High, Medium or Low.
-- **Expected improvement** — how much closing it should move your GEO score.
-- The **prompts** and **platforms** it affects.
-- The **competitor** currently winning, where relevant.
-- Concrete guidance on what to change.
+Filter the list with the pills under the summary: **All**, **Quick Wins**, one pill per category in your report, **Long-Term Strategy** and **Brand Accuracy**. Each pill shows a count. Categories come from each report, so they vary.
 
-The highest-impact recommendations also appear on the overview as **Priority fixes**.
+Each recommendation shows:
 
-### Categories
+- **Impact**: Critical, High, Medium or Low.
+- **Effort** and a timeline.
+- The competitors it's based on.
+- Open it for **Why**, **Details** and, where there is one, a **Competitor Example**.
 
-| Category | Typical work |
-| --- | --- |
-| **Content Gaps** | Publish or expand a page that answers a prompt directly |
-| **Entity / schema work** | Structured data and entity markup so models can identify you |
-| **Publish the fact** | State a claim explicitly that models currently have to infer |
-| **Pitch story** | Earn a third-party mention on a source the models already trust |
-| **Claim listing** | Create or claim a knowledge-graph or directory entry |
+**Quick Wins** add a **How To**. **Long-Term Strategy** items list their **Phases**. **Brand Accuracy** holds fixes for what the models get wrong or leave out about you, from the overview's Brand Perception card.
+
+The top recommendations also appear on the overview in the **Fixes** card, under **GEO visibility**.
 
 <Tip>
-  *Publish the fact* recommendations are consistently the cheapest wins. They usually mean adding a sentence that states plainly something your site currently implies — a price, a location, a supported integration.
+  Quick wins and brand-accuracy fixes are often the cheapest gains. Many come down to stating plainly something your site only implies — a price, a location, a supported integration.
 </Tip>
 
 ## Actions
 
-The Actions tab is the sequenced plan: top priorities first, then the longer-horizon work.
+The Actions tab is the sequenced plan:
 
-| Grouping | Meaning |
-| --- | --- |
-| **High priority** | Do these now; largest expected score movement |
-| **Long-term strategy** | Structural work — authority, entity presence, third-party coverage |
-| **No action** | Findings that don't warrant work right now |
+- **Expected Impact**: your **Current** score, the **Potential** score if you do the work, the points you'd gain, and **Actions by impact** (how many actions are Critical, High, Medium and Low).
+- The top priorities, which you can filter by category. Each shows impact, effort, timeline and the competitors it's based on. Open one for **Why**, **Details** and any **Competitor Example**.
+- **Implementation Phases**: the work in order. Each phase lists its actions, with an **Expected Outcome** and **Success Criteria**.
 
-Actions are marked **Fixed** once addressed, so the plan reflects real progress rather than resetting each run.
+You can't mark an action as done in Botric. Re-run the analysis to see what your work changed.
 
 ## A working rhythm
 
@@ -59,7 +54,7 @@ Actions are marked **Fixed** once addressed, so the plan reflects real progress 
     Content gaps go to the [Blog Agent](/content/blog-agent); on-page issues go to the [Page Agent](/content/page-agent); technical items go to [Site Audit](/search/site-audit).
   </Step>
   <Step title="Re-run and compare">
-    Compare against the previous report to see exactly what your work moved.
+    The score card shows the change since your previous scan. To look further back, open an older run with **View** in **Report History** on the Overview tab.
   </Step>
 </Steps>
 

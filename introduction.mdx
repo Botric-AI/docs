@@ -1,12 +1,15 @@
 ---
 title: Welcome to Botric
+sidebarTitle: What is Botric
 description: The answer engine platform — track how AI describes your brand, fix what it gets wrong, and turn the traffic it sends into conversations.
 icon: hand-wave
 ---
 
 Search moved. People now ask ChatGPT, Gemini, Perplexity and Google's AI Overviews instead of scanning ten blue links — and those engines answer from a handful of sources they trust. Botric measures whether your brand is one of them, tells you exactly why it isn't, and does the work to change that.
 
-{/* IMAGE: Botric workspace dashboard hero */}
+<Frame>
+  <img src="/images/workspace/dashboard.jpg" alt="Botric workspace dashboard" />
+</Frame>
 
 ## What Botric does
 
@@ -18,7 +21,7 @@ Search moved. People now ask ChatGPT, Gemini, Perplexity and Google's AI Overvie
     Run the prompts your buyers actually ask across the major AI platforms and see who gets named, cited, or ignored.
   </Card>
   <Card title="Fix" icon="pen-to-square" href="/content/content-brain">
-    Turn the gaps into ranked actions, AI-optimized blog posts, and page-level fixes you can apply.
+    Turn the gaps into ranked actions, AI-optimised blog posts, and page-level fixes you can apply.
   </Card>
   <Card title="Convert" icon="messages" href="/support/chat-agent/overview">
     Deploy a chat agent trained on your own content, and capture the leads, tickets and bookings it produces.
@@ -27,17 +30,20 @@ Search moved. People now ask ChatGPT, Gemini, Perplexity and Google's AI Overvie
 
 ## How the product is organised
 
-Everything you do happens inside a **workspace** — one brand, one website. The sidebar groups a workspace's tools the same way this documentation does:
+Everything you do happens inside a **workspace** — one brand, one website. The workspace sidebar groups its tools like this:
 
-| Section | What lives there |
+| Sidebar group | What lives there |
 | --- | --- |
-| **Workspace** | Dashboard, Brand Profile, Knowledge Source, Reports, Analytics, Integrations |
-| **Search** | [Site Audit](/search/site-audit), [GEO Audit](/search/geo-audit) |
-| **Discoverability** | [AI Visibility (GEO)](/discoverability/ai-visibility/overview), [Prompt Research](/discoverability/prompt-research), [Citations](/discoverability/citations), [Competitors](/discoverability/competitors) |
+| *(no heading)* | [Dashboard](/workspace/dashboard), [Ask](/workspace/ask) (Beta), [Brand Profile](/workspace/brand-profile), [Knowledge Source](/workspace/knowledge-source) |
+| **Search** | [Site Audit](/search/site-audit), [GEO Audit](/search/geo-audit), [Domain Overview](/search/domain-overview) |
+| **Visibility** | [AI Visibility (GEO)](/discoverability/ai-visibility/overview), [Prompts](/discoverability/ai-visibility/prompts), [Prompt Research](/discoverability/prompt-research), [Citations](/discoverability/citations), [Competitors](/discoverability/competitors), [Analytics](/workspace/analytics) |
 | **Content** | [Blog Agent](/content/blog-agent), [Page Agent](/content/page-agent) |
 | **Customer Support** | [Chat Agent](/support/chat-agent/overview), [Conversations](/support/conversations) |
+| **More** | [Reports](/workspace/reports), [Integrations](/workspace/integrations) |
 
-Account-level settings — profile, team, plans, credits and invoices — sit outside any workspace under **Settings**. See [Account & Billing](/account/profile).
+The [Content Brain](/content/content-brain) lives inside Blog Agent.
+
+Account-level settings — profile, team, API & MCP access, plans, credits and invoices — sit outside any workspace under **Settings**. Open it from the user menu at the bottom of the sidebar. See [Account & Billing](/account/profile).
 
 ## Start here
 
@@ -46,18 +52,18 @@ Account-level settings — profile, team, plans, credits and invoices — sit ou
     Sign up at [app.botric.ai](https://app.botric.ai) with a one-time email code or your Google account. No password to remember. See [Account setup](/getting-started/account-setup).
   </Step>
   <Step title="Run onboarding">
-    A four-step wizard reads your website, drafts your brand profile, finds your competitors and picks the pages to audit. See [Onboarding](/getting-started/onboarding).
+    A short wizard reads your website, drafts your brand profile and finds your competitors. Botric then picks the pages for your first audit itself. See [Onboarding](/getting-started/onboarding).
   </Step>
-  <Step title="Work the Get Started checklist">
-    Six tasks take you from a fresh workspace to a live chat agent and your first AI-optimized blog post.
+  <Step title="Finish setting up">
+    The **Set up your workspace** cards at the top of your dashboard walk you through four steps: connect Google Analytics and Search Console, launch a chat agent and generate your first AI-optimised blog post. See [Quickstart](/getting-started/quickstart).
   </Step>
   <Step title="Read your first reports">
-    Site Audit and AI Visibility both run automatically at the end of onboarding. Your scores are waiting on the workspace dashboard.
+    Site Audit and AI Visibility both start automatically at the end of onboarding, and you land on the workspace dashboard. Your scores appear there as each run finishes, usually within a few minutes.
   </Step>
 </Steps>
 
 <Tip>
-  Prefer a guided tour? Ved, our founder, runs 15-minute onboarding calls for new accounts — [book a slot](https://calendly.com/botric-ai/30min). Most customers get fully live faster with a quick call.
+  Prefer a guided tour? Ved, our founder, runs 30-minute onboarding calls for new accounts — [book a slot](https://calendly.com/botric-ai/30min). Most customers get fully live faster with a quick call.
 </Tip>
 
 ## Popular pages
@@ -67,7 +73,7 @@ Account-level settings — profile, team, plans, credits and invoices — sit ou
     From sign-up to first report in about fifteen minutes.
   </Card>
   <Card title="Core concepts" icon="diagram-project" href="/getting-started/core-concepts">
-    Organizations, workspaces, sites, agents and credits — how they relate.
+    Organizations, workspaces, sites, prompts, runs, agents and credits — how they relate.
   </Card>
   <Card title="How credits work" icon="coins" href="/reference/credits">
     What every run costs and where the balance comes from.

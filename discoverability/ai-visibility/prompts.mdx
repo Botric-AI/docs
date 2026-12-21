@@ -1,12 +1,49 @@
 ---
-title: Prompts
-description: Every tracked prompt, every platform's answer, and whether you were named or cited.
+title: Prompts and prompt results
+sidebarTitle: Prompts
+description: Every tracked prompt, each AI platform's answer, and whether you were named or cited — plus your Visibility Score and Prompt Explorer.
 icon: messages
 ---
 
-The **Prompts** tab is the raw evidence behind your GEO score. For each prompt you see what every AI platform actually said, and where you landed.
+**Prompts**, under **Visibility** in the sidebar, is the raw evidence behind your GEO score. It shows your latest completed AI Visibility run. For each prompt you see what every AI platform actually said, and where you landed.
 
-{/* IMAGE: Prompts tab */}
+<Frame>
+  <img src="/images/visibility/prompts.jpg" alt="Prompts page with the Visibility Score level, Visibility Mix, changes since the last run and prompt results" />
+</Frame>
+
+## Visibility Score
+
+The same 0–100 score as the [AI Visibility overview](/discoverability/ai-visibility/overview), shown on a five-level scale. Select the help icon next to the title to see the ranges.
+
+| Level | Score |
+| --- | --- |
+| **Unseen** | 0–9 |
+| **Spotted** | 10–24 |
+| **Recognized** | 25–49 |
+| **Trusted** | 50–74 |
+| **Authority** | 75–100 |
+
+Next to the level is the change since your previous scan, or **First scan**.
+
+<Note>
+  These levels are separate from the bands on the overview (Excellent, Good, Fair, Needs improvement). A score of 36, for example, is **Recognized** here and **Needs improvement** on the overview.
+</Note>
+
+## Visibility Mix
+
+Every prompt runs on every engine on your plan. One prompt on one engine is a **run**. **Visibility Mix** splits all your runs into the four outcomes below, and shows your **Mention rate** and **Citation rate**. Under it, one tile per outcome gives the number and share of runs.
+
+Reports from before the named/cited split show **Prompts Tested**, **Mentioned**, **Not Mentioned** and **AI Mention Rate** instead.
+
+## Changes since your last run
+
+The **Changes since** card compares this run with the previous one:
+
+- **Lost visibility**: lost a mention or citation on at least one engine.
+- **Gained visibility**: newly named or cited on at least one engine.
+- **New prompts**: not in the previous run.
+
+Select a tile to filter the results to those prompts. On your first run, the card says changes will show from the next run.
 
 ## The four outcomes
 
@@ -17,7 +54,7 @@ Each prompt/platform pair resolves to one of four states. This is the vocabulary
 | **Named and cited** | The brand appears in the answer and a brand URL is a source. No gap. |
 | **Named, not cited** | The engine names the brand but sourced the answer elsewhere. **Content gap.** |
 | **Cited, not named** | A brand page is a source but the brand goes unnamed. **Positioning gap.** |
-| **Not mentioned** | Invisible for this prompt — no name in the answer, no brand URL in the sources. |
+| **Neither** | Invisible for this prompt — no name in the answer, no brand URL in the sources. |
 
 <Tip>
   *Named, not cited* is the most fixable state. The model already knows who you are — it just didn't have a page of yours worth quoting. That's a content problem with a clear answer.
@@ -25,45 +62,56 @@ Each prompt/platform pair resolves to one of four states. This is the vocabulary
 
 ## Filtering
 
-Narrow the list by:
+Narrow the list with two filters above the results:
 
-- **Platform** — ChatGPT, Gemini, Claude, Perplexity, Copilot, Grok, DeepSeek, Meta AI, Mistral, Poe, AI Overview.
-- **Outcome** — mentioned, not mentioned, cites you, cites a competitor, cites both, neither.
-- **Intent type** — Informational, Commercial, Comparison, Buyer intent, Branded, Locational, Adjacent, Direct, General.
+- **Category**: one of the categories below.
+- **Visibility**: **All**, **Mentioned**, **Not mentioned**, or one of the four outcomes.
 
-## Intent types
+**Clear filters** resets both. You can also search with **Search Prompts**, or select a tile on the **Changes since** card.
 
-Every prompt is classified by what the person asking actually wants.
+## Categories
 
-| Intent | Example shape |
+Every prompt has one of four categories, based on what the person asking wants.
+
+| Category | Example shape |
 | --- | --- |
-| **Informational** | "What is …" |
-| **Commercial** | "Best tools for …" |
+| **General** | Everything that isn't a comparison, commercial or branded prompt |
 | **Comparison** | "X vs Y" |
-| **Buyer intent** | "Pricing for …", "How much does … cost" |
+| **Commercial** | "Best tools for …" |
 | **Branded** | Prompts naming your brand directly |
-| **Locational** | "… in `<city>`" |
-| **Adjacent** | Neighbouring problems your buyers have |
-| **Direct** | Straightforward product questions |
 
-Coverage across intent types matters as much as raw volume: winning every informational prompt while losing every comparison prompt is a losing position.
+Prompts built from your blog posts show as **Blog**. Older prompts may still show **Informational**, **Transactional** or **Locational**. These now count as **General**.
+
+Coverage across categories matters as much as raw volume: winning every general prompt while losing every comparison prompt is a losing position.
+
+## Prompt Results
+
+The **Prompt Results** table lists every prompt. Columns: **Prompt**, one engine glyph per platform for the latest run, **Sentiment**, **Competitors** and, from your second run, **Since last run**. **Reading the engine glyph** under the table explains the marks. The left half is your name in the answer text, and the right half is a brand URL among the sources.
 
 ## Reading an answer
 
-Open any prompt to see the full response from each platform, the sources it cited, which competitors it named, and the sentiment of your mention. **Draft reply** turns a weak answer into a content brief.
+Select any prompt to see each platform's full answer. Switch platforms with the icons at the top, and turn on **Highlight competitors** to mark their names. Under the answer you'll find the sources it cited and **Competitors in response**.
 
-## Managing tracked prompts
+When a prompt has a gap, the **What to do** card names the engines that fell short. **Send to Content Agent** adds the prompt as a topic in [Blog Agent](/content/blog-agent) → **Ideas**.
 
-Prompt Explorer, reachable from the toolbar, holds the tracked prompt set:
+### Sending several prompts
 
-- **Tracked prompts** are generated and refilled by Botric to your plan's cap on every run.
-- **Add-on prompts** are yours — fixed slots per site, available on paid plans. Locked slots show as **Locked**.
+Choose **Select gaps** in the table header and tick the prompts you want. Then choose the **Send to Content Agent** button in the bar that appears. Only prompts with a gap that aren't already in the Content Agent can be ticked. Sent prompts show **In Content Agent**.
+
+## Prompt Explorer
+
+**Prompt Explorer**, above the results, holds the prompts each run uses. Its badge shows how many are stored. **Add prompts** opens it straight to a new prompt row. There are two sets:
+
+- **Fixed prompts** are yours. They run in every analysis exactly as written, and the AI never rewrites or replaces them. They're on paid plans only; the plans table calls them add-on prompts. Fill them from [Prompt Research](/discoverability/prompt-research) or add your own.
+- **Tracked prompts** are managed by Botric. The AI may replace unlocked ones with fresh suggestions on each run. **Lock** the ones you want to keep. Deleting one frees a slot.
+
+When you add a prompt, you can send it to Prompt Research to test it first, without using a slot.
 
 <Note>
-  A run bills the full tracked cap plus your add-on prompts, regardless of how many prompts are currently visible. See [How credits work](/reference/credits).
+  A run bills your full tracked cap plus your fixed prompts, regardless of how many prompts are currently in the list. See [the GEO billing rule](/reference/credits#the-geo-billing-rule).
 </Note>
 
-Saved prompts don't appear in results until the next run. When that happens, the overview shows a **stale prompts** banner.
+Saved prompts don't appear in results until the next run. Until then, the page shows a banner saying how many new prompts aren't in this report yet.
 
 ## Next steps
 

@@ -1,30 +1,37 @@
 ---
-title: Deploy
-description: Put your chat agent on your website with a single script tag.
+title: Deploy your chat agent
+sidebarTitle: Deploy
+description: Put your chat agent on your website as a floating widget, an always-open iframe, or a modal opened by your own button.
 icon: code
 ---
 
-The **Connect** tab holds the deployment snippets. Pick the version that matches how you want the agent to appear, copy the code, and paste it into your site.
+The **Connect** tab holds the deployment snippets. Under **Available Versions**, pick how you want the agent to appear, copy the code with its copy button, and paste it into your site.
 
-{/* IMAGE: Connect tab with embed code */}
+<Note>
+  Always copy your snippet from the Connect tab. It already contains your agent's ID and the right script address. The examples on this page show the shape only, with `YOUR_CHATBOT_ID` standing in for your own ID.
+</Note>
+
+<Frame>
+  <img src="/images/support/chat-agent-connect.jpg" alt="Chat agent Connect tab with the Widget, iframe and Modal versions and the widget script" />
+</Frame>
 
 ## Choose a version
 
 <CardGroup cols={3}>
-  <Card title="Widget" icon="comment">
+  <Card title="Widget" icon="comment" href="#widget">
     **Recommended.** Floating chat button on every page, opens when clicked.
   </Card>
-  <Card title="iframe" icon="display">
+  <Card title="iframe" icon="display" href="#iframe">
     Always-open assistant embedded directly on a page.
   </Card>
-  <Card title="Modal" icon="arrow-pointer">
+  <Card title="Modal" icon="arrow-pointer" href="#modal">
     Opens in a larger window when your own button is clicked.
   </Card>
 </CardGroup>
 
 ## Widget
 
-Paste this once, anywhere in your HTML — before `</body>` is conventional. It loads asynchronously and won't block your page.
+Paste this once into the `<head>` of your site. It loads asynchronously, so it won't slow your page down.
 
 ```html
 <script
@@ -38,7 +45,7 @@ The `data-bot-id` in your own snippet is filled in for you; copy it from the Con
 
 ## iframe
 
-Embeds the assistant inline, always open. Use it on a dedicated support or help page.
+Embeds the assistant inline, always open. Paste it where you want the assistant to appear, such as a dedicated agent page, a support page or a landing page. You can change its width, height and look with CSS.
 
 ```html
 <iframe
@@ -55,13 +62,9 @@ Embeds the assistant inline, always open. Use it on a dedicated support or help 
 
 ## Modal
 
-Two pieces. Add the container where your trigger button should sit:
+The modal needs two pieces: a script and a container for the button. The script's `data-container-id` must match the container's `id`.
 
-```html
-<div id="chat-agent"></div>
-```
-
-Then load the script with the container id:
+First, add the script. Put it in the `<head>` to use the modal across your site, or in the `<body>` of a single page:
 
 ```html
 <script
@@ -72,17 +75,25 @@ Then load the script with the container id:
 </script>
 ```
 
+Then add the container exactly where you want the button to show:
+
+```html
+<div id="chat-agent"></div>
+```
+
+Set the button's label and colours on **Info & Appearance → Appearance**, under **Modal Button**.
+
 ## Before you go live
 
 <Steps>
   <Step title="Confirm knowledge is trained">
-    The Knowledge tab should show no failed or pending items.
+    No knowledge banner, such as **Training underway** or **Some knowledge source items failed to train**, shows above the agent's tabs. See [Knowledge](/support/chat-agent/build#knowledge).
   </Step>
   <Step title="Test in preview">
-    Use **Open preview** and ask the questions your visitors actually ask.
+    On **Info & Appearance → Testing**, choose **Open preview** and ask the questions your visitors actually ask.
   </Step>
   <Step title="Set allowed domains">
-    Restrict the widget to your own domains on the Info & Appearance tab.
+    Your workspace's website is allowed by default. Add any other domains, such as your staging site, under **Info & Appearance → Advanced Settings → Allowed Domains**.
   </Step>
   <Step title="Deploy to staging first">
     Confirm placement and theming before production.
@@ -93,25 +104,31 @@ Then load the script with the container id:
 
 | Platform | Where the script goes |
 | --- | --- |
-| **WordPress** | Theme footer, or a header/footer scripts plugin |
-| **Shopify** | `theme.liquid`, before `</body>` |
-| **Webflow** | Project settings → Custom code → Footer code |
+| **WordPress** | Theme header, or the header section of a header/footer scripts plugin |
+| **Shopify** | `theme.liquid`, before `</head>` |
+| **Webflow** | Project settings → Custom code → Head code |
 | **Next.js / React** | A `<Script>` tag in your root layout |
 | **Squarespace / Wix** | Settings → Custom code injection |
+
+Menu names on these platforms change over time. If yours look different, find the setting that adds code to the head of every page.
 
 ## Troubleshooting
 
 <AccordionGroup>
   <Accordion title="The widget doesn't appear">
-    Check the current domain is in **Allowed domains**, confirm the agent isn't disabled in **Settings**, and look for script errors in your browser console.
+    Check the current domain is in **Allowed Domains** (Info & Appearance → Advanced Settings), confirm **Disable Chatbot** in **Settings** shows the chatbot as enabled, and look for script errors in your browser console.
   </Accordion>
   <Accordion title="It appears but can't answer anything">
     The agent has no trained knowledge, or none is linked on its Knowledge tab. See [Knowledge Source](/workspace/knowledge-source).
   </Accordion>
-  <Accordion title="Branding still shows after switching plan">
-    **Show branding** is a per-agent toggle on Info & Appearance. Turn it off and save.
+  <Accordion title="The Powered by Botric badge still shows">
+    **Show Branding** is a per-agent toggle under **Info & Appearance → Advanced Settings**. Turn it off and choose **Save Changes**.
   </Accordion>
 </AccordionGroup>
+
+More fixes: [Troubleshooting → Chat agent](/reference/troubleshooting#chat-agent).
+
+## Next steps
 
 <CardGroup cols={2}>
   <Card title="Agent analytics" icon="chart-simple" href="/support/chat-agent/analytics">

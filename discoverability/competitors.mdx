@@ -1,54 +1,46 @@
 ---
 title: Competitors
-description: Benchmark your AI visibility against the competitors you selected.
+description: Benchmark how often AI names you against the competitors you track and the brands AI finds on its own — rank, mention rate, share of voice and the questions you lose.
 icon: swords
 ---
 
-Competitors puts your GEO performance side by side with the set you chose in your [brand profile](/workspace/brand-profile). A score in isolation says little; a score against the people you lose deals to says everything.
+Competitors puts your AI visibility side by side with your competitors: the ones you track from your [brand profile](/workspace/brand-profile), and the brands AI names on its own. A score in isolation says little; a score against the people you lose deals to says everything.
 
-{/* IMAGE: Competitors benchmark */}
+Every number is an average over the scans you pick in the top bar: **Latest scan**, **Last 4 scans** or **Last 8 scans**.
 
-## Tabs
+<Frame>
+  <img src="/images/visibility/competitors.jpg" alt="Competitors page with your rank, mention rate over the last scans and share of voice" />
+</Frame>
 
-| Tab | Purpose |
+## The page at a glance
+
+There are no tabs. From top to bottom:
+
+| Section | What it shows |
 | --- | --- |
-| **Benchmark** | Headline comparison across your selected competitors |
-| **All competitors** | Everyone named in the answers, including brands you never listed |
-| **Deep analysis** | Prompt-level and source-level detail |
+| **Your rank**, **Mention rate**, **Share of voice**, **Gap to** *leader* | Where you place among every brand AI names, how often AI answers name you, your share of all brand mentions, and your distance to the most-named competitor |
+| **Mention rate** trend | You against your competitors, scan by scan |
+| **Share of voice** | Who owns the AI conversation: of all brand mentions across your tracked prompts, the share each brand got |
+| **Head to head** | You against every competitor |
+| **Model-by-model gap** | Per AI model, your mention rate minus each competitor's |
+| **Questions you lose** | Prompts where a competitor was named and you weren't |
 
-Each tab is deep-linkable via `?tab=`.
+## Head to head
 
-## Benchmark
+Each row shows a brand's **GEO score** (only for brands analysed in depth), **Mention rate** and **Share of voice**. Filter by **All**, **Tracked** or **AI-found**:
 
-Your GEO score, mention count and per-platform performance against each competitor. Sparklines show direction over time, so you can see who's gaining on you.
+- **Tracked** brands come from your Brand Profile. You can track up to five.
+- **AI-found** brands are ones the scan found in answers on its own. This is where you discover the competitor you didn't know you had — someone the models consider an alternative to you even though they never come up in sales calls.
 
-**Share of voice** turns raw mentions into proportions: of all brand mentions across your tracked prompts, what fraction was yours?
+Choose **+ Track** on an AI-found brand to start tracking it. **Show all** lists every AI-found brand. Select a row to open **You vs** *competitor*: their rate and yours, the models they lead, the gap per scan, and **Sites listing them, not you**.
 
-## Competitor heatmap
+## Model-by-model gap
 
-You and every competitor scored on every AI platform in one grid. Platform-specific weaknesses jump out — being strong on ChatGPT and invisible on Perplexity is a common and fixable pattern.
+Each cell is your mention rate on that AI model minus the competitor's, in percentage points. Blue means you lead; grey means they lead. Select any cell to see the questions you lost to them on that model. Being strong on ChatGPT and invisible on Perplexity is a common and fixable pattern.
 
-## All competitors
+## Questions you lose
 
-Every brand the AI answers named, not just the ones you benchmark. This is where you discover the competitor you didn't know you had — someone the models consider an alternative to you even though they never come up in sales calls.
-
-<Tip>
-  Brands appearing here consistently are worth adding to your benchmark set in [Brand Profile](/workspace/brand-profile).
-</Tip>
-
-## Deep analysis
-
-<AccordionGroup>
-  <Accordion title="Gap matrix">
-    Every tracked prompt against every competitor, showing who was named and who was cited. Reading a row tells you who owns a prompt; reading a column tells you where a competitor is strong.
-  </Accordion>
-  <Accordion title="Missing prompts">
-    Prompts where a competitor appears and you don't at all. The most direct list of ground you've conceded.
-  </Accordion>
-  <Accordion title="Sources gap">
-    Domains that cite a competitor but never cite you. Each one is a concrete outreach or content target.
-  </Accordion>
-</AccordionGroup>
+Each row is a prompt where at least one competitor appeared in the AI answer and you didn't. It shows the AI models that left you out and the competitors named instead. Tick the ones to fix and choose **Write answers** to send them to the Content Agent.
 
 ## Turning this into work
 
@@ -56,14 +48,14 @@ Every brand the AI answers named, not just the ones you benchmark. This is where
   <Step title="Pick one competitor">
     The one closest to you, not the market leader. Gains are available there.
   </Step>
-  <Step title="Pull their missing prompts">
-    Those are prompts you can realistically win.
+  <Step title="Open Questions you lose">
+    Those are prompts you can realistically win. Tick them and choose **Write answers**.
   </Step>
-  <Step title="Read the sources they own">
-    If three publications cite them and none cite you, that's a PR brief, not a content brief.
+  <Step title="Read the sites that list them">
+    Select the competitor in **Head to head** and check **Sites listing them, not you**. If three publications list them and none list you, that's a PR brief, not a content brief.
   </Step>
   <Step title="Ship and re-run">
-    Compare the benchmark across runs to see whether the gap closed.
+    Watch the **Mention rate** trend across scans to see whether the gap closed.
   </Step>
 </Steps>
 

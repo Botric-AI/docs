@@ -1,13 +1,55 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "willow",
+  "theme": "maple",
   "name": "botric.ai",
   "colors": {
-    "primary": "#2662D9",
-    "light": "#2662D9",
-    "dark": "#3E7FFF"
+    "primary": "#3B82F6",
+    "light": "#429AFF",
+    "dark": "#0B64F3"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Onest",
+      "weight": 600
+    },
+    "body": {
+      "family": "DM Sans"
+    }
+  },
+  "appearance": {
+    "default": "system"
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#090A0C"
+    }
+  },
+  "styling": {
+    "codeblocks": "system"
   },
   "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Book a walkthrough",
+        "href": "https://calendly.com/botric-ai/30min"
+      },
+      {
+        "label": "Support",
+        "href": "mailto:support@botric.ai"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Open app",
+      "href": "https://app.botric.ai"
+    }
+  },
   "navigation": {
     "tabs": [
       {
@@ -16,6 +58,7 @@
           {
             "group": "Get Started",
             "pages": [
+              "index",
               "introduction",
               "getting-started/quickstart",
               "getting-started/account-setup",
@@ -28,35 +71,35 @@
             "group": "Workspace",
             "pages": [
               "workspace/dashboard",
+              "workspace/ask",
               "workspace/brand-profile",
-              "workspace/knowledge-source",
-              "workspace/reports",
-              "workspace/analytics",
-              "workspace/integrations"
+              "workspace/knowledge-source"
             ]
           },
           {
             "group": "Search",
             "pages": [
               "search/site-audit",
-              "search/geo-audit"
+              "search/geo-audit",
+              "search/domain-overview"
             ]
           },
           {
-            "group": "Discoverability",
+            "group": "Visibility",
             "pages": [
               {
                 "group": "AI Visibility (GEO)",
                 "pages": [
                   "discoverability/ai-visibility/overview",
-                  "discoverability/ai-visibility/prompts",
-                  "discoverability/ai-visibility/content-gaps",
-                  "discoverability/ai-visibility/recommendations"
+                  "discoverability/ai-visibility/recommendations",
+                  "discoverability/ai-visibility/content-gaps"
                 ]
               },
+              "discoverability/ai-visibility/prompts",
               "discoverability/prompt-research",
               "discoverability/citations",
-              "discoverability/competitors"
+              "discoverability/competitors",
+              "workspace/analytics"
             ]
           },
           {
@@ -84,11 +127,19 @@
             ]
           },
           {
+            "group": "More",
+            "pages": [
+              "workspace/reports",
+              "workspace/integrations"
+            ]
+          },
+          {
             "group": "Account & Billing",
             "pages": [
               "account/profile",
               "account/workspaces",
               "account/manage-admins",
+              "account/api",
               "account/plans",
               "account/subscription",
               "account/credits",
@@ -105,37 +156,6 @@
             ]
           }
         ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "App",
-          "href": "https://app.botric.ai",
-          "icon": "browser"
-        },
-        {
-          "anchor": "Book a walkthrough",
-          "href": "https://calendly.com/botric-ai/30min",
-          "icon": "calendar"
-        },
-        {
-          "anchor": "Support",
-          "href": "mailto:support@botric.ai",
-          "icon": "envelope"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "App",
-        "href": "https://app.botric.ai"
       }
     ]
   },

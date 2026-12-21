@@ -1,53 +1,67 @@
 ---
 title: Onboarding
-description: The four-step wizard that reads your website, builds your brand profile, and starts your first audit.
+description: The setup wizard that reads your website, builds your brand profile, finds your competitors and starts your first audit.
 icon: wand-magic-sparkles
 ---
 
-Onboarding runs the first time you sign in, and again whenever you add a workspace. Nothing is saved to your account until the final step — you can move backwards and change anything.
+Onboarding runs the first time you sign in, and again whenever you add a workspace. Your workspace isn't created until the final step — you can move backwards and change anything.
+
+A brand-new account sees up to six steps: **Website Setup**, **About You**, **Brand Context**, **How You Found Us**, **Competitors** and **Choose Plan**. About You and How You Found Us are optional. When you add another workspace later, you only see **Website Setup**, **Brand Context** and **Competitors**.
 
 {/* IMAGE: Onboarding wizard, step 1 */}
 
-## Step 1 — Website
+## Website Setup
 
-Three fields:
+Four fields:
 
-- **Workspace name** — how this brand appears in the workspace switcher.
 - **Website URL** — the site Botric will read, audit and track.
-- **Target market** — a single country. Competitor discovery and prompt generation are anchored to this market, and your GEO scores are reported for it.
+- **Workspace Name** — how this brand appears in the workspace switcher. It fills in from your URL and must be unique.
+- **Where are your customers?** — a single country. Competitor discovery and prompt generation are anchored to this market, and your GEO scores are reported for it.
+- **Search language** — the language of the prompts Botric tracks for you.
 
 As soon as you continue, Botric starts reading the site in the background: it pulls your favicon, extracts a brand colour palette from it, and runs a business-profile analysis.
 
 <Note>
-  If you already have a paid subscription, this step also shows the credit cost of creating a workspace and warns you when your balance is short. See [How credits work](/reference/credits).
+  If you already have a plan, this step warns you when you don't have enough credits to create the workspace (its first Site Audit and AI Visibility report). It shows the credits needed and your balance, with **Buy credits** and **Upgrade** buttons. See [How credits work](/reference/credits#workspace-creation).
 </Note>
 
-## Step 2 — Brand
+## About You (optional)
 
-Botric pre-fills what it learned from your site. Review it carefully — every downstream agent reads this profile.
+New accounts get three quick questions while Botric reads the site: **What's your main goal?**, **Your role** and **AI engines you care about**. Answer them, or choose **Skip for now**.
+
+## Brand Context
+
+Botric pre-fills what it learned from your site. Review it carefully — every downstream agent reads this profile. On the left, a read-only **Visibility Snapshot** shows your site's Domain Authority, Backlinks, Organic Traffic and Referring Domains.
 
 | Field | What it drives |
 | --- | --- |
-| **Brand name** | How the AI engines are asked about you, and how mentions are matched |
-| **Brand summary** | The positioning your AI answers are measured against |
-| **Core topics** (up to 5) | Competitor discovery, prompt generation and content topics |
-| **Brand colours** | Chat agent theming, extracted from your favicon |
+| **Brand/Website Name** | How the AI engines are asked about you, and how mentions are matched |
+| **Summary** | The positioning your AI answers are measured against |
+| **Topics** (up to 5, at least 1) | Competitor discovery, prompt generation and content topics |
+| **Other names you're known by** (optional, up to 10) | Short forms, abbreviations and former names. An AI answer that uses one counts as a mention of you |
+| **Brand Colors** (Primary, Secondary, Accent) | Chat agent theming, extracted from your favicon |
 
-Topics are ordered — the first is treated as primary. You can add, remove and reorder them.
+Topics keep the order you add them in — the first is treated as primary. You can add and remove them, and you need at least one to continue.
 
 <Tip>
   Accuracy here beats speed. A vague summary produces vague prompts, and vague prompts produce a GEO score that doesn't reflect your real market.
 </Tip>
 
-## Step 3 — Competitors
+## How You Found Us (optional)
 
-Botric searches for competitors against each of your core topics and pre-selects up to **five**, split across your topics rather than filled by whichever topic returned results first.
+New accounts are asked **Where did you first hear about us?** while competitors load. Choose **Skip** if you'd rather not say.
+
+## Competitors
+
+Botric searches for competitors against each of your topics and pre-selects up to **five**, split across your topics rather than filled by whichever topic returned results first.
 
 You can:
 
-- Toggle any suggestion on or off (five selected, maximum).
-- Add a competitor manually by name and website.
-- Retry the search if it failed or returned nothing useful.
+- Tick or untick any suggestion (five selected, maximum).
+- Add your own competitor by name and website. If you have more than one topic, also pick the topic it competes on.
+- Choose **Try again** if the search failed, or **Search again** for a fresh list. If the search is slow, choose **Add competitors yourself**.
+
+You need at least one competitor selected to continue.
 
 Only the selected set is used for benchmarking, share of voice and gap analysis.
 
@@ -55,19 +69,13 @@ Only the selected set is used for benchmarking, share of voice and gap analysis.
   Editing your brand profile and coming back regenerates the competitor list. Unchanged profiles skip the re-run so going back and forward is instant.
 </Note>
 
-## Step 4 — Pages
+## Choose Plan
 
-Botric crawls your site for internal links and groups them. Select the pages the first Site Audit should analyse.
+**Brand-new accounts** finish with **Choose Plan**. Nothing is created until a plan is active — so if you leave here, you don't end up with a half-built workspace. Choose **Continue with Free** (no card needed). Or pick a paid plan, then choose **Start 7-day trial**: you add a card, and it's only charged if you keep the plan.
 
-<Tip>
-  Include your homepage, your main product or service pages, and your pricing and about pages. Those are the pages AI engines cite most often.
-</Tip>
+Your plan also sets how many pages your first Site Audit covers. Botric picks those pages itself, starting with your home page, so there's no page step.
 
-## Plan selection
-
-**Brand-new accounts** go to the plans screen after step 4. Nothing is created until a plan is active — so if you leave here, you don't end up with a half-built workspace. Pick **Free**, or start a paid plan with a **7-day trial**.
-
-**Existing subscribers** skip this screen. The workspace, site and first runs are created immediately.
+**Existing subscribers** skip this step. The workspace, site and first runs are created immediately.
 
 <Card title="Compare plans" icon="credit-card" href="/account/plans">
   What each tier includes and how trials work.
@@ -78,11 +86,11 @@ Botric crawls your site for internal links and groups them. Select the pages the
 1. The workspace is created and your favicon becomes its icon.
 2. The site is created, carrying your business profile, competitors and target market.
 3. Your tracked prompt set is generated from your topics.
-4. **Site Audit** starts on the pages you chose.
-5. **AI Visibility (GEO)** starts in parallel.
-6. You land on **Get Started** in the new workspace.
+4. **Site Audit** starts on the pages Botric picked.
+5. **AI Visibility (GEO)** starts straight after.
+6. You land on the workspace **Dashboard**. Its cards fill in as the runs finish.
 
-Both runs take a few minutes. If the GEO run fails to start, the AI Visibility page offers an inline retry.
+Both runs take a few minutes. If the GEO run fails to start, choose **Run Analysis** on the AI Visibility page.
 
 ## Changing things later
 
@@ -94,5 +102,16 @@ Everything onboarding collected is editable:
   </Card>
   <Card title="Site Audit" icon="globe" href="/search/site-audit">
     Re-run the audit or change which pages are crawled.
+  </Card>
+</CardGroup>
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="Workspace dashboard" icon="gauge" href="/workspace/dashboard">
+    Where you land after onboarding, and what every card means.
+  </Card>
+  <Card title="Navigating Botric" icon="compass" href="/getting-started/navigation">
+    The sidebar, top bar and workspace switcher.
   </Card>
 </CardGroup>

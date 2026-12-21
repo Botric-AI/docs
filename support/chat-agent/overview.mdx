@@ -1,16 +1,19 @@
 ---
 title: Chat Agent overview
-description: An AI assistant on your website, trained on your own content.
+sidebarTitle: Overview
+description: An AI assistant for your website that answers from your own content and captures leads, tickets and bookings.
 icon: robot
 ---
 
 A chat agent answers your visitors from your [knowledge sources](/workspace/knowledge-source) — your docs, policies, FAQs and product pages — rather than from general knowledge. It captures leads, opens tickets and books meetings while it does it.
 
-{/* IMAGE: Chat agent on a website */}
+<Frame>
+  <img src="/images/support/chat-agent-preview.jpg" alt="Chat agent preview showing the chat window with welcome messages" />
+</Frame>
 
 ## The agent list
 
-The Chat Agent page lists every agent in the workspace, with **Total agents**, **Total messages** and each agent's status. From here you create a new agent or open an existing one.
+The **Chat Agents** page lists every agent in the workspace. Three counts sit at the top: **Total Agents**, **Linked Agents** (agents with at least one knowledge source connected) and **Total Messages**. Each agent card shows **Active** or **Disabled**. Choose **View Details** to open the agent, or **View Analytics** to see its [analytics](/support/chat-agent/analytics).
 
 ## Building one
 
@@ -19,31 +22,29 @@ The Chat Agent page lists every agent in the workspace, with **Total agents**, *
     Load your content into [Knowledge Source](/workspace/knowledge-source) and wait for training. An agent with nothing to read can't answer anything.
   </Step>
   <Step title="Create the agent">
-    Name it and open its detail page.
+    Choose **Add Chat Agent**, enter a **Name** and pick a **Purpose**: Customer Support, FAQ & Help, Lead Generation, Sales Assistant, Onboarding, Internal Help Desk or Custom. Choose **Create & Configure**. Botric connects all of the workspace's knowledge sources to the new agent and opens its page.
   </Step>
   <Step title="Configure it">
     Six tabs: **Info & Appearance**, **Knowledge**, **Channels**, **FAQs**, **Connect** and **Settings**.
   </Step>
   <Step title="Test it">
-    Use the preview to ask real questions before anyone else does.
+    On **Info & Appearance → Testing**, open the preview link and ask real questions before anyone else does.
   </Step>
   <Step title="Deploy">
-    Copy one script tag onto your site.
+    Copy the snippet from the **Connect** tab onto your site.
   </Step>
 </Steps>
 
 ## The six tabs
 
-| Tab | What it covers |
-| --- | --- |
-| **Info & Appearance** | Details and look — name, messages, colours, widget mode |
-| **Knowledge** | Which knowledge sources the agent uses |
-| **Channels** | Tools the agent can offer — tickets, leads, bookings, web search |
-| **FAQs** | Auto-generated question and answer pairs |
-| **Connect** | Deployment snippets |
-| **Settings** | Behaviour, enable/disable and deletion |
-
-[Build & customize](/support/chat-agent/build) covers the first two and the last; [Channels](/support/chat-agent/channels) and [Deploy](/support/chat-agent/deploy) have their own pages.
+| Tab | What it covers | Docs page |
+| --- | --- | --- |
+| **Info & Appearance** | Names, messages, icons, widget mode, colours, allowed domains and a preview link | [Build & customise](/support/chat-agent/build) |
+| **Knowledge** | Which knowledge sources the agent uses | [Build & customise](/support/chat-agent/build) |
+| **Channels** | Tools the agent can offer — tickets, leads, support forms, web search, bookings, a welcome popup and exit intent | [Channels](/support/chat-agent/channels) |
+| **FAQs** | Question and answer pairs generated from your knowledge, plus your own | [Build & customise](/support/chat-agent/build) |
+| **Connect** | Embed snippets for the widget, iframe and modal | [Deploy](/support/chat-agent/deploy) |
+| **Settings** | Turn the agent off or on, and delete it | [Build & customise](/support/chat-agent/build) |
 
 ## What the agent produces
 
@@ -53,12 +54,21 @@ Everything the agent does lands in [Conversations](/support/conversations):
 | --- | --- |
 | Every session and its messages | Logs |
 | Support requests it opened | Tickets |
-| Contact details it captured | Leads |
+| Contact details it captured, plus Support Form submissions from your own site | Leads |
 | Meetings it booked | Calls |
 
 ## Plan requirements
 
-Chat agents need a plan that grants at least one chatbot. On the Free plan the sidebar item shows an **Upgrade** badge. Your plan also sets how many agents you can have, how long message history is retained, and whether you can remove Botric branding.
+Chat agents need a paid plan. Free includes none, so on Free the **Chat Agent** item in the sidebar shows an **Upgrade** badge.
+
+| | Bit | Byte | Infinity |
+| --- | --- | --- | --- |
+| Chat agents | 1 | 1 | 5 |
+| Message history | 60 days | 90 days | 120 days |
+
+The agent limit counts agents across all your workspaces. When you reach it, **Add Chat Agent** shows **Upgrade**, or **Limit reached** if no higher plan is available.
+
+Chat agent messages use credits: 100 credits for every 200 messages. See [How credits work](/reference/credits).
 
 <Card title="Compare plans" icon="credit-card" href="/account/plans">
   Chatbot limits and message history by plan.
@@ -67,8 +77,8 @@ Chat agents need a plan that grants at least one chatbot. On the Free plan the s
 ## Next steps
 
 <CardGroup cols={2}>
-  <Card title="Build & customize" icon="palette" href="/support/chat-agent/build">
-    Name, messages, appearance and behaviour.
+  <Card title="Build & customise" icon="palette" href="/support/chat-agent/build">
+    Names, messages, appearance, knowledge and FAQs.
   </Card>
   <Card title="Deploy" icon="code" href="/support/chat-agent/deploy">
     Widget, iframe and modal snippets.

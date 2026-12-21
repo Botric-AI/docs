@@ -4,25 +4,50 @@ description: Crawl your site, score its technical health, and get a ranked list 
 icon: globe
 ---
 
-Site Audit is the technical foundation. It crawls the pages you nominate, grades each one, and rolls everything into a single **Site Health** score out of 100.
+Site Audit is the technical foundation. It crawls a set of pages on your site, grades each one, and rolls everything into a single Site Audit score out of 100. It checks classic search signals and also whether AI engines can reach and read your pages.
 
 Your first audit runs automatically at the end of [onboarding](/getting-started/onboarding).
 
-{/* IMAGE: Site Audit report, Overview tab */}
+<Frame>
+  <img src="/images/search/site-audit.jpg" alt="Site Audit report Overview tab with the score gauge, domain profile and audit totals" />
+</Frame>
 
 ## Running an audit
 
-From the Site Audit page choose **Resync audit** to run a fresh crawl. The cost in credits is shown on the button before you commit.
+Choose **Resync audit** in the tab bar to audit the same pages again. Hover over the button to see the credit cost. A run costs the same however many pages it covers.
 
-While a run is in flight, a progress banner sits under the tab bar and the top bar shows **Scanning…**. You can navigate away — the run continues and the sidebar badge updates when it finishes.
+While a run is in progress, a card reads **Auditing your site**, the button shows **Syncing…** and **Site Audit** in the sidebar shows a spinner. You can leave the page — the run carries on. When it finishes, a pop-up compares the new run with your previous one.
+
+If a run fails, the page shows **Audit failed** with a **Retry Audit** button.
 
 <Note>
   A Site Audit run costs credits. If your balance is short, Botric blocks the run and offers to top up. See [How credits work](/reference/credits).
 </Note>
 
+## Choosing which pages are audited
+
+Botric picks the pages for your first audit during onboarding. To change them:
+
+<Steps>
+  <Step title="Start a new audit">
+    Choose the pencil icon (**Edit site**) in the tab bar. A **New SEO Audit** card opens.
+  </Step>
+  <Step title="Find your pages">
+    If you've audited before, Botric fetches your site's pages straight away and pre-selects the ones from your last run. Otherwise choose **Fetch Links**. The crawl usually takes 10–30 seconds.
+  </Step>
+  <Step title="Pick pages">
+    Pages are grouped into tabs by site section. Tick pages one at a time, use the **Select all** box at the top of a group, or choose **All** or **None**. The card shows the most pages your plan allows in one audit.
+  </Step>
+  <Step title="Run it">
+    Choose **Run Audit**. The button shows how many pages you've picked.
+  </Step>
+</Steps>
+
+**Resync audit** always re-runs the pages from your latest audit.
+
 ## Reading the score
 
-The hero card shows Site Health out of 100 on a gauge, alongside the change since your previous audit.
+The **Audit Overview** card shows your Site Audit score out of 100 on a gauge, with the change since your last audit (for example *+4 pts since last audit*) and a short verdict.
 
 | Score | Band |
 | --- | --- |
@@ -31,49 +56,56 @@ The hero card shows Site Health out of 100 on a gauge, alongside the change sinc
 | 70–79 | Fair |
 | 0–69 | Needs improvement |
 
-Alongside it: **Total URLs**, **Audited URLs**, **Total issues**, **Critical issues** and **Error pages**, plus domain metrics — **Domain Authority**, **Backlinks**, **Referring Domains** and **Organic Traffic**.
+If one serious failure is concentrated in part of your site, the score is capped rather than averaged, and the card says why: *Held at N because of …*.
 
-**Potential gain** estimates how far your overall score would rise if you fixed every issue in a category. It's the fastest way to decide where to start.
+The same card has two more columns:
+
+- **Domain profile** — **Domain Authority**, **Backlinks**, **Organic Traffic** and **Referring Domains**.
+- **This audit** — **Total URLs** (every internal page found on your site), **Selected URLs**, **Audited URLs**, **Error pages**, **Total issues** and **Critical issues**. Select **Audited URLs**, **Error pages**, **Total issues** or **Critical issues** to open the matching list.
+
+Further down the Overview tab, **Category Scores** shows how many points you could gain overall (*Up to +N pts available to gain*) and how many each category could add (*+N potential*). It's the fastest way to decide where to start.
 
 ## Report tabs
 
-<AccordionGroup>
-  <Accordion title="Overview">
-    Hero score, category score bars, domain analytics, top priorities and the page-level grade distribution. Below that, a preview of your three most recent audits with a link to the full [run history](/workspace/reports).
-  </Accordion>
-  <Accordion title="AI Crawlability">
-    Whether AI engines can actually reach your content:
+The report has four tabs: **Overview**, **Technical Audit**, **Priority Fixes** and **Page Reports**. **Audit History** sits below every tab.
 
-    - **Site crawlable** — are crawlers permitted?
-    - **Sitemap found** — is a sitemap published and reachable?
-    - **Resources accessible** — can crawlers load the assets a page needs?
-    - **Crawl delay** — is anything throttling them?
+### Overview
 
-    This tab also lists AI engine citations detected for the site.
+From top to bottom:
 
-    <Tip>
-      Fix crawlability before anything else. An AI engine that can't read a page will never cite it, however good the content is.
-    </Tip>
-  </Accordion>
-  <Accordion title="Technical Audit">
-    The full issue list, filterable by severity — **All**, **Critical**, **High**, **Medium**, **Low** — and groupable by category. Each issue expands to show:
+- **Audit Overview** — the score card described above.
+- **Indexability** — can Google open, accept and keep each page? A wheel shows how many of its checks pass. A page that fails here can't rank or be cited by AI.
+- **AI Readiness** — can ChatGPT, Claude, Perplexity and Copilot get in, and read your pages once they do? It shows two category scores, **AI Crawlability** and **AI Readiness**, then two parts:
+  - **Who can get in** — each AI engine in three lanes: **Finds you in search** (scored), **Opens a shared link** and **Learns from your site**. Blocking an engine from training on your site is your choice and doesn't affect its answers.
+  - **What AI sees on your pages** — compares a page as a person sees it with what an AI crawler gets, with readability checks run on every page.
+- **Crawl readiness** — what your robots.txt allows every crawler, search and AI alike. Each check shows as a pass or a failure: **Site crawlable** or **Site blocked**, **Resources accessible** or **Resources blocked**, **No crawl delay** or **Crawl delay set**, and **Sitemap found** or **No sitemap**. Choose **View robots.txt** to read the file.
+- **Top Priority Fixes** — the first fixes to make, when there are any.
+- **Page Reports** — a preview of your weakest pages.
+- **Category Scores** — all ten scoring categories, each with its share of the Site Audit score. Select a category to see its details and pages.
 
-    - **Impact** — how much it costs you
-    - **Why it matters** — the reasoning
-    - **How to fix** — concrete remediation steps
-    - The affected URLs
-  </Accordion>
-  <Accordion title="Priority Fixes">
-    The same issues, ranked by expected score improvement rather than by severity. Work top-down.
-  </Accordion>
-  <Accordion title="Page Reports">
-    Every crawled page with its own score and grade. Group by URL path segment to spot a whole section of the site dragging the average down, and open any page to see its specific issues.
-  </Accordion>
-</AccordionGroup>
+<Tip>
+  Fix AI Crawlability before anything else. An AI engine that can't read a page will never cite it, however good the content is.
+</Tip>
+
+### Technical Audit
+
+The full issue list. Filter it by severity (**All**, **Critical**, **High**, **Medium**, **Low** or **Advisory**) and by **Category**. Open an issue to see the pages it affects and, where available:
+
+- **Why it matters** — the reasoning
+- **Impact** — how much it costs you
+- **How to fix** — concrete remediation steps
+
+### Priority Fixes
+
+The same issues, grouped by severity: **Critical**, **High**, **Medium**, **Low** and **Advisory (not scored)**. Each fix shows the effort involved, how many pages it affects and, where it counts, how many points it adds to your Site Audit score. Open one for the guidance and the list of affected pages. Work from the top down.
+
+### Page Reports
+
+Every audited page with its grade, title, headings, word count, image count, score and number of issues. Group by URL path segment to spot a whole section of the site dragging the average down, and open any page to see its specific issues. **Open Page Agent** turns these issues into ready-to-paste fixes.
 
 ## Page grades
 
-Each page gets a letter grade with sub-grades, and the distribution chart shows how your pages fall across the bands.
+Each page gets a letter grade with sub-grades, shown in **Page Reports**.
 
 | Band | Score | Sub-grades |
 | --- | --- | --- |
@@ -84,23 +116,30 @@ Each page gets a letter grade with sub-grades, and the distribution chart shows 
 
 ## Managing sites
 
-The Site Audit list page holds the sites in this workspace. From it you can **add a site**, **edit** one, or **delete** one.
+Site Audit opens straight onto the first site in your workspace. If the workspace has no site yet, the page asks you to add one: enter the **Website URL** and an optional **Display Label**, then choose **Add Site**. To change which pages are audited, see [Choosing which pages are audited](#choosing-which-pages-are-audited).
 
 <Warning>
   Deleting a site removes its audit history and its GEO reports along with it.
 </Warning>
 
-## Downloading and comparing
+## Downloads and older runs
 
-**Download report** exports a completed audit. **Compare** puts two runs side by side so you can show exactly what a fix moved.
+The download icon in the tab bar (**Download report**) offers **Download JSON** (for AI coding agents) or **Download PDF** (for humans). On some plans downloads are locked.
+
+There's no side-by-side compare view. Instead, a comparison pops up each time a new run finishes. To read an older run in full, open **Audit History** and choose **View**. **View full audit history** opens every run in [Reports](/workspace/reports).
 
 ## From audit to fixes
 
-Site Audit tells you what's wrong. [Page Agent](/content/page-agent) generates the actual fixes for an audited page.
+Site Audit tells you what's wrong. [Page Agent](/content/page-agent) generates the actual fixes for an audited page. Choose **Open Page Agent** on the Audit Overview card or the Page Reports tab to go straight there.
+
+## Next steps
 
 <CardGroup cols={2}>
   <Card title="GEO Audit" icon="gauge-high" href="/search/geo-audit">
-    The same idea, scored for AI citability rather than search.
+    A separate AI Readiness and Citability check for your site.
+  </Card>
+  <Card title="Domain Overview" icon="magnifying-glass-chart" href="/search/domain-overview">
+    Google traffic, keywords and top pages for any domain.
   </Card>
   <Card title="Page Agent" icon="table-cells" href="/content/page-agent">
     Turn audit findings into page-level content fixes.
