@@ -6,41 +6,51 @@ icon: telescope
 
 Tracked prompt slots are limited and every GEO run bills for all of them. Prompt Research lets you trial candidate prompts first, see how the platforms answer, and only then promote the ones worth tracking.
 
-{/* IMAGE: Prompt Research page */}
+<Frame>
+  <img src="/images/visibility/prompt-research.jpg" alt="Prompt Research with topic suggestions on the left and your prompts with test cost on the right" />
+</Frame>
+
+<Info>
+  **Plan:** Prompt Research is a paid-plan feature. Without it, the page shows **Prompt Research isn't on your plan** with an **Upgrade plan** button. Browsing topics and suggestions is free; testing costs **20 credits per prompt**.
+</Info>
 
 ## How it works
 
 <Steps>
   <Step title="Pick or add a topic">
-    The left column shows **Your topics** (from your [brand profile](/workspace/brand-profile)) and **Suggested topics**. **Generate more** appends fresh suggestions, and you can add your own.
+    In **Discover prompts**, choose **Generate topics** to create topics from your brand, or type one in **Add your own topic…** and choose **Add**. Topics show under **Your topics** and **Suggested topics**.
   </Step>
-  <Step title="Build a basket of prompts">
-    Add prompts to test — either from the suggestions for a topic, or by writing your own. Each prompt is tagged with a topic and an intent category. Duplicates are rejected.
+  <Step title="Build your prompt set">
+    Select a topic to see suggested prompts for it, and add the ones you want. **Regenerate** fetches new suggestions (the button shows 20 credits). Or write your own under **Your prompts**. Give each one a category (**General**, **Comparison**, **Commercial** or **Branded**) and a topic. Prompts can be up to 500 characters, and duplicates aren't added.
   </Step>
-  <Step title="Run">
-    Up to **10 prompts** per run, at **20 credits per prompt**. The cost is shown before you run.
+  <Step title="Test">
+    Up to **10 prompts** per run, at **20 credits per prompt**. The button shows the total before you run, for example **Test 5 prompts · 100 credits**.
   </Step>
   <Step title="Read the results">
-    Each prompt returns the platform answers, whether you were mentioned or cited, and which competitors appeared.
+    Prompts are tested on the AI engines your plan includes. Each prompt returns the platform answers, whether you were named or cited, and which competitors appeared. If a run fails, your credits are refunded automatically.
   </Step>
   <Step title="Import the winners">
-    Promote prompts worth monitoring into your tracked set. They're included from the next GEO run onward.
+    Choose **Import** on a result, or **Import all**. Then pick **Add to tracked prompts** (locked, so it runs every analysis; uses a tracked slot) or **Add as fixed prompt** (pinned in its own slot and never rewritten; paid plans). Imported prompts join your next AI Visibility run.
   </Step>
 </Steps>
 
 ## Reading results
 
-Results use the same vocabulary as [Prompts](/discoverability/ai-visibility/prompts) — mentioned, cited, competitor-only, neither — so what you learn here transfers directly.
+Results use the same outcomes as [Prompts](/discoverability/ai-visibility/prompts) (named and cited, named not cited, cited not named, neither), so what you learn here transfers directly.
 
-Open a result for the full answer, its sources, and the competitors named. A run detail dialog holds everything for a completed run.
+<Frame>
+  <img src="/images/visibility/prompt-research-run.jpg" alt="Prompt Research run details with each prompt, its category, the per-engine named and cited result, and competitors" />
+</Frame>
 
-## Run history
+**Mention overview** sums up every prompt by engine. Below it, **Full responses** shows each answer with its sources and the competitors named. **Send to Content Agent** turns a result into a blog topic.
 
-Every run is kept with its status — **In progress**, **Completed**, **Failed**. Open a past run to re-read its results without paying to run it again.
+## Past runs
+
+**Past runs** keeps every run with its status: **In progress**, **Completed** or **Failed**. Open one to re-read its results and import from it, without paying to run it again.
 
 ## Import limits
 
-Add-on prompt slots are fixed per site and set by your plan. When you're at the cap, importing requires removing an existing add-on prompt or upgrading.
+Your plan sets how many slots you have. Importing into tracked prompts uses one of your tracked slots. Fixed prompts are paid-plan only: the plans table lists 5 on Bit and Byte, and 25 on Infinity (as "Addon prompts"). When a set is full, delete a prompt in Prompt Explorer on the [Prompts](/discoverability/ai-visibility/prompts) page, import into the other set, or upgrade.
 
 <Card title="Plans" icon="credit-card" href="/account/plans">
   Prompt caps by plan.
@@ -48,21 +58,25 @@ Add-on prompt slots are fixed per site and set by your plan. When you're at the 
 
 ## What to test
 
-<Tip>
-  Good candidates: comparison prompts naming you and a competitor; buyer-intent prompts with pricing or procurement language; locational prompts if you sell regionally; and the exact phrasing your sales team hears on calls.
-</Tip>
+**Good candidates**
 
-Bad candidates: prompts so broad that every answer is a listicle, and prompts that only your existing customers would type.
+- Comparison prompts naming you and a competitor.
+- Commercial prompts with pricing or procurement language.
+- Prompts about the region you sell in, if you sell regionally.
+- The exact phrasing your sales team hears on calls.
 
-## Availability
+**Poor candidates**
 
-Prompt Research is a paid-plan feature. Without it, the page shows an upgrade prompt.
+- Prompts so broad that every answer is a listicle.
+- Prompts that only your existing customers would type.
+
+## Next steps
 
 <CardGroup cols={2}>
-  <Card title="AI Visibility" icon="sparkles" href="/discoverability/ai-visibility/overview">
-    Where promoted prompts end up.
+  <Card title="Prompts" icon="messages" href="/discoverability/ai-visibility/prompts">
+    Where imported prompts are managed and their results show.
   </Card>
-  <Card title="Credits" icon="coins" href="/reference/credits">
+  <Card title="How credits work" icon="calculator" href="/reference/credits">
     What a research run costs.
   </Card>
 </CardGroup>

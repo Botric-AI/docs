@@ -6,44 +6,47 @@ icon: file-lines
 
 The Reports page is the archive. The Site Audit and AI Visibility overviews preview only their three most recent runs — this is where every run lives.
 
-{/* IMAGE: Reports page */}
+<Frame>
+  <img src="/images/workspace/reports.jpg" alt="Monthly report with visibility score, mention rate, citation rate, brand position, sentiment and visits from AI" />
+</Frame>
 
-## Site picker
+## Tabs and site picker
 
-One picker at the top scopes all three tabs to a site. Workspaces with a single site default to it.
+The page has three tabs: **Monthly Reports**, **AI Visibility (GEO)** and **Site Audit**. If your workspace has more than one site, a picker beside the tabs chooses which site all three show.
 
 ## Monthly Reports
 
-A generated summary of the month's performance, designed to be shared with people who don't log in. It covers:
+A summary of the month's performance, designed to be shared with people who don't log in. Each report is titled by month, for example *November 2026 report*, and walks through:
 
-| Section | Contents |
+| Part | Sections |
 | --- | --- |
-| **Site Health** | Score and movement over the month |
-| **AI Visibility** | GEO score and per-platform visibility |
-| **AI Prompts You Win** | Prompts where an AI recommends you, and the platforms doing it |
-| **Prompt Movement** | Prompts gained, held and lost |
-| **Prompt Mention Trend** | Mention rate across the month's runs |
-| **Google Search Console** | Clicks, impressions, CTR, average position, top queries, pages, countries and devices |
-| **Domain Authority Growth** | Authority score over time |
-| **Backlink Profile** | Backlinks and referring domains, with gained and lost |
-| **Google Ranking Improvements** | Keywords tracked and position changes |
+| **AI visibility** | AI visibility score, key insights, performance by AI engine (mentions, citation rate, position, sentiment and visits sent), top AI prompts, share of voice, AI engine performance, your most cited pages, and mentions and citations per scan |
+| **Site health** | Technical SEO health and important fixes |
+| **Google Search** | How Google sent people to your site, including **Close to page one** |
+| **Website traffic** | Traffic channels, visits from AI engines, audience, most viewed pages and where AI visitors land |
+| **Blog performance** | Your most read posts |
+| **Botric agents** | Recent activity |
 
-Reports can be downloaded as PDF. Your first monthly report appears once there's a full month of data to summarise.
+Use the month picker to open an earlier month, and **Download PDF** to save a copy.
+
+Botric writes each report when the month closes and emails it to you. Until your first report is ready, the tab shows how much of this month's data has been collected so far.
 
 <Note>
-  Search Console sections need [Google Search Console connected](/workspace/integrations). Without it, those panels are omitted.
+  Google Search needs [Search Console connected](/workspace/integrations#connecting-google-search-console), and Website traffic needs [Google Analytics connected](/workspace/integrations#connecting-google-analytics). Without them, the report shows **Google Search isn't connected** or **Website traffic isn't connected**, with a button to connect.
 </Note>
 
 ## AI Visibility (GEO) history
 
-Every GEO run for the selected site, newest first — score, date and status. Open any run to read the report exactly as it was, or compare it against another run.
+Your AI Visibility runs for the selected site, newest first, under a chart of your score over time. Each row shows the date, which agents completed, the score out of 100 and the status. Use the download button to save a finished run as PDF or JSON.
 
 ## Site Audit history
 
-Every Site Audit run for the selected site — overall score, issue count, date and status, with the same open-and-compare behaviour.
+Your latest 50 Site Audit runs for the selected site, under a score trend chart. Each row shows how many pages were analysed, the date, the score out of 100 and the status, with the same PDF or JSON download.
+
+To open an older run in full, use **Report History** on the AI Visibility page or **Audit History** on the [Site Audit](/search/site-audit) page.
 
 <Tip>
-  Run history is how you prove impact. Publish a fix, re-run, and compare the two reports side by side.
+  Run history is how you prove impact. Publish a fix, re-run, and watch the score trend on these tabs.
 </Tip>
 
 ## Next steps
@@ -53,6 +56,6 @@ Every Site Audit run for the selected site — overall score, issue count, date 
     Live traffic reporting rather than point-in-time runs.
   </Card>
   <Card title="Integrations" icon="puzzle-piece" href="/workspace/integrations">
-    Connect Search Console to enrich monthly reports.
+    Connect Search Console and Google Analytics to fill in your monthly report.
   </Card>
 </CardGroup>

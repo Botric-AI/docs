@@ -1,28 +1,107 @@
 ---
 title: Dashboard
-description: The single view of your site health, AI visibility, traffic and engagement.
+description: Your workspace at a glance — setup steps, AI mentions, share of voice, fixes, your two scores, AI traffic and chat activity.
 icon: gauge
 ---
 
 The workspace dashboard is the answer to "how are we doing?" It pulls the latest Site Audit, the latest GEO run, your connected analytics and your chat agent activity into one page.
 
-{/* IMAGE: Workspace dashboard */}
+<Frame>
+  <img src="/images/workspace/dashboard.jpg" alt="Workspace dashboard with headline metrics, site profile and the Needs Attention alerts" />
+</Frame>
 
-## Date range
+## Set up your workspace
 
-A selector at the top scopes the time-based cards. Options are **Last 7 days**, **Last 30 days**, **Last 90 days** and **All time**. Score cards compare against the previous audit, run or period — the delta is labelled *vs prev. audit*, *vs prev. run* or *vs prev. period*.
+Until your workspace is fully set up, four cards sit at the top of the dashboard under **Set up your workspace**, with your progress shown as *N of 4 done*:
 
-## Summary stats
+| Step | Button | What it opens |
+| --- | --- | --- |
+| See Agents Traffic | **Connect GA4** | The [Google Analytics connection](/workspace/integrations#connecting-google-analytics) |
+| Connect Search Console | **Connect GSC** | The [Search Console connection](/workspace/integrations#connecting-google-search-console) |
+| Launch Chat Agent | **Launch** | [Chat Agent](/support/chat-agent/overview) |
+| Generate a Blog | **Generate** | [Blog Agent](/content/blog-agent) |
 
-The top row carries the headline counters: chat sessions, leads, tickets and bookings for the selected range. Chat-related figures appear only on plans that include a chat agent.
+<Frame>
+  <img src="/images/workspace/dashboard/setup.jpg" alt="Set up your workspace cards showing 1 of 4 done, with the See Agents Traffic step and its Skip and Connect GA4 buttons" />
+</Frame>
 
-## Alerts
+**Skip** moves a card to the back of the stack. A step your plan doesn't include shows **Upgrade** instead and opens [Plans](/account/plans). When all four are done, the cards shrink to a one-line **Setup complete** message you can dismiss.
 
-Anything that needs your attention right now — a failed run, a critical audit issue, a knowledge source that didn't train — surfaces here with a link to the page that fixes it.
+## Time window
 
-## Site Health
+The dashboard always shows the last 30 days. There's no date picker. A few figures use their own window, and their labels say so — for example **AI Agent Visits · 7d**. Changes are measured against your previous run or audit, or the previous 7 days for agent visits.
 
-Your Site Audit score out of 100, from the most recent completed audit.
+While your first Site Audit and AI Visibility runs are going, the cards show their progress and fill in on their own, usually within a few minutes.
+
+## Top row
+
+The strip across the top gives you the headline numbers:
+
+<Frame>
+  <img src="/images/workspace/dashboard/top-row.jpg" alt="Top row of the dashboard with AI Mention Rate, AI Agent Visits, Share of Voice, Fixes and Support figures" />
+</Frame>
+
+| Figure | What it shows |
+| --- | --- |
+| **AI Mention Rate** | How often AI answers mention you in your latest AI Visibility run, and the change since the previous run |
+| **AI Agent Visits · 7d** | Visits from AI assistants over the last 7 days, from Google Analytics. Until GA4 is connected, it shows **Connect GA4**. On plans without traffic analytics, it links to **View plans** |
+| **Share of Voice** | Your share of all brand mentions in the latest run, your rank (for example *#8 of 11*) and which brand leads |
+| **Fixes** | Open issues from your latest Site Audit, split into critical, high and other. **Fix now** opens the audit |
+| **Support · 30d** | Chats, leads and tickets from your chat agent, with **Open Chat Agent**. Only on plans that include a chat agent |
+
+## Site profile
+
+**Site profile** shows four numbers for your website: **Domain Authority** (0–100), **Backlinks**, **Organic Traffic** (estimated monthly search visits) and **Referring Domains**. Botric fetches them when the workspace is created, so they appear before your first scan finishes. If there's no data for your domain, the card is hidden.
+
+<Frame>
+  <img src="/images/workspace/dashboard/site-profile.jpg" alt="Site profile card with Domain Authority, Backlinks, Organic Traffic and Referring Domains" />
+</Frame>
+
+## Needs Attention
+
+The **Needs Attention** card lists what needs you now. Each alert has a **View** link to the page that fixes it. Alerts cover:
+
+- Critical issues in your latest Site Audit
+- An audit that's overdue
+- A low AI visibility score
+- Prompts where you lost visibility
+- A failed run
+- Knowledge source items that failed to train
+
+When there's nothing to fix, the card says **Everything looks good. No alerts right now.**
+
+<Frame>
+  <img src="/images/workspace/dashboard/needs-attention.jpg" alt="Needs Attention card with an overdue audit alert and a low AI visibility alert, each with a View link" />
+</Frame>
+
+## AI Visibility (GEO)
+
+Your AI Visibility score out of 100, from your latest completed run, with its band and how it moved since the last run. Below the score:
+
+- **AI sources cite you** — how many of the sources cited in AI answers mention you, out of all the sources cited.
+- **Content gaps** — the [content gaps](/discoverability/ai-visibility/content-gaps) competitors win on.
+- **AI engines tested** — how many AI platforms the run asked.
+
+<Frame>
+  <img src="/images/workspace/dashboard/ai-visibility.jpg" alt="AI Visibility (GEO) card with the score ring, AI sources cite you, content gaps, AI engines tested and What moves this score" />
+</Frame>
+
+**What moves this score** lists your next actions. Close content gaps opens the [AI Visibility overview](/discoverability/ai-visibility/overview). Get cited by sources that skip you opens [Citations](/discoverability/citations). Prompts tracked each run opens [Prompts](/discoverability/ai-visibility/prompts).
+
+## Site Audit
+
+Your Site Audit score out of 100, from your latest completed audit, with its band and how it moved since the last audit. The card also shows:
+
+- **Category scores** — Indexability, Crawl & Security, AI Crawlability and AI Readiness.
+- **Open issues** — critical, high-priority and other issues, each with a **Fix** or **Review** link to the full [Site Audit](/search/site-audit) report.
+
+<Frame>
+  <img src="/images/workspace/dashboard/site-audit.jpg" alt="Site Audit card with the score ring, category scores and open issues" />
+</Frame>
+
+## Score bands
+
+Both scores use the same bands:
 
 | Score | Band |
 | --- | --- |
@@ -31,44 +110,77 @@ Your Site Audit score out of 100, from the most recent completed audit.
 | 70–79 | Fair |
 | 0–69 | Needs improvement |
 
-Selecting the card opens the full [Site Audit](/search/site-audit) report.
+If your workspace has more than one site, both cards also list your **Other sites** with their scores.
 
-## AI Visibility (GEO)
+## Top prompts, brand perception and competitors
 
-Your GEO score out of 100, from the most recent completed GEO run, using the same bands as Site Health. Below it, the GEO insights section breaks out mention rate, the platforms you were tested on, and your most urgent content gaps.
+After your first AI Visibility run finishes, three more cards appear:
 
-Selecting the card opens [AI Visibility](/discoverability/ai-visibility/overview).
+- **Top AI Prompts Mentioning You** — the prompts where AI answers name you, tagged by type, for example Branded, Comparison or General.
 
-<Tip>
-  Both headline cards have a **What is this?** explainer if you're sharing the dashboard with someone new to the terminology.
-</Tip>
+<Frame>
+  <img src="/images/workspace/dashboard/top-prompts.jpg" alt="Top AI Prompts Mentioning You card listing prompts with their type, per-engine results, sentiment and competitors" />
+</Frame>
+- **Brand Perception** — how AI engines describe you, including how clear your positioning is. **Edit Brand Profile →** opens your [Brand Profile](/workspace/brand-profile).
 
-## AI traffic summary
+<Frame>
+  <img src="/images/workspace/dashboard/brand-perception.jpg" alt="Brand Perception card with positioning clarity and how each AI engine describes the brand" />
+</Frame>
+- **Where You Rank vs Competitors** — your score next to your competitors', per AI platform.
 
-Once [Google Analytics is connected](/workspace/integrations), this card shows how much of your traffic arrived from AI assistants — ChatGPT, Perplexity, Gemini and others — and how that share is trending. Without a connection it prompts you to connect GA4.
+<Frame>
+  <img src="/images/workspace/dashboard/competitors.jpg" alt="Where You Rank vs Competitors card with a ranking table for each AI platform" />
+</Frame>
 
-## Engagement
+## AI Traffic
 
-Present when your plan includes a chat agent:
+Once [Google Analytics is connected](/workspace/integrations#connecting-google-analytics), the **AI Traffic** card charts visits from AI assistants — ChatGPT, Perplexity, Gemini and others — over the last 30 days. Beside the chart you see **AI sessions**, **Share of all traffic** and **Top assistant**. **Open Analytics** takes you to the full [Analytics](/workspace/analytics) page.
 
-- **Chat agents** — how many you have and their status.
-- **Knowledge sources** — how many items are trained.
-- **Sessions trend** — chat sessions per agent over time.
-- **Leads trend** — leads captured per day.
-- **Tickets and bookings** — support requests and meetings booked.
-- **Location usage** — where your visitors are.
-- **Most asked questions** — what visitors keep asking, which is the fastest signal for what to add to your knowledge base.
-- **Recent conversations** — the latest sessions, with a link into [Conversations](/support/conversations).
+<Frame>
+  <img src="/images/workspace/dashboard/ai-traffic.jpg" alt="AI Traffic card charting visits from ChatGPT, Perplexity, Gemini and Claude, with AI sessions, share of all traffic and top assistant" />
+</Frame>
+
+Without a connection, the card shows **Connect GA4**. On plans without traffic analytics, it's hidden.
+
+## Blog Agent
+
+On plans that include the Content Agent, two cards show your [Blog Agent](/content/blog-agent) work: **Blog Agent · Saved topics** and **Blog Agent · Topic ideas**.
+
+<Frame>
+  <img src="/images/workspace/dashboard/blog-agent.jpg" alt="Blog Agent Saved topics and Topic ideas cards" />
+</Frame>
+
+## Chat and support
+
+On plans that include a chat agent, the bottom of the dashboard covers your chat agents and what visitors do with them:
+
+- **Chat Agents** — your agents and their status, or a prompt to create your first one.
+- **Sites citing you** — the sites AI assistants cite when they mention you, with a link to [Citations](/discoverability/citations).
+
+<Frame>
+  <img src="/images/workspace/dashboard/chat-agents.jpg" alt="Chat Agents table with sessions, messages, leads and tickets per agent, next to the Sites citing you card" />
+</Frame>
+
+Once you have a chat agent, these cards follow:
+
+- **Chat Sessions Trends** — chat sessions per agent over time.
+- **Conversation Trends** — questions asked across all your chat agents.
+- **Leads Trend** — contacts captured in chat.
+- **Tickets & Bookings** — requests handed to your team or meetings booked in chat.
+- **Visitor Distribution by Country** — where your visitors are.
+- **Conversation Categories** — what visitors ask about.
+- **Most Asked Questions** — what visitors keep asking. It's the fastest signal for what to add to your [knowledge base](/workspace/knowledge-source).
+- **Recent Conversations** — the latest sessions, with a link into [Conversations](/support/conversations).
 
 <Note>
-  On plans without chat agents, the engagement cards are replaced by an upgrade prompt. Site Health, AI Visibility and traffic remain available.
+  On plans without a chat agent, these cards are blurred behind **Unlock Chat & Content Agent analytics**, with an **Upgrade to unlock** button. Your scores, alerts and traffic stay available.
 </Note>
 
 ## Next steps
 
 <CardGroup cols={2}>
   <Card title="Site Audit" icon="globe" href="/search/site-audit">
-    Dig into the technical issues behind your Site Health score.
+    Dig into the technical issues behind your Site Audit score.
   </Card>
   <Card title="AI Visibility" icon="sparkles" href="/discoverability/ai-visibility/overview">
     See which prompts name you and which name a competitor.

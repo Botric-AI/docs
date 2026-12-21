@@ -1,0 +1,3 @@
+# Internal working notes and local agent config — never publish
+tasks/
+.claude/

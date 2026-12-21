@@ -6,11 +6,15 @@ icon: book-open
 
 A knowledge source is the material your [Chat Agent](/support/chat-agent/overview) answers from. Add your documentation, policies, product pages and FAQs, and the agent answers from your content instead of guessing.
 
-{/* IMAGE: Knowledge Source page */}
+<Frame>
+  <img src="/images/workspace/knowledge-source.jpg" alt="Knowledge Sources page with one website knowledge base and its synced items" />
+</Frame>
 
 ## The page at a glance
 
-Four counters sit at the top: **Total items**, **Knowledge sources**, **Training progress** and **Linked agents**. Below them, each source type has its own list.
+The page is headed **Knowledge Sources**. Once you have a source, four counters sit at the top: **Knowledge Sources**, **Total Items**, **Training Progress** (items trained out of the total) and **Linked Agents**.
+
+Below them, each knowledge source has its own card. The card shows how many items of each type it holds, its size, when it last synced and how many chatbots use it. Open the card to see its **Knowledge Items**, grouped by type.
 
 ## Source types
 
@@ -36,38 +40,53 @@ Four counters sit at the top: **Total items**, **Knowledge sources**, **Training
 </CardGroup>
 
 <Note>
-  **Audio** and **Video** require a plan with video/audio knowledge. On plans without it, those tiles show an upgrade badge.
+  Creating a knowledge source needs a paid plan. On Free, **Add Knowledge Source** shows an upgrade badge. **Audio** and **Video** need the Byte or Infinity plan. On other plans, those tiles show an upgrade badge.
 </Note>
 
 ## Adding a source
 
 <Steps>
-  <Step title="Choose Add item">
-    Pick a source type from the picker.
+  <Step title="Create a knowledge source">
+    Choose **Add Knowledge Source**. Give it a **Name** and, if you like, a **Description**, then choose **Create**.
+  </Step>
+  <Step title="Choose Add Item">
+    On the source's card, choose **Add Item** and pick a type: Website, Text, FAQ, File, Audio or Video.
   </Step>
   <Step title="Provide the content">
-    Enter a URL, paste text, write a Q&A pair, or drag files onto the drop zone.
+    Enter a URL, paste text, write question-and-answer pairs, or drag files onto the drop zone.
   </Step>
   <Step title="Wait for training">
-    Each item is chunked and embedded. Training progress is shown per item; large files and long media take longer.
+    Botric reads and indexes each item. The **Training Progress** counter shows how many items are done. Large files and long media take longer.
   </Step>
 </Steps>
 
 ### Websites
 
-Give Botric a URL and it crawls and indexes the page. Use your most authoritative pages — product, pricing, docs, policies.
+Enter a URL and choose **Fetch Links**. Botric finds the pages on that site and suggests a selection. Pick the ones to add — up to 100 per website. Use your most authoritative pages — product, pricing, docs, policies.
+
+Each website shows how many of its pages are **Synced**, **In Progress** or **Failed**.
+
+### Text
+
+Paste up to 25,000 characters of plain text — useful for policies or answers that don't live on a web page.
 
 ### FAQs
 
-The most precise source type. If a specific question keeps coming up in [Conversations](/support/conversations), write it as an FAQ and the agent will answer it consistently.
+The most precise source type. Add question-and-answer pairs; each answer can be up to 1,000 characters. If a specific question keeps coming up in [Conversations](/support/conversations), write it as an FAQ and the agent will answer it consistently.
 
 ### Files
 
-Drag and drop, or browse. Supported: PDF, DOCX, PPTX, TXT and MD.
+Drag and drop, or browse. Supported: PDF, DOCX, PPTX, TXT and MD, up to 25 MB in total per upload.
+
+### Audio and video
+
+Audio (MP3 or WAV) and video (MP4, MOV or WEBM) files can be up to 100 MB.
 
 ## Managing sources
 
-Every list supports **view**, **edit** and **delete**. Deleting an item also removes its embeddings, so the agent stops answering from it immediately.
+Each item has a **view** and a **delete** button, and shows its training status: **Synced**, **Pending** or **Failed**. Items can't be edited — to change one, delete it and add it again. Deleting an item also removes its embeddings, so the agent stops answering from it immediately.
+
+To rename a knowledge source or change its description, open the **⋯** menu on its card and choose **Edit**. **Details** in the same menu shows its training progress, a content breakdown and when it was created, last modified and last trained.
 
 <Warning>
   Deleting is permanent. If a chat agent relied on that item, its answers will change on the next question.
@@ -75,20 +94,22 @@ Every list supports **view**, **edit** and **delete**. Deleting an item also rem
 
 ## Linking to a chat agent
 
-Knowledge sources live at the workspace level; a chat agent selects the ones it should use in its **Knowledge** tab. One source can feed several agents.
+Knowledge sources live at the workspace level; a chat agent selects the ones it should use in its **Knowledge** tab. One source can feed several agents, and each source's card shows how many chatbots use it.
 
-The chat agent surfaces training state directly:
+The chat agent shows a banner when its knowledge needs attention, for example:
 
-- **Training underway** — indexing in progress.
-- **Some items failed to train** — retry those items.
+- **Training underway** — items are still being processed. The agent can't answer until training completes.
+- **Some knowledge source items failed to train** — failed items are skipped, and the agent answers from the rest. Choose **Manage Sources** to fix them.
 - **Knowledge sources are empty** — the agent has nothing to answer from.
+
+See [Build and customise a chat agent](/support/chat-agent/build) for every banner.
 
 ## Auto-generated FAQs
 
 Once training completes, Botric generates FAQs from your knowledge sources — usually in 30–60 seconds. They appear in the chat agent's **FAQs** tab, where you can edit, delete or regenerate them.
 
 <Tip>
-  Feed the knowledge base from real demand. The dashboard's **Most asked questions** card and the Conversations **Logs** tab show exactly which questions your agent couldn't answer.
+  Feed the knowledge base from real demand. The dashboard's **Most Asked Questions** card and the Conversations **Logs** tab show what visitors ask most.
 </Tip>
 
 ## Next steps

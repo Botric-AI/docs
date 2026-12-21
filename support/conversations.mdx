@@ -4,21 +4,37 @@ description: Every session, ticket, lead and booking your chat agents produced, 
 icon: list
 ---
 
-Conversations is the inbox for everything your chat agents generate. Four tabs, one page.
+Conversations is the inbox for everything your chat agents generate. Four tabs, one page: **Logs**, **Tickets**, **Leads** and **Calls**.
 
-The blue badge on **Conversations** in the sidebar counts what's new in the recent window; each tab carries its own counter.
+The badge on **Conversations** in the sidebar counts new items from the last few days. Each tab shows its own count of new items; hover it to see how many days it covers.
 
-{/* IMAGE: Conversations page */}
+<Info>
+  Conversations comes with every plan that includes a chat agent: Bit, Byte and Infinity. On Free, the page shows an upgrade prompt.
+</Info>
+
+<Frame>
+  <img src="/images/support/conversations.jpg" alt="Conversations Logs tab listing chats with message counts, tags and last activity" />
+</Frame>
 
 ## Logs
 
-Every chat session, newest first — the visitor's questions, the agent's answers, and how the session ended. Sessions are categorised so you can see the shape of demand rather than reading transcripts one by one:
+Every chat session, with its agent, message count, tags and last activity. Choose **View** to read the full conversation. Filter by agent (**All Agents**) or by tag (**All Conversations**).
 
-| Category | Meaning |
+<Frame>
+  <img src="/images/support/conversation-log.jpg" alt="A read-only conversation transcript between a visitor and the chat agent, including a ticket and a booked call" />
+</Frame>
+
+Sessions are tagged so you can see the shape of demand rather than reading transcripts one by one:
+
+| Tag | Meaning |
 | --- | --- |
 | **Support** | A help request |
 | **Knowledge Gap** | The agent had no good answer |
+| **Tentative** | The agent answered with low confidence |
 | **Unclear** | The intent couldn't be determined |
+| **Resolved** | Fully answered |
+
+A Knowledge Gap here is a chat question your knowledge sources can't answer. It's a different thing from a content gap in AI Visibility.
 
 <Tip>
   Filter to **Knowledge Gap** and read the last ten. That list is your knowledge-base backlog, in priority order, for free.
@@ -31,51 +47,52 @@ Support tickets opened through the agent's [Ticket System channel](/support/chat
 | Status | Meaning |
 | --- | --- |
 | **Open** | Awaiting a response |
-| **In Progress** | Being worked |
-| **Resolved** | Answered |
+| **In Progress** | Being worked on |
 | **Closed** | Finished |
-| **Addressed** | Handled outside the ticket |
 
-Tickets carry a priority of **Low**, **Medium** or **High**. Open one to see the full conversation that produced it, the customer's details, and to add an internal comment.
+Tickets carry a priority of **Low**, **Medium** or **High**. Open a ticket to see its **Messages** and **Customer Information**, change its **Status & Priority**, and add **Admin Notes** for your team.
 
 ## Leads
 
-Contacts captured by the [Lead Generation](/support/chat-agent/channels) and Support Form channels. Each lead shows the submitted fields, the conversation it came from, and when it arrived.
+Contacts captured by the [Lead Generation](/support/chat-agent/channels#lead-generation) and [Support Form](/support/chat-agent/channels#support-form) channels. Each row shows the agent, the submitted fields, the source, the status, comments and when the lead arrived. Search leads, or filter by source and status.
 
-Open a lead for the full detail view and the session transcript that produced it.
+Each lead is tagged with where it came from:
+
+| Source | Where it came from |
+| --- | --- |
+| **Chatbot** | Captured in a chat by Lead Generation |
+| **Website** | Sent from your own site's form through Support Form |
+
+Open a lead to see its **Lead Information**, set its **Status** (**Open**, **In Progress** or **Closed**) and add **Admin Notes**.
 
 ## Calls
 
-Meetings booked through the [Cal.com channel](/support/chat-agent/channels).
+Meetings booked through the [Cal.com channel](/support/chat-agent/channels). Each row shows the customer, their email, the agent, when the call is scheduled, its status and when it was booked.
 
 | Status | Meaning |
 | --- | --- |
 | **Pending** | Requested, not confirmed |
-| **Tentative** | Provisionally scheduled |
+| **Addressed** | Handled |
 | **Cancelled** | Called off |
 | **Did Not Happen** | Scheduled but not attended |
 
-Open a call for booking details, customer information and status.
-
-## Source
-
-Entries are tagged with where they came from — **Chatbot** or **Website** — so agent-driven activity is distinguishable from your own site forms.
+Open a call to see **Customer Information** and **Call Details**, change its **Status** and add **Admin Notes**.
 
 ## New-item badges
 
-Rows created inside the recent activity window are marked as new. The window is set server-side, so the row pills and the sidebar badge always agree.
+Recent items are marked **New**. The tab counts and the sidebar badge count the same items.
 
 ## Deep links
 
-Each tab is addressable, which makes sharing a specific view easy:
+Each tab has its own address, which makes sharing a specific view easy:
 
-```
+```text
 /w/<workspaceId>/engagements/conversations?tab=tickets
 ```
 
-## Availability
+Use `logs`, `tickets`, `leads` or `calls` for the tab.
 
-Conversations is available on the Byte and Infinity plans. On other plans the page shows an upgrade prompt.
+## Next steps
 
 <CardGroup cols={2}>
   <Card title="Agent analytics" icon="chart-simple" href="/support/chat-agent/analytics">

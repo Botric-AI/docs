@@ -4,9 +4,11 @@ description: Create, rename and delete the workspaces in your organization.
 icon: grid-2
 ---
 
-**Settings → Workspaces** lists every workspace your organization owns. The same actions are available from the workspace switcher at the top of the sidebar.
+**Settings → Workspaces** lists every workspace your organization owns. Each one shows its status (**Active**, **Paused** or **Archived**), its website, the date it was created, and how many sites and agents it has. Use the arrow on a row to open that workspace. Rename and delete are also in the workspace switcher at the top of the sidebar.
 
-{/* IMAGE: Workspaces settings */}
+<Frame>
+  <img src="/images/account/workspaces.jpg" alt="Workspaces settings with the prompt balance bar and the list of workspaces" />
+</Frame>
 
 ## One workspace per brand
 
@@ -14,13 +16,21 @@ A workspace is one brand and one website. Use separate workspaces for genuinely 
 
 ## Creating a workspace
 
-**Add workspace** starts [onboarding](/getting-started/onboarding) again. Creating a workspace costs credits, because it triggers a Site Audit and a GEO run.
+Choose **Add Workspace** in the workspace switcher at the top of the sidebar. This starts [onboarding](/getting-started/onboarding) again. Creating a workspace costs credits, because it triggers a Site Audit and a GEO run.
 
-If you're already at your plan's workspace limit, the control routes you to [Plans](/account/plans) instead — unless you're on the top plan, where there's nothing to upgrade to.
+If you're already at your plan's workspace limit, **Add Workspace** shows an **Upgrade** badge and takes you to [Plans](/account/plans). On the top plan it shows **Limit reached** instead, because there's nothing to upgrade to. If your plan shares prompts and too few are free, it shows **Needs N free** (N is the number of prompts a new workspace needs) and brings you to this page — see [Prompt balance](#prompt-balance).
 
-<Card title="How credits work" icon="coins" href="/reference/credits">
+<Card title="How credits work" icon="calculator" href="/reference/credits#workspace-creation">
   The cost of creating a workspace.
 </Card>
+
+## Prompt balance
+
+On Infinity and custom plans, your plan's prompts are shared across your workspaces. The **Prompt balance** card shows how many prompts your plan has, how many are in use and how many are free, with a bar split by workspace. It also shows the minimum each workspace keeps — for example *Every workspace keeps at least 30*.
+
+To move prompts between workspaces, use **Adjust prompts** (the gauge icon) on a workspace's row. If your workspaces use more prompts than your plan allows, everything keeps running, but you can't add a workspace or prompts until you lower one.
+
+On other plans there's no Prompt balance card: each workspace has its plan's fixed number of prompts.
 
 ## Renaming
 
@@ -28,11 +38,15 @@ If you're already at your plan's workspace limit, the control routes you to [Pla
 
 ## Deleting
 
+Use the bin icon on a workspace's row, or the **⋯** menu next to it in the workspace switcher.
+
 <Warning>
-  Deleting a workspace is permanent. It removes the site, every audit and GEO report, all knowledge sources, chat agents, conversations and generated content. There is no undo.
+  Deleting a workspace can't be undone. The chat widget on your site is disabled and hidden immediately. The workspace's SEO and AI Visibility (GEO) reports, knowledge base, leads, tickets and analytics become inaccessible. Used credits aren't refunded. If you recreate the site later, you must update the embed code on your website.
 </Warning>
 
-After a delete, Botric moves you to your next most recent workspace. If it was your last one, you're returned to onboarding to create a new one.
+To confirm, slide to continue, type the workspace name exactly as shown, and choose **Delete workspace**.
+
+After a delete, Botric moves you to the workspace you last used, or your newest one. If it was your last one, you're returned to onboarding to create a new one.
 
 ## Permissions
 

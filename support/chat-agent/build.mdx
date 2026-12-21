@@ -1,68 +1,88 @@
 ---
-title: Build & customize
-description: Name your agent, write its messages, theme it to your brand, and connect its knowledge.
+title: Build and customise a chat agent
+sidebarTitle: Build & customise
+description: Name your agent, write its messages, theme it to your brand, connect its knowledge, manage its FAQs, and switch it off or delete it.
 icon: palette
 ---
 
-Everything on an agent's **Info & Appearance**, **Knowledge**, **FAQs** and **Settings** tabs. A live preview sits beside the form so you can see changes before saving.
+This page covers an agent's **Info & Appearance**, **Knowledge**, **FAQs** and **Settings** tabs. On Info & Appearance, a preview sits beside the form so you can see changes before you save.
 
-{/* IMAGE: Chat agent Info & Appearance tab */}
+<Frame>
+  <img src="/images/support/chat-agent-build.jpg" alt="Chat agent Info & Appearance tab with the agent name, display name, welcome message and live preview" />
+</Frame>
 
 ## Info & Appearance
 
+This tab has four sub-tabs:
+
+- **Basic Info** — names and messages.
+- **Appearance** — the agent icon, the widget mode, and the widget icon or modal button.
+- **Advanced Settings** — theme, colours, allowed domains and branding.
+- **Testing** — a preview link.
+
+One **Save Changes** button covers all four. Until you choose it, the tab shows **You have unsaved changes**.
+
 ### Identity
+
+On **Basic Info**:
 
 | Field | Purpose |
 | --- | --- |
-| **Agent name** | Internal name in your agent list |
-| **Display name** | What visitors see in the chat header |
-| **Agent icon** | The avatar in the conversation |
+| **Agent Name** | The name in the chat header and in your agent list |
+| **Display Name** | The name the agent uses when it talks to your visitors |
 
 ### Conversation
 
 | Field | Purpose |
 | --- | --- |
-| **Welcome message** | The greeting that opens every conversation |
-| **Initial messages** | Additional opening messages |
-| **Placeholder text** | Hint text in the input box |
-| **Suggested questions** | Clickable prompts that give visitors somewhere to start |
+| **Welcome Message** | The first message visitors see when they open the chat. Up to 500 characters |
+| **Initial Messages** | Up to three more greetings shown after the welcome message. Add them with **Add Message** |
+| **Placeholder Text** | Hint text in the chat input box |
+| **Suggested Questions** | Up to four quick-reply buttons that give visitors somewhere to start. Add them with **Add Question** |
 
 <Tip>
-  Suggested questions are the highest-leverage field on this tab. Three good ones raise engagement more than any styling change — use the top questions from your [Conversations logs](/support/conversations).
+  Suggested questions are the most useful field on this tab. Fill all four with the questions visitors ask most. Find them in **Most Asked Questions** on the agent's [analytics](/support/chat-agent/analytics), or in your [Conversations](/support/conversations) logs.
 </Tip>
 
-### Widget mode
+### Appearance
 
-Three ways to present the agent:
+On **Appearance**:
 
-| Mode | Behaviour |
-| --- | --- |
-| **Widget** | Floating chat button on every page, opens when clicked |
-| **iframe** | Always-open assistant embedded directly on a page |
-| **Modal** | Opens in a larger window when your own button is clicked |
+- **Agent Icon** — the avatar in the chat header and beside the agent's messages. JPG, PNG, WEBP or SVG, up to 1 MB.
+- **Widget Mode** — how the agent appears on your site:
+  - **Floating Widget** — a chat button that opens the chat when clicked. Set its **Widget Icon** (same file types and size).
+  - **Modal Button** — a button on your page opens the chat in a larger window. Set the **Button Label** (default *Ask AI*) and **Button Colors**.
 
-In modal mode you also set the **button label** (default *Ask AI*) and its colours.
+The always-open iframe isn't a widget mode. You choose it on the [Connect tab](/support/chat-agent/deploy#iframe) when you deploy.
 
 ### Theming
 
-- **Brand colour** — the primary accent, pre-filled from your [brand profile](/workspace/brand-profile).
-- **Theme mode** — light or dark.
-- **Widget colours** — header, body, footer, background, user bubble, bot bubble, input box, send button and widget icon, each individually adjustable.
-- **Show branding** — hide the Botric badge on plans that allow custom branding.
+On **Advanced Settings**:
+
+- **Theme Mode** — **Light** or **Dark**. Sets the widget's default colour scheme.
+- **Brand Color** — the primary accent across the widget, pre-filled from your [brand profile](/workspace/brand-profile).
+- **Widget Colors** — a background and a text colour for the header, body, bot bubble, user bubble, input box and footer, plus a background colour for the send button.
+- **Show Branding** — show or hide the *Powered by Botric* badge in the widget footer.
 
 ### Allowed domains
 
-Restrict where the widget will run. Only the domains you list can embed this agent — worth setting before you go live so nobody else can load your agent on their site.
+Also on **Advanced Settings**, **Allowed Domains** restricts where the widget will load. Your workspace's website is always allowed and is marked *Allowed by default*. Use **Add Domain** for any other domain, such as a staging site. Set this before you go live so nobody else can load your agent on their site.
 
 ## Knowledge
 
-Choose which of the workspace's [knowledge sources](/workspace/knowledge-source) this agent reads. Source types are grouped as **Websites**, **Files**, **FAQ**, **Text** and **Audio/Video**.
+Choose which of the workspace's [knowledge sources](/workspace/knowledge-source) this agent reads. A new agent starts with every source connected. Each source has a switch: on shows **Connected**, off shows **Connect**. Each source also shows counts of what it holds, such as **Websites**, **File**, **Audio/Video**, **FAQ** and **Document**. To add a source, choose **Add New Sources**.
 
-Banners tell you when something is wrong:
+A banner above the agent's tabs tells you when something needs attention:
 
-- **Knowledge sources are empty** — nothing to answer from.
-- **Training underway** — indexing in progress.
-- **Some items failed to train** — retry those items.
+| Banner | What it means |
+| --- | --- |
+| **No knowledge sources connected** | The agent has nothing to answer from. Choose **Add Sources** |
+| **Knowledge sources are empty** | The connected sources have no content yet. Choose **Manage Sources** |
+| **Training underway** | Your sources are still being processed. The agent can't answer until training finishes |
+| **Knowledge source training failed** | No item trained. Re-train or replace your sources with **Manage Sources** |
+| **Generating FAQs** | Training is done and FAQs are being written, usually in 30–60 seconds |
+| **FAQ generation failed** | FAQs couldn't be generated. Choose **Retry** |
+| **Some knowledge source items failed to train** | Failed items are skipped and the agent answers from the rest. Choose **Manage Sources** to fix them |
 
 <Warning>
   Deploying an agent with no trained knowledge produces an assistant that can't answer anything about your business. Wait for training to complete.
@@ -70,24 +90,34 @@ Banners tell you when something is wrong:
 
 ## FAQs
 
-Once training finishes, Botric generates FAQs from your knowledge sources — usually within 30–60 seconds. The tab shows **Total FAQs** and marks each as **AI generated**.
+Once training finishes, Botric generates FAQs from your knowledge sources, usually within 30–60 seconds. If none have been generated yet, choose **Generate FAQs**. Counts at the top show **Total FAQs**, **Active** and **AI Generated**.
 
-You can edit, delete or **regenerate** the set. If generation fails, the tab offers a retry.
+Each FAQ is tagged **AI Generated** or **Manual**. Use its switch to turn it on or off, or edit or delete it.
+
+- **Add New FAQ** — write your own question and answer.
+- **Regenerate FAQs** — replaces every AI-generated FAQ with a new set. FAQs you added yourself are kept.
+- **Retry Generation** — shows if generation fails.
 
 ## Settings
 
-- **Disable chatbot** — take the agent offline without deleting it. The embed stays in place and stops responding.
-- **Danger zone** — **Delete this chat agent**. Permanent, and it takes the agent's data with it.
+- **Disable Chatbot** — switch the agent off without deleting it. While it's off, it isn't visible on any of your websites. Switch it back on at any time.
+- **Danger Zone** — **Delete Agent** removes the agent for good.
+
+<Warning>
+  Deleting an agent also deletes all its conversation history, and it can't be undone. If you only need the agent offline, use **Disable Chatbot** instead.
+</Warning>
 
 ## Preview and testing
 
-The preview panel renders the chat interface and the website appearance (widget or modal) as you edit. **Open preview** launches a full-page version, and **Copy preview URL** gives you a link to share with a colleague before you deploy.
+The **Preview** panel beside the form updates as you edit. **Chatbot** shows the chat interface and the second view shows how the widget or modal looks on a website. It's a picture of the agent, so you can't chat with it.
+
+To have a real conversation, open the **Testing** sub-tab. It shows a preview URL with two buttons: **Open preview** opens the agent in a new browser tab, and **Copy preview URL** copies the link so you can share it with a colleague before you deploy.
 
 ## Next steps
 
 <CardGroup cols={2}>
   <Card title="Channels" icon="plug" href="/support/chat-agent/channels">
-    Tickets, leads, bookings, web search and exit intent.
+    Tickets, leads, support forms, web search, bookings, a welcome popup and exit intent.
   </Card>
   <Card title="Deploy" icon="code" href="/support/chat-agent/deploy">
     Put it on your site.

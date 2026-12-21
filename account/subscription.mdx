@@ -6,49 +6,67 @@ icon: receipt
 
 **Settings → Subscription** manages the commercial side of your account: what you're paying, when it renews, and the card it's charged to.
 
-{/* IMAGE: Subscription page */}
+<Frame>
+  <img src="/images/account/subscription.jpg" alt="Subscription page with plan, price, billing period and the switch-to-yearly and cancel options" />
+</Frame>
 
 ## Status
 
-The status chip appears in the top bar throughout the app, so you always know where you stand.
+The status badge on this page shows where you stand. When something needs your attention, a chip also appears in the top bar: days left in a trial, **Payment failed** or **Approve payment**, or **Subscription expired**. The chip is hidden on the Plans, Subscription and Credits pages.
 
 | Status | Meaning | Access |
 | --- | --- | --- |
 | **Active** | Subscription is current and paid | Full |
 | **Trial** | Inside a 7-day trial | Full |
 | **Canceled** | Cancellation requested; runs to the end of the period | Full until expiry |
-| **Payment due** | Renewal payment failed after all retries | Restricted — fix payment |
-| **Expired** | Period ended after cancellation, or subscription removed | No paid access |
+| **Payment Due** | A renewal payment failed, or your bank needs you to approve it | Restricted — fix payment |
+| **Expired** | The period ended after cancellation, a trial wasn't converted, or payments kept failing | No paid access |
 
 <Warning>
-  **Payment due** and **Expired** block paid actions — new runs, content generation and workspace creation. Existing reports remain readable.
+  **Payment Due** and **Expired** block paid actions — new runs, content generation and workspace creation. Existing reports remain readable.
 </Warning>
 
 ## Renewal
 
-The page shows your current period start and end, your billing interval, and the next renewal date. When a cancellation is pending, it shows the date access actually ends.
+The page shows your **Price**, **Billing period** and **Next renewal** date (marked *Auto-renews*). When a cancellation is pending, **Cancellation** shows the date access actually ends. On Free, it shows that your credits are a *One-time grant* that doesn't refill.
 
 Plan credits reset at the start of each cycle; the next reset date is shown here and on [Credits](/account/credits).
 
+## Switch to yearly
+
+On an active monthly plan, **Switch to yearly** shows what you'd save. Choose **Preview savings** to see the yearly price, the credit from your current period and the amount **Due today**, then choose **Confirm switch**. Your remaining monthly balance is credited toward the yearly price.
+
+## Credits summary
+
+The **Credits** card shows **Available Credits**, **Plan Credits** (remaining of total) and **Addon Credits**. Choose **Manage** to open [Credits](/account/credits).
+
 ## Payment methods
 
-Add, replace or remove the card on file. A valid card is required to start a trial and to stay on a paid plan.
+Choose **Add card** to add a card. Hover over a card to **Set default** or **Remove** it. A valid card is required to start a trial and to stay on a paid plan.
 
-<Note>
-  Removing your only card while on a paid plan means the next renewal will fail. Add the replacement before removing the old one.
-</Note>
+<Warning>
+  You can't remove your default card while a subscription or trial is active. Add the new card, choose **Set default** on it, then remove the old one.
+</Warning>
+
+## Billing details
+
+**Billing details** holds the billing email and address for your invoices. Choose **Edit address** to change the address. It's shown on every plan, including Free, so you can set it before you upgrade.
 
 ## Payment failure recovery
 
-If a renewal fails, Stripe retries. Once retries are exhausted the subscription moves to **Payment due** and a recovery banner appears across the app. Update your card and settle the outstanding invoice to restore access.
+If a renewal fails, the subscription moves to **Payment Due**. The top-bar chip reads **Payment failed**, or **Approve payment** if your bank needs you to confirm. Choose **Fix** on the chip, or use the banner on this page: **Update payment** to retry your saved card or add a new one, or **Pay now** to approve the payment. Access returns once the payment goes through.
+
+If payments keep failing, the subscription expires (*Subscription expired after payment failures*). Resubscribe from [Plans](/account/plans).
 
 ## Cancelling
 
-**Cancel subscription** stops future renewals. You keep full access until the end of the current paid period, then the subscription expires and access drops to free-tier limits.
+**Cancel subscription** stops future renewals. You keep full access until the end of the current paid period, then the subscription expires and paid access ends. To confirm, slide to continue, type `CANCEL` and choose **Cancel subscription**.
+
+If you cancel during a trial, you aren't charged. You keep full access for the rest of the trial, then the subscription expires instead of converting to paid.
 
 ## Reactivating
 
-A cancelled subscription can be reactivated before it expires — access simply continues and billing resumes. After expiry, choose a plan again from [Plans](/account/plans).
+Before a cancelled subscription expires, choose **Reactivate plan** and confirm **Reactivate**. Your scheduled cancellation is undone and nothing is charged now; your card is billed at the next billing period. After expiry, choose **Resubscribe** on [Plans](/account/plans).
 
 ## Custom plans
 

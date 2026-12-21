@@ -1,7 +1,163 @@
-.logo-image {
-    /* Your custom styles here */
-    width: 300px;
-    height: auto;
-    border-radius: 10px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-  }
+/* Botric docs — tokens mirror new-saas/DESIGN.md (light :root, dark html.dark) */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --b-bg: #ffffff;
+  --b-surface: #ffffff;
+  --b-surface-2: #f9fafb;      /* --card-header */
+  --b-border: #e5e7eb;          /* --border */
+  --b-border-strong: #d1d5db;
+  --b-fg: #16181d;              /* --foreground */
+  --b-muted: #6b7280;           /* --muted-foreground */
+  --b-primary: #3b82f6;         /* --primary */
+  --b-link: #0b64f3;            /* --link */
+  --b-tint: rgb(59 130 246 / 0.08);
+  --b-success: #2b9a66;
+  --b-glow: rgb(59 130 246 / 0.18);
+  --b-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+html.dark {
+  --b-bg: #090a0c;
+  --b-surface: #0d0f11;         /* --card */
+  --b-surface-2: #101114;
+  --b-border: #25282d;          /* --border */
+  --b-border-strong: #383c43;
+  --b-fg: #fafafa;
+  --b-muted: #9ea3ae;
+  --b-primary: #429aff;
+  --b-link: #6aafff;
+  --b-tint: rgb(66 154 255 / 0.12);
+  --b-success: #34b27b;
+  --b-glow: rgb(36 132 255 / 0.35);
+}
+
+/* ---------- Type ---------- */
+body { font-variation-settings: "opsz" 12; }
+code, kbd, pre, .font-mono { font-family: var(--b-mono) !important; }
+h1, h2, h3, #page-title { letter-spacing: -0.02em; }
+#page-title { letter-spacing: -0.03em; }
+
+/* ---------- Cards: flat, bordered, no shadow ---------- */
+.card {
+  border: 1px solid var(--b-border) !important;
+  border-radius: 12px !important;
+  background: var(--b-surface) !important;
+  box-shadow: none !important;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+a.card:hover { border-color: var(--b-border-strong) !important; background: var(--b-surface-2) !important; }
+[data-component-part="card-icon"] {
+  display: grid; place-items: center;
+  width: 34px; height: 34px; border-radius: 9px;
+  background: var(--b-tint);
+}
+
+/* ---------- Tables: fit the reading column (Mintlify default td min-width is 150px,
+   which pushes 5-column tables into a hidden horizontal scroll) ---------- */
+#content table th,
+#content table td { padding: 8px 10px; font-size: 14px; line-height: 1.45; }
+#content table td { min-width: 96px; }
+
+/* ---------- Sidebar ---------- */
+[data-layout-item="sidebar"] { border-right: 1px solid var(--b-border); }
+
+/* ---------- Home (index.mdx, custom mode) ---------- */
+.bh-home { color: var(--b-fg); }
+.bh-hero { max-width: 760px; margin: 0 auto; padding: 88px 24px 64px; text-align: center; }
+.bh-pill {
+  display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px;
+  border: 1px solid var(--b-border); border-radius: 999px;
+  font-family: var(--b-mono); font-size: 12px; color: var(--b-muted);
+}
+.bh-dot { width: 6px; height: 6px; border-radius: 999px; background: var(--b-success); }
+.bh-home .bh-title {
+  margin: 24px 0 14px; font-size: clamp(40px, 6vw, 56px); font-weight: 600;
+  letter-spacing: -0.035em; line-height: 1.05; color: var(--b-fg);
+}
+.bh-sub { margin: 0 auto 36px; max-width: 520px; font-size: 18px; line-height: 1.55; color: var(--b-muted); }
+.bh-search {
+  display: flex; align-items: center; gap: 12px; width: 100%; height: 60px;
+  padding: 0 16px 0 20px; text-align: left; cursor: pointer;
+  background: var(--b-surface-2); border: 1px solid var(--b-border); border-radius: 14px;
+  color: var(--b-muted); font: inherit; font-size: 17px;
+  box-shadow: 0 0 0 6px var(--b-tint), 0 20px 50px -20px var(--b-glow);
+  transition: border-color 0.15s;
+}
+.bh-search:hover { border-color: var(--b-border-strong); }
+.bh-search:focus-visible { outline: none; border-color: var(--b-primary); }
+.bh-search-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bh-search-kbd {
+  display: inline-flex; align-items: center; height: 28px; padding: 0 8px;
+  border-radius: 6px; background: var(--b-bg); border: 1px solid var(--b-border);
+  font-size: 12px; color: var(--b-muted); white-space: nowrap;
+}
+.bh-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 20px; }
+.bh-home a.bh-chip {
+  display: inline-flex; align-items: center; height: 34px; padding: 0 14px;
+  border: 1px solid var(--b-border); border-radius: 999px;
+  font-size: 13px; color: var(--b-muted); text-decoration: none; border-bottom-width: 1px;
+}
+.bh-home a.bh-chip:hover { color: var(--b-fg); border-color: var(--b-primary); }
+
+.bh-section { max-width: 1200px; margin: 0 auto; padding: 0 24px 72px; }
+.bh-section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 18px; }
+.bh-home h2, .bh-home h3 { margin: 0; font-weight: 600; color: var(--b-fg); }
+.bh-section-head h2 { font-size: 20px; }
+.bh-mono { font-family: var(--b-mono); font-size: 12px; color: var(--b-muted); }
+.bh-accent { color: var(--b-primary); }
+.bh-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.bh-home a.bh-area {
+  display: flex; flex-direction: column; gap: 10px; padding: 22px;
+  background: var(--b-surface); border: 1px solid var(--b-border); border-radius: 12px;
+  color: var(--b-fg); text-decoration: none; transition: border-color 0.15s, background-color 0.15s;
+}
+.bh-home a.bh-area:hover { border-color: var(--b-border-strong); background: var(--b-surface-2); }
+.bh-area-title { font-size: 16px; font-weight: 600; }
+.bh-desc { font-size: 14px; line-height: 1.5; color: var(--b-muted); }
+.bh-ic { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--b-tint); color: var(--b-primary); }
+.bh-ic svg { background-color: currentColor !important; }
+
+.bh-split { display: flex; flex-wrap: wrap; gap: 32px; padding-bottom: 96px; }
+.bh-quick { flex: 1 1 420px; padding: 28px; border-radius: 14px; background: var(--b-surface); border: 1px solid var(--b-border); }
+.bh-quick h3 { margin: 10px 0 20px; font-size: 22px; letter-spacing: -0.02em; line-height: 1.3; }
+.bh-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.bh-step { padding-top: 12px; border-top: 4px solid var(--b-border); font-size: 13px; color: var(--b-muted); }
+.bh-step.is-on { border-top-color: var(--b-primary); color: var(--b-fg); }
+.bh-home a.bh-btn {
+  display: inline-flex; align-items: center; height: 40px; margin-top: 24px; padding: 0 18px;
+  border: 1px solid var(--b-border-strong); border-radius: 8px;
+  font-size: 14px; font-weight: 500; color: var(--b-fg); text-decoration: none;
+}
+.bh-home a.bh-btn:hover { border-color: var(--b-primary); }
+.bh-popular { flex: 1 1 360px; }
+.bh-popular h3 { font-size: 18px; margin-bottom: 6px; }
+.bh-home a.bh-li {
+  display: flex; align-items: center; padding: 14px 0; border-top: 1px solid var(--b-border);
+  font-size: 15px; color: var(--b-fg); text-decoration: none;
+}
+.bh-li span { margin-left: auto; color: var(--b-muted); transition: transform 0.15s; }
+.bh-home a.bh-li:hover span { transform: translateX(3px); color: var(--b-primary); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bh-li span, .bh-search, .card, .bh-area { transition: none !important; }
+}
+
+@media (max-width: 480px) {
+  .bh-hero { padding-top: 56px; }
+  .bh-search-kbd { display: none; }
+}
+
+/* ---------- Assistant hidden (free plan; also turn it off in Mintlify dashboard → Assistant) ---------- */
+[data-layout-item="assistant-entry"],
+[data-component-part="search-ask-ai-button"],
+#ask-assistant-code-block-button,
+.chat-assistant-floating-input,
+[data-assistant-bar],
+[data-assistant-sheet-container],
+#chat-assistant-sheet {
+  display: none !important;
+}
+
+/* ---------- Prev/next pagination: maple truncates the next page's description
+   to a fixed width ("…"); show the title only ---------- */
+[data-component-part="pagination-description"] { display: none !important; }

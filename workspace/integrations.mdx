@@ -6,7 +6,9 @@ icon: puzzle-piece
 
 Integrations connect external accounts to a workspace. Two are live today; the rest are in development.
 
-{/* IMAGE: Integrations page */}
+<Frame>
+  <img src="/images/workspace/integrations.jpg" alt="Integrations page with Google Search Console and Google Analytics connected, other integrations marked Coming Soon" />
+</Frame>
 
 ## Available now
 
@@ -19,42 +21,75 @@ Integrations connect external accounts to a workspace. Two are live today; the r
   </Card>
 </CardGroup>
 
-Both feed the [Analytics](/workspace/analytics) page, and Search Console also enriches your [monthly reports](/workspace/reports).
+Both feed the [Analytics](/workspace/analytics) page and your [monthly reports](/workspace/reports). Google Analytics also powers the **AI Agent Visits** and **AI Traffic** cards on your [Dashboard](/workspace/dashboard).
 
 ## Connecting Google Search Console
 
 <Steps>
   <Step title="Choose Connect">
-    Select **Google Search Console** and authorise Botric with the Google account that owns the property.
+    Select the **Google Search Console** tile, then **Connect Google Search Console**. Sign in with the Google account that owns the property.
   </Step>
   <Step title="Match the property">
-    Botric matches your workspace domain to a verified Search Console property. If nothing matches, you're told which domain it looked for — verify that property in Search Console and retry.
+    Botric matches your workspace's website to its verified Search Console property automatically. If that account has none, you see **No property found** with the domain Botric looked for. Use **Open Search Console** to add and verify it, or choose **Try a different account**.
   </Step>
   <Step title="Confirm">
-    Once connected, the GSC tab in Analytics fills in. Use **Sync now** to pull fresh data on demand.
+    Once connected, the **Google Search Console** tab in Analytics fills in after the first sync. Use the sync button to pull fresh data on demand.
   </Step>
 </Steps>
 
 ## Connecting Google Analytics
 
-Authorise Botric with the Google account that has access to the GA4 property, then select the property to link. A connection can sit in a pending state until a property is chosen — the page tells you when that's the case.
+<Steps>
+  <Step title="Choose Connect">
+    Select the **Google Analytics** tile, then **Continue with Google**. Sign in with the Google account that has access to your GA4 property. Botric gets read-only access: it can see and download your Analytics data, but can't change anything in your account.
+  </Step>
+  <Step title="Choose the property">
+    Pick the property that tracks your site, listed under **Matches your site**. Botric only offers properties for your workspace's domain. If there are none, you see **No matching Analytics property** — choose **Try a different account**.
+  </Step>
+  <Step title="Confirm">
+    Once connected, the **AI Traffic** and **Google Analytics** tabs in Analytics fill in after the first sync.
+  </Step>
+</Steps>
+
+Until you choose a property, the connection shows **Choose a property**.
 
 <Tip>
-  The **See Agents Traffic** task on your Get Started checklist links straight here with GA4 pre-selected.
+  The **See Agents Traffic** card on your [Dashboard](/workspace/dashboard) opens this connection directly — choose **Connect GA4**.
 </Tip>
 
 ## Managing connections
 
-Each connected integration shows its status and offers **Sync now** and **Disconnect**. Disconnecting stops data collection immediately; historical data already pulled stays in your reports.
+A connected tile shows how many accounts are connected, for example **1 connected**. Select it (**Manage**) to see:
+
+- Its status: **Connected**, **Revoked** or **Error**. Google Analytics can also show **Choose a property**.
+- When it last synced, and a sync button to pull fresh data.
+- **Reconnect**, if Botric lost access.
+- **Change property** (Google Analytics only).
+- **Disconnect** and **View analytics**.
+
+<Warning>
+  Disconnecting removes data from Botric. Disconnecting **Google Search Console** stops search-performance tracking for this workspace and clears its cached data. Disconnecting **Google Analytics** removes your Analytics data from Botric; your Google Analytics account isn't affected. If you reconnect Google Analytics later, Botric re-imports the last 30 days.
+</Warning>
 
 ## Plan requirements
 
-Integrations are gated by plan. Google Analytics shares the Search Console entitlement. When your plan doesn't include an integration, its tile shows an **Upgrade** badge linking to [Plans](/account/plans).
+Integrations need a paid plan. Google Analytics and Search Console share one entitlement. When your plan doesn't include an integration, its tile reads **Upgrade to unlock** and can't be opened. A banner at the top, **Integrations are available on paid plans**, links to [Plans](/account/plans) with **Upgrade Plan →**.
 
 ## In development
 
-Zoho CRM, HubSpot, WhatsApp Business and Google Calendar appear on the page marked **Coming soon**. They can't be connected yet.
+Gmail, Zoho CRM, HubSpot, WhatsApp Business and Google Calendar appear on the page marked **Coming Soon**. They can't be connected yet.
 
 <Info>
   Looking to put a chat agent on your site? That's not an integration — it's a script tag. See [Deploying your chat agent](/support/chat-agent/deploy).
 </Info>
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="Analytics" icon="chart-line" href="/workspace/analytics">
+    See the traffic and search data your connections bring in.
+  </Card>
+  <Card title="Reports" icon="file-lines" href="/workspace/reports">
+    Monthly reports that include your Google data.
+  </Card>
+</CardGroup>

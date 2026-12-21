@@ -1,57 +1,63 @@
 ---
 title: Content gaps
-description: The prompts where an AI names or cites a competitor instead of you — and what to publish about it.
+description: What counts as a content gap, where gaps show in Botric now that there's no Content Gaps tab, and how to close them.
 icon: puzzle-piece
 ---
 
-A content gap is a prompt where the AI had an answer and it wasn't yours. This tab is the shortest route from "our GEO score is low" to "here's what to write."
+A content gap is a prompt where an AI answer falls short for you: it doesn't both name you and cite one of your pages. Working your gaps is the shortest route from "our GEO score is low" to "here's what to write."
 
-The red badge on **AI Visibility (GEO)** in the sidebar is your open gap count.
+Content gaps no longer have their own tab. The red badge on **AI Visibility (GEO)** in the sidebar still counts the content gaps found in your latest run, and the sections below show where to find and fix them.
 
-{/* IMAGE: Content Gaps tab */}
+<Frame>
+  <img src="/images/visibility/content-gaps.jpg" alt="Banner on the AI Visibility Overview pointing to high-impact fixes and content opportunities" />
+</Frame>
 
 ## What counts as a gap
 
-Two of the four prompt outcomes produce a gap:
+The [four prompt outcomes](/discoverability/ai-visibility/prompts) tell you what kind of gap you have:
 
-| Situation | Gap type | The fix |
+| Outcome | Gap type | The fix |
 | --- | --- | --- |
 | **Named, not cited** — the engine knows you but sourced elsewhere | Content gap | Publish a page worth citing for that prompt |
 | **Cited, not named** — your page is a source but you go unnamed | Positioning gap | Make the brand and its claim explicit on that page |
+| **Neither** — no name in the answer, no brand URL in the sources | Not visible | Publish a page that answers the prompt directly |
 
-Gaps where a competitor was cited instead are flagged with that competitor's name, so you can see who is taking the answer.
+Anything short of **Named and cited** on an engine counts as a gap for that engine.
 
-## How gaps are ranked
+## Where gaps show
 
-Each gap carries an **impact** level — **Critical**, **High**, **Medium**, **Low** — based on how much closing it would move your score, and how much intent sits behind the prompt. Critical-impact gaps sit at the top of the list and also surface on the overview as **Critical gaps**.
+<CardGroup cols={2}>
+  <Card title="AI Visibility overview" icon="sparkles" href="/discoverability/ai-visibility/overview">
+    The **Your fastest path to a better score** banner counts the content opportunities your high-impact fixes may unlock.
+  </Card>
+  <Card title="Dashboard" icon="gauge" href="/workspace/dashboard">
+    The **AI Visibility (GEO)** card shows your **Content gaps** count. **Close content gaps competitors win on** opens the AI Visibility overview.
+  </Card>
+  <Card title="Prompts" icon="messages" href="/discoverability/ai-visibility/prompts">
+    Filter **Visibility** by an outcome, or use **Select gaps** to pick prompts with a gap and send them to the Content Agent.
+  </Card>
+  <Card title="Competitors" icon="swords" href="/discoverability/competitors">
+    **Questions you lose** lists prompts where a competitor was named and you weren't.
+  </Card>
+</CardGroup>
 
-## Anatomy of a gap
-
-Each entry gives you:
-
-- The **prompt** and its **intent type**
-- Which **platforms** show the gap
-- The **competitor** being cited instead, if any
-- The **sources** the engine used
-- **What to publish** — the content angle that would close it
-
-## Working the list
+## Working your gaps
 
 <Steps>
-  <Step title="Start with Critical">
-    Impact ranking already did the prioritisation. Don't re-sort by what feels easiest.
+  <Step title="Start with the biggest wins">
+    On the overview, **View Priority Fixes** opens the Actions tab, ranked by impact. Don't re-sort by what feels easiest.
   </Step>
   <Step title="Group by theme">
     Several gaps usually collapse into one comprehensive page. A single strong comparison page can close a whole cluster of comparison prompts.
   </Step>
-  <Step title="Send it to the Blog Agent">
-    Add the theme as a topic in [Blog Agent](/content/blog-agent) and generate a post built to be cited.
+  <Step title="Send them to the Content Agent">
+    On [Prompts](/discoverability/ai-visibility/prompts), choose **Select gaps**, tick the prompts and send them. They land as topics in [Blog Agent](/content/blog-agent) → **Ideas**. On Competitors, **Write answers** does the same for the questions you lose.
   </Step>
   <Step title="Check crawlability">
-    A published page that AI crawlers can't fetch closes nothing. Confirm in [Site Audit → AI Crawlability](/search/site-audit).
+    A published page that AI crawlers can't fetch closes nothing. Check **Crawl readiness** on the [Site Audit Overview tab](/search/site-audit#overview).
   </Step>
   <Step title="Re-run and verify">
-    Run AI Visibility again and confirm the prompt moved to *named and cited*.
+    Run AI Visibility again and confirm the prompt moved to **Named and cited**. The **Gained visibility** tile on the Prompts page lists prompts that improved.
   </Step>
 </Steps>
 

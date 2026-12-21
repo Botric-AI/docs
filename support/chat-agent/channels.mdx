@@ -1,22 +1,27 @@
 ---
-title: Channels
-description: The tools your chat agent can offer — tickets, leads, support forms, web search, bookings and exit intent.
+title: Chat agent channels
+sidebarTitle: Channels
+description: The seven tools your chat agent can offer — tickets, leads, support forms, web search, bookings, a welcome popup and exit intent.
 icon: plug
 ---
 
-Channels turn the agent from something that answers questions into something that does work. Each is toggled on independently and configured in place; the tab header shows how many are active.
+Channels turn the agent from something that answers questions into something that does work. The **Channels** tab has seven, each on its own card. Every card has an on/off switch and a **Configure** button. A card shows **Configured** once it's set up and **Active** while it's switched on. The header shows how many are active.
 
-{/* IMAGE: Channels tab */}
+If you switch on a channel that isn't set up yet, its settings open first so you can configure it.
+
+<Frame>
+  <img src="/images/support/chat-agent-channels.jpg" alt="Chat agent Channels tab with Ticket System, Lead Generation, Support Form, Web Agent, Cal.com and Welcome Popup cards" />
+</Frame>
 
 ## Ticket System
 
-Lets visitors create support tickets directly through the chat agent. Set the label the agent uses when offering it.
+Lets visitors create support tickets directly through the chat agent. Set a **Trigger Phrase**: the phrase that starts the ticket flow, for example *I want to create a support ticket*. Use words your visitors would say, and keep it specific to tickets.
 
 Tickets land in the **Tickets** tab of [Conversations](/support/conversations).
 
 ## Lead Generation
 
-Captures visitor information with a customizable form during the conversation. Build the form from fields of type **text**, **email**, **phone**, **number** or **text area**, each optionally required.
+Captures visitor information with a form during the conversation. Build the form from up to eight fields. Each field has a type (**Text**, **Email**, **Phone**, **Number** or **Text Area**) and can be required. Quick-add buttons add **Name**, **Email** and **Phone**. A new form starts with **Name** and **Email**, both required.
 
 Submissions land in the **Leads** tab of [Conversations](/support/conversations).
 
@@ -26,11 +31,15 @@ Submissions land in the **Leads** tab of [Conversations](/support/conversations)
 
 ## Support Form
 
-Receives support form submissions from your own website as leads. Same field types as Lead Generation. Use this when you already have a form on your site and want its submissions to arrive alongside everything else.
+Receives support form submissions from your own website as leads. Use it when you already have a form on your site and want its submissions to arrive alongside everything else.
+
+Set up the fields: up to eight, with the same types as Lead Generation. A new form starts with **Name**, **Email** and **Message**, all required. The dialog's **API Documentation** panel gives the **Webhook Endpoint**, the headers, the request body schema and an example body. Hand these to whoever maintains your site's form so it sends submissions to Botric.
+
+Each submission lands in the **Leads** tab of [Conversations](/support/conversations) with the source **Website**, and your organisation owner gets an email with the submitted fields.
 
 ## Web Agent
 
-Allows the agent to search specific websites, or the internet, for answers it can't find in your knowledge sources. Configure the URLs it's allowed to consult.
+Allows the agent to search specific websites, or the internet, for answers it can't find in your knowledge sources. List the **Allowed Websites** it can search, or leave the list empty to let it search the whole internet.
 
 <Note>
   Web Agent is a fallback, not a substitute for a knowledge base. Answers from your own trained content are more accurate and more consistent.
@@ -38,9 +47,25 @@ Allows the agent to search specific websites, or the internet, for answers it ca
 
 ## Cal.com
 
-Enables visitors to book meetings directly through the chat interface. Configure your Cal.com username, meeting type and event URL.
+Enables visitors to book meetings directly through the chat interface. Paste your Cal.com **Event URL**, for example `https://cal.com/yourname/30min`. Botric reads your username and event type from it.
 
 Bookings land in the **Calls** tab of [Conversations](/support/conversations).
+
+## Welcome Popup
+
+Greets visitors beside the chat launcher with a short message and an optional call to action. Configure:
+
+| Setting | Purpose |
+| --- | --- |
+| **Title** | The headline, up to 80 characters. Required |
+| **Body** | An optional line under the title, up to 140 characters |
+| **Show agent avatar and name** | Uses the icon and name from Info & Appearance |
+| **Action** | **Message only** (the whole popup opens the chat) or **Buttons** (up to three) |
+| **Show after** | Seconds after page load before it appears, 0–60 |
+| **Frequency** | **Every page load**, **Once per session** or **Once per visitor** |
+| **Show on mobile** | Turn off to hide the popup on screens under 640 px wide. The chat launcher stays |
+
+Each button has a label (up to 40 characters) and an action: **Opens the chat**, **Opens a link** or **Sends as a message**. Lay buttons out as **Stacked** or **Chips**.
 
 ## Exit Intent
 
@@ -48,12 +73,12 @@ Shows a targeted popup when a visitor is about to leave the page. Configure:
 
 | Setting | Purpose |
 | --- | --- |
-| **Message** | Title and subtitle of the popup |
-| **Action** | Either a **form** (your own fields) or **buttons** (label plus URL) |
-| **Max triggers** | How many times one visitor can see it |
-| **Trigger delay** | How long after page load it can fire |
-| **Time threshold** | Minimum time on page before it's eligible |
-| **Edge threshold** | How close to the edge of the viewport the cursor must get |
+| **Message** | **Title** and **Subtitle** of the popup |
+| **Action Type** | Either **Form** (your own fields: text, email, phone or number) or **Buttons** (label plus URL) |
+| **Max Triggers** | How many times one visitor can see it, 1–10 |
+| **Trigger Delay** | How long after page load it can fire, 1–60 seconds |
+| **Time Threshold** | Minimum time on page before it's eligible, 5–300 seconds |
+| **Edge Threshold** | How close to the edge of the window the cursor must get, 10–200 px |
 
 <Tip>
   Exit intent is easy to overuse. One trigger per visitor, a delay of at least a few seconds, and an offer worth interrupting for.

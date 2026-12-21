@@ -1,36 +1,50 @@
 ---
-title: Agent analytics
-description: How a single chat agent is performing — volume, resolution and answer confidence.
+title: Chat agent analytics
+sidebarTitle: Analytics
+description: How one chat agent is performing — sessions, resolution rate, answer confidence, visitor countries and its most asked questions.
 icon: chart-simple
 ---
 
-Each chat agent has its own analytics page, reachable from the agent's detail view. It covers that agent only; the workspace [dashboard](/workspace/dashboard) aggregates across all of them.
+Each chat agent has its own analytics page. Open it with **View Analytics** on the agent's card in the Chat Agents list, or at the top of the agent's own page. The workspace [dashboard](/workspace/dashboard) shows the same kind of charts across all your agents.
 
-{/* IMAGE: Chat agent analytics */}
+Looking for website traffic from AI assistants instead? See [Analytics](/workspace/analytics).
 
-## Headline metrics
+<Frame>
+  <img src="/images/support/chat-agent-analytics.jpg" alt="Chat agent analytics with chat sessions, conversation trends, visitor countries and conversation categories" />
+</Frame>
 
-| Metric | What it tells you |
+## What the page shows
+
+Pick a period at the top right: **Last 7 days**, **Last 30 days** (the default), **Last 90 days** or **All time**. The period applies to every panel except **Most Asked Questions** and **Recent Conversations**.
+
+| Panel | What it tells you |
 | --- | --- |
-| **Total conversations** | Volume over the selected period |
-| **Resolution rate** | Share of conversations that ended resolved |
-| **Avg response time** | How quickly the agent replies |
-| **Customer satisfaction** | Feedback from visitors, where given |
+| **Chat Sessions Trends** | Chat sessions over the period |
+| **Conversation Trends** | **Total queries** and **Resolved** over time, with the **Resolution rate** |
+| **Visitor Distribution by Country** | Where the agent's visitors are |
+| **Conversation Categories** | How well the agent's knowledge covered each question (see below) |
+| **Leads Trend** | Contacts captured in chat |
+| **Tickets & Bookings** | Tickets handed to your team and meetings booked in chat |
+| **Most Asked Questions** | The questions visitors repeat most |
+| **Recent Conversations** | The latest sessions |
+
+<Note>
+  **Leads Trend** and **Tickets & Bookings** currently show totals for the whole workspace, not just this agent. The other panels cover this agent only.
+</Note>
 
 ## Answer quality
 
-Every answer is classified by how well the agent's knowledge covered the question:
+**Conversation Categories** sorts visitor questions by how well the agent's knowledge covered them:
 
-| Bucket | Meaning | Action |
+| Category | Meaning | Action |
 | --- | --- | --- |
-| **Confident answers** | Well covered by your knowledge sources | Nothing |
-| **Tentative answers** | Partially covered — the agent hedged | Strengthen the relevant source |
+| **Confident Answers** | Well covered by your knowledge sources | Nothing |
+| **Tentative Answers** | Partly covered — the agent hedged | Strengthen the relevant source |
+| **Support Requests** | A request for help rather than a question | Follow up in [Conversations](/support/conversations) |
 | **Unanswered** | Not covered at all | Add a source or an FAQ |
 
-Alongside these: **total queries**, **support requests**, **leads**, **bookings**, **tickets** and **resolved** counts.
-
 <Tip>
-  Unanswered questions are the highest-value list in Botric. Every one is a visitor who wanted something you didn't have — and each is a one-minute fix as an [FAQ](/workspace/knowledge-source).
+  Unanswered questions are the highest-value list in Botric. Every one is a visitor who wanted something you didn't have, and you can fix each one by adding an [FAQ](/workspace/knowledge-source#faqs).
 </Tip>
 
 ## Using the numbers
@@ -42,17 +56,19 @@ Alongside these: **total queries**, **support requests**, **leads**, **bookings*
   <Step title="Convert tentative to confident">
     Tentative answers usually mean the content exists but is vague. Tighten it.
   </Step>
-  <Step title="Watch resolution rate after each change">
-    It's the cleanest measure of whether your knowledge base is improving.
+  <Step title="Watch the resolution rate after each change">
+    **Conversation Trends** shows it. It's the cleanest measure of whether your knowledge base is improving.
   </Step>
   <Step title="Tie leads and bookings back to channels">
-    If leads are flat, revisit the form on the [Lead Generation channel](/support/chat-agent/channels).
+    If leads are flat, revisit the form on the [Lead Generation channel](/support/chat-agent/channels#lead-generation).
   </Step>
 </Steps>
 
 ## Message history
 
-How far back conversation history is retained is set by your plan. See [Plans](/account/plans).
+How far back conversation history is kept depends on your plan: 60 days on Bit, 90 days on Byte and 120 days on Infinity. See [Plans](/account/plans).
+
+## Next steps
 
 <CardGroup cols={2}>
   <Card title="Conversations" icon="list" href="/support/conversations">

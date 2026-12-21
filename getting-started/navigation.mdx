@@ -6,41 +6,47 @@ icon: compass
 
 Botric has two navigation modes: **workspace** (everything about one brand) and **settings** (everything about your account). The sidebar swaps between them.
 
-{/* IMAGE: Sidebar and top navigation */}
+<Frame>
+  <img src="/images/getting-started/navigation.jpg" alt="Botric workspace with the sidebar groups on the left and the top bar with credits and shortcuts" />
+</Frame>
 
 ## The workspace sidebar
 
-At the top sits the **workspace switcher**. It lists every workspace you can access, lets owners and admins rename or delete one, and offers **Add workspace** — which starts [onboarding](/getting-started/onboarding) again.
+At the top sits the **workspace switcher**. It lists every workspace you can access, lets owners and admins rename or delete one from its **⋯** menu, and offers **Add Workspace** — which starts [onboarding](/getting-started/onboarding) again. At your plan's workspace limit, **Add Workspace** shows an **Upgrade** badge instead, or **Limit reached** if you're already on the top plan.
 
-Below it, the workspace's tools in five groups:
+Below it, the workspace's tools in six groups:
 
 <AccordionGroup>
-  <Accordion title="Overview (untitled group)">
-    - **Get Started** — the six-task setup checklist
-    - **Dashboard** — headline scores and engagement
-    - **Brand Profile** — your brand context and competitors
-    - **Knowledge Source** — the content that trains your agents
-    - **Reports** — monthly reports and full run histories
-    - **Analytics** — AI traffic, Google Analytics and Search Console
-    - **Integrations** — connect external accounts
+  <Accordion title="Top of the sidebar (no heading)">
+    - **[Dashboard](/workspace/dashboard)** — headline scores and engagement
+    - [**Ask**](/workspace/ask) (Beta) — ask about your visibility, citations, traffic, audits or leads
+    - **[Brand Profile](/workspace/brand-profile)** — your brand context and competitors
+    - **[Knowledge Source](/workspace/knowledge-source)** — the content that trains your agents
   </Accordion>
   <Accordion title="SEARCH">
-    - **Site Audit** — technical health, page-level grades, priority fixes
-    - **GEO Audit** — how ready your site is to be cited by AI engines
+    - **[Site Audit](/search/site-audit)** — technical health, page-level grades, priority fixes
+    - **[GEO Audit](/search/geo-audit)** — how ready your site is to be cited by AI engines
+    - [**Domain Overview**](/search/domain-overview) — organic traffic, ranking keywords and top pages for any domain, from Google data
   </Accordion>
-  <Accordion title="DISCOVERABILITY">
-    - **AI Visibility (GEO)** — the main visibility report
-    - **Prompt Research** — test prompts before committing them to tracking
-    - **Citations** — which sources AI answers pull from
-    - **Competitors** — benchmarking and share of voice
+  <Accordion title="VISIBILITY">
+    - **[AI Visibility (GEO)](/discoverability/ai-visibility/overview)** — the main visibility report
+    - **[Prompts](/discoverability/ai-visibility/prompts)** — the prompts tracked on every run
+    - **[Prompt Research](/discoverability/prompt-research)** — test prompts before committing them to tracking
+    - **[Citations](/discoverability/citations)** — which sources AI answers pull from
+    - **[Competitors](/discoverability/competitors)** — benchmarking and share of voice
+    - **[Analytics](/workspace/analytics)** — AI traffic, Google Analytics and Search Console
   </Accordion>
   <Accordion title="CONTENT">
-    - **Blog Agent** — Content Brain, topic discovery, blog generation
-    - **Page Agent** — page-by-page fixes for audited pages
+    - **[Blog Agent](/content/blog-agent)** — Content Brain, topic discovery, blog generation
+    - **[Page Agent](/content/page-agent)** — page-by-page fixes for audited pages
   </Accordion>
   <Accordion title="CUSTOMER SUPPORT">
-    - **Chat Agent** — build, theme and deploy your chatbot
-    - **Conversations** — logs, tickets, leads and calls
+    - **[Chat Agent](/support/chat-agent/overview)** — build, theme and deploy your chatbot
+    - **[Conversations](/support/conversations)** — logs, tickets, leads and calls
+  </Accordion>
+  <Accordion title="MORE">
+    - **[Reports](/workspace/reports)** — monthly reports and full run histories
+    - **[Integrations](/workspace/integrations)** — connect external accounts
   </Accordion>
 </AccordionGroup>
 
@@ -52,23 +58,26 @@ Some items carry a count:
 | --- | --- |
 | Red on **Site Audit** | Total technical issues in the latest audit |
 | Red on **AI Visibility (GEO)** | Content gaps found in the latest GEO run |
-| Blue on **Conversations** | New logs, tickets, leads and calls in the recent window |
+| Spinner on **Site Audit** or **AI Visibility (GEO)** | A run is in progress |
+| Count on **Conversations** | New logs, tickets, leads and calls in the recent window |
 
-An **Upgrade** pill on an item means your plan doesn't include it. Selecting it opens [Plans](/account/plans).
+A lock icon on an item means your plan doesn't include it. Hover over it to see **Upgrade**. Selecting the item opens [Plans](/account/plans).
 
 ## The top bar
 
 - **Breadcrumbs** — your position inside the workspace; each level is clickable.
-- **Credit pill** — your remaining credit balance. It turns amber as the balance runs low and red when it's nearly out. Selecting it opens [Credits](/account/credits).
-- **Subscription chip** — shows trial, cancellation or payment-due states.
+- **Credit pill** — your remaining credit balance. It turns amber below 50 credits and red at zero. Selecting it opens [Credits](/account/credits).
+- **Subscription chip** — appears only when something needs attention: days left in your trial, **Payment failed** or **Approve payment**, or **Subscription expired**.
 - **What's new** — release announcements.
-- **Docs, demo and support** links.
+- **Book a demo**, **Docs** and **Support** buttons, plus a light/dark theme toggle.
 
-On Site Audit and AI Visibility detail pages the top bar also shows the site's favicon, its domain, the scan status (*Scanning…*, *Scan Complete*, *Scan failed*) and the market the scores cover.
+On Site Audit and AI Visibility pages the top bar also shows the site's favicon and domain. AI Visibility adds the scan status (*Scanning…*, *Scan Complete*, *Scan failed*) and the market the scores cover. Site Audit adds the last run time, page count and error count.
 
 ## Settings
 
-Selecting **Settings** replaces the workspace sidebar with the account sidebar: Profile, Workspaces, Manage Admins, Plans, Subscription, Credits, Invoices, Contact Support. A **back** control at the top returns you to the workspace you came from.
+Open **Settings** from the user menu at the bottom of the sidebar. It replaces the workspace sidebar with the account sidebar: Profile, Workspaces, Manage Admins, [API & MCP](/account/api) (Beta), Plans, Subscription, Credits, Invoices, Contact Support. **Back to** *your workspace's name* at the top returns you to the workspace you came from.
+
+The same user menu also has shortcuts to **Manage Admins**, **API & MCP** and **Contact Support**, and **Sign out**.
 
 <Card title="Account & Billing" icon="gear" href="/account/profile">
   Everything under Settings.
@@ -86,9 +95,28 @@ The command palette jumps to Settings, to the current workspace's dashboard, or 
 
 Most tabbed pages keep their state in the URL, so you can bookmark or share an exact view:
 
-```
+```text
 /w/<workspaceId>/site-audit/<siteId>?tab=technical-audit
-/w/<workspaceId>/geo-agent/<siteId>/competitors?tab=deep-analysis
 /w/<workspaceId>/engagements/conversations?tab=tickets
 /w/<workspaceId>/reports?tab=geo&site=<siteId>
+/w/<workspaceId>/reports?tab=site-audit&site=<siteId>
 ```
+
+Valid `tab` values:
+
+| Page | `tab` values |
+| --- | --- |
+| Site Audit | `overview`, `technical-audit`, `fixes`, `pages` |
+| Conversations | `logs`, `tickets`, `leads`, `calls` |
+| Reports | `monthly`, `geo`, `site-audit` — add `&site=<siteId>` to pick the site |
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="Workspace dashboard" icon="gauge" href="/workspace/dashboard">
+    What every card on the dashboard means.
+  </Card>
+  <Card title="Core concepts" icon="diagram-project" href="/getting-started/core-concepts">
+    Organizations, workspaces, sites, prompts, runs, agents and credits.
+  </Card>
+</CardGroup>

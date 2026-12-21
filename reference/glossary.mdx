@@ -1,73 +1,166 @@
 ---
 title: Glossary
-description: The terms Botric uses, defined.
+description: Definitions of the terms Botric uses — GEO, citations, share of voice, content gaps, tracked prompts and credits.
 icon: book
 ---
 
+Every term has its own heading, so you can link straight to it — for example `/reference/glossary#share-of-voice`.
+
 ## Core terms
 
-**GEO (Generative Engine Optimization)** — Optimizing to be named and cited in AI-generated answers, rather than to rank in a list of links.
+### GEO (Generative Engine Optimization)
 
-**GEO score** — A 0–100 measure of how visible your brand is across the AI platforms your plan tests. Bands: 90–100 excellent, 80–89 good, 70–79 fair, below 70 needs improvement.
+Optimising to be named and cited in AI-generated answers, rather than to rank in a list of links.
 
-**Site Health** — A 0–100 measure of your website's technical condition, from [Site Audit](/search/site-audit). Same bands as the GEO score.
+### GEO score
 
-**Answer engine** — An AI system that answers a question directly instead of returning links — ChatGPT, Gemini, Claude, Perplexity, Copilot, Grok, DeepSeek, Meta AI, Mistral, Poe, and Google's AI Overview.
+A 0–100 measure of how visible your brand is across the AI platforms your plan tests. Bands: 90–100 excellent, 80–89 good, 70–79 fair, below 70 needs improvement.
+
+### Site Audit score
+
+A 0–100 measure of your website's technical condition, from [Site Audit](/search/site-audit). Same bands as the GEO score. Monthly reports call it *Site health*.
+
+### Answer engine
+
+An AI system that answers a question directly instead of returning links. Botric tests five: ChatGPT, Google AI Overview, Perplexity, Claude and Gemini. Which ones run for you depends on your [plan](/account/plans).
 
 ## Visibility terms
 
-**Mention** — Your brand name appearing in an AI's answer.
+### Mention
 
-**Citation** — One of your URLs appearing as a source for an AI's answer. Citations are harder to earn than mentions and worth more.
+Your brand name appearing in an AI's answer.
 
-**Mention rate** — The share of tested prompts where your brand was mentioned.
+### Citation
 
-**Share of voice** — Of all brand mentions across your tracked prompts, the proportion that were yours.
+One of your URLs appearing as a source for an AI's answer. Citations are harder to earn than mentions and worth more.
 
-**Prompt outcomes** — The four states a prompt/platform pair resolves to — **named and cited** (no gap), **named, not cited** (content gap), **cited, not named** (positioning gap), **not mentioned** (invisible).
+### Mention rate
 
-**Content gap** — A prompt where an AI answered without citing you — usually while citing a competitor.
+The share of tested prompts where your brand was mentioned. Each prompt counts once for every engine it was asked on.
 
-**Positioning gap** — A prompt where your page was cited but your brand went unnamed.
+### Share of voice
 
-**Brand perception** — Whether the models describe your brand the way you position it, measured against your [brand profile](/workspace/brand-profile).
+Of all brand mentions across your tracked prompts, the proportion that were yours.
+
+### Prompt outcomes
+
+Each prompt, on each engine, lands in one of four states: **Named and cited** (no gap), **Named, not cited** (content gap), **Cited, not named** (positioning gap) or **Neither** (invisible).
+
+### Content gap
+
+A prompt where an AI names your brand but sources its answer from someone else's page. Content gaps show up as content opportunities on [AI Visibility](/discoverability/ai-visibility/overview) and on your dashboard.
+
+### Positioning gap
+
+A prompt where your page was cited but your brand went unnamed.
+
+### Visibility level
+
+The name for your Visibility Score on the [Prompts](/discoverability/ai-visibility/prompts) page: **Unseen** (0–9), **Spotted** (10–24), **Recognized** (25–49), **Trusted** (50–74) or **Authority** (75–100).
+
+### Brand perception
+
+Whether the models describe your brand the way you position it, measured against your [brand profile](/workspace/brand-profile).
 
 ## Prompt terms
 
-**Tracked prompt** — A prompt Botric monitors on every GEO run. The set is AI-managed and refilled to your plan's cap each run.
+### Tracked prompt
 
-**Add-on prompt** — A prompt you added yourself, in a fixed number of slots per site on paid plans.
+A prompt Botric monitors on every GEO run. The set is AI-managed and refilled to your site's tracked cap each run.
 
-**Intent type** — What the person asking wants — informational, commercial, comparison, buyer intent, branded, locational, adjacent, direct or general.
+### Add-on prompt
+
+A prompt you add yourself, in a fixed number of slots per site on paid plans. The prompts list calls them **Fixed prompts**.
+
+### Prompt category (intent type)
+
+The kind of question a prompt is: **General**, **Comparison**, **Commercial** or **Branded**. Prompts built from your blog posts are tagged **Blog**.
 
 ## Content terms
 
-**Content Brain** — The consolidated context — audit, visibility, SERP and Search Console signals — the Content Agent writes from.
+### Content Agent
 
-**Citability** — How likely a page is to be quoted as a source by an AI engine. Scored on every generated blog and by [GEO Audit](/search/geo-audit).
+The plan feature behind [Blog Agent](/content/blog-agent) and [Page Agent](/content/page-agent).
 
-**Trust stack** — The corroborating signals that make a brand safe to cite — an about page, contact details, a LinkedIn presence, knowledge-graph entries.
+### Content Brain
 
-**Hallucination bait** — Vague or contradictory content a model may reword into something factually wrong about you.
+The consolidated context — audit, visibility, SERP and Search Console signals — the Content Agent writes from.
 
-**Content decay** — Content stale enough that models prefer a more recently updated source.
+### Citability
+
+How likely a page is to be quoted as a source by an AI engine. Scored on every generated blog and by [GEO Audit](/search/geo-audit).
+
+### Trust stack
+
+The signals that make a brand safe to cite. [GEO Audit](/search/geo-audit) grades them across five pillars: technical, identity, social, academic and consistency.
+
+### Hallucination bait
+
+Vague or contradictory content a model may reword into something factually wrong about you. GEO Audit flags it under **Risk flags**.
+
+### Content decay
+
+Content stale enough that models prefer a more recently updated source. GEO Audit flags it under **Risk flags**.
 
 ## Product objects
 
-**Organization** — Your account boundary — plan, credits, invoices and team.
+### Organization
 
-**Workspace** — One brand and one website, with its own agents, reports and conversations.
+Your account boundary — plan, credits, invoices and team.
 
-**Site** — The domain inside a workspace that gets crawled and tracked.
+### Workspace
 
-**Knowledge source** — Content — website, file, FAQ, text, audio or video — that trains a chat agent.
+One brand and one website, with its own agents, reports and conversations.
 
-**Run** / **Report** — One execution of an agent, and the saved output it produces.
+### Site
+
+The domain inside a workspace that gets crawled and tracked.
+
+### Knowledge source
+
+Content — website, file, FAQ, text, audio or video — that trains a chat agent.
+
+### Run
+
+One execution of an agent, such as a Site Audit or a GEO run.
+
+### Report
+
+The saved output a run produces.
+
+### Ask
+
+A chat assistant (Beta) that answers questions about your workspace data — visibility, citations, traffic, audits and leads. Included on Byte and Infinity. See [Ask](/workspace/ask).
+
+### Domain Overview
+
+A lookup of any domain's organic traffic, ranking keywords and top pages, from Google data. See [Domain Overview](/search/domain-overview).
+
+### MCP
+
+Model Context Protocol. It lets an AI assistant such as Claude Code, Cursor or Claude Desktop read your Botric data, using a read-only API key. See [API & MCP](/account/api).
 
 ## Billing
 
-**Plan credits** — Credits granted each billing cycle. They reset at rollover.
+### Plan credits
 
-**Add-on credits** — Credits bought as packs. They don't expire with the cycle.
+On paid plans, credits granted each billing cycle. They reset at rollover. On Free, a one-time grant.
 
-**Proration** — The balancing charge applied when you change plan mid-cycle.
+### Add-on credits
+
+Credits bought as packs. They don't expire with the cycle, and they're used after plan credits, oldest pack first.
+
+### Proration
+
+The balancing charge applied when you change plan mid-cycle.
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="Core concepts" icon="diagram-project" href="/getting-started/core-concepts">
+    How organizations, workspaces, sites, prompts, runs, agents and credits relate.
+  </Card>
+  <Card title="How credits work" icon="calculator" href="/reference/credits">
+    What every action costs.
+  </Card>
+</CardGroup>

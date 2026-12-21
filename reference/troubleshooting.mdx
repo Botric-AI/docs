@@ -1,8 +1,10 @@
 ---
 title: Troubleshooting
-description: Common problems and how to resolve them.
+description: Fixes for common Botric problems — sign-in, onboarding, failed runs, credits, the chat agent, integrations and billing.
 icon: wrench
 ---
+
+Problems grouped by area. If none match, [contact support](/account/contact-support).
 
 ## Sign-in
 
@@ -22,14 +24,12 @@ icon: wrench
 
 <AccordionGroup>
   <Accordion title="Botric couldn't read my website">
-    The brand step retries automatically, and the competitors step has its own retry. If it keeps failing, your site may be blocking crawlers — check that with [Site Audit → AI Crawlability](/search/site-audit) once your workspace exists. You can enter the brand details manually and continue.
+    On the Brand Context step, choose **Try again**, or fill in the details by hand and continue. The Competitors step also has **Try again** and lets you add competitors yourself. If it keeps failing, your site may be blocking crawlers. Once your workspace exists, check **Crawl readiness** on the [Site Audit Overview tab](/search/site-audit#overview).
   </Accordion>
   <Accordion title="No competitors were found">
-    Usually a too-vague brand summary or an unusual niche. Go back to the brand step, sharpen the summary and core topics, and the competitor search will re-run. You can also add competitors manually.
+    Usually a too-vague brand summary or an unusual niche. Go back to the Brand Context step and sharpen the summary and topics, then choose **Search again** on the Competitors step. You can also add competitors yourself.
   </Accordion>
-  <Accordion title="The page list is empty">
-    Botric couldn't crawl internal links. Use the step's **retry**. If your site is a single-page app, confirm a sitemap is published.
-  </Accordion>
+
   <Accordion title="I abandoned onboarding at the plans step">
     Nothing was created — that's deliberate. Start onboarding again from **Add workspace**.
   </Accordion>
@@ -56,13 +56,13 @@ icon: wrench
 
 <AccordionGroup>
   <Accordion title="A run was blocked for insufficient credits">
-    The dialog shows what's required, what's available and the shortfall. Buy an add-on pack or upgrade. See [How credits work](/reference/credits).
+    The **Not enough credits** dialog shows what the action requires and how many credits you're short. Choose **Buy add-on credits** (active paid plans only) or **Upgrade plan**. See [When you run out](/reference/credits#when-you-run-out).
   </Accordion>
   <Accordion title="A GEO run cost more than I expected">
-    Runs bill the full tracked-prompt cap plus your add-on prompts, not the visible prompt count. See [the GEO billing rule](/reference/credits).
+    Runs bill the full tracked-prompt cap plus your fixed prompts, not the visible prompt count. Hover over **Run Analysis** to see the cost before you run. See [the GEO billing rule](/reference/credits#the-geo-billing-rule).
   </Accordion>
   <Accordion title="My credits disappeared at the start of the month">
-    Plan credits reset each billing cycle and don't carry forward. Add-on credits do carry forward — check the split on [Credits](/account/credits).
+    Plan credits reset each billing cycle and don't carry forward. Add-on credits do carry forward — check the split on [Credits](/account/credits). On Free, credits are a one-time grant of 800 and don't refill.
   </Accordion>
 </AccordionGroup>
 
@@ -76,13 +76,13 @@ icon: wrench
     It has no trained knowledge, or none is linked on its **Knowledge** tab. See [Knowledge Source](/workspace/knowledge-source).
   </Accordion>
   <Accordion title="Some knowledge items failed to train">
-    The Knowledge tab flags them. Retry those items; if a file keeps failing, re-save it in a supported format (PDF, DOCX, PPTX, TXT, MD).
+    The agent page shows **Some knowledge source items failed to train**. Choose **Manage Sources** to review them. If a file keeps failing, re-save it in a supported format (PDF, DOCX, PPTX, TXT, MD).
   </Accordion>
   <Accordion title="FAQ generation failed">
-    The FAQs tab offers **Regenerate**. Generation needs trained knowledge sources — confirm training completed first.
+    The agent page shows **FAQ generation failed** with a retry option, and the FAQs tab offers **Retry Generation**. Generation needs trained knowledge sources — confirm training completed first.
   </Accordion>
   <Accordion title="Botric branding is still showing">
-    **Show branding** is a per-agent toggle on **Info & Appearance**, and requires a plan with custom branding.
+    **Show Branding** is a per-agent toggle under **Info & Appearance → Advanced Settings**. Turn it off and choose **Save Changes**. It requires a plan that includes Custom Branding — see [Plans](/account/plans).
   </Accordion>
 </AccordionGroup>
 
@@ -95,7 +95,7 @@ icon: wrench
   <Accordion title="Analytics shows no data">
     Confirm the GA4 property is selected (a connection can sit pending a property choice), then widen the date range. Panels say explicitly when a period recorded nothing.
   </Accordion>
-  <Accordion title="An integration tile shows Upgrade">
+  <Accordion title="An integration tile shows Upgrade to unlock">
     Your plan doesn't include it. Google Analytics shares the Search Console entitlement. See [Plans](/account/plans).
   </Accordion>
 </AccordionGroup>
@@ -104,7 +104,7 @@ icon: wrench
 
 <AccordionGroup>
   <Accordion title="Paid actions are blocked">
-    Your subscription is **payment due** or **expired**. Update your card and settle the outstanding invoice in [Subscription](/account/subscription).
+    Your subscription is **Payment Due** or **Expired**. Use the chip in the top bar — **Fix** opens the payment dialog, **Resubscribe** opens Plans — or go to [Subscription](/account/subscription).
   </Accordion>
   <Accordion title="I can't add a workspace or a team member">
     You're at your plan's limit. The control links to [Plans](/account/plans) — or shows **Limit reached** if you're already on the top plan.

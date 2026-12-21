@@ -1,0 +1,110 @@
+---
+title: Domain Overview
+description: Look up any domain's estimated Google traffic, the keywords it ranks for and the pages that earn that traffic.
+icon: magnifying-glass-chart
+---
+
+Domain Overview shows organic traffic, ranking keywords and top pages for any domain, from Google data. Look up your own site, a competitor or any other domain.
+
+<Frame>
+  <img src="/images/search/domain-overview.jpg" alt="Domain Overview lookup with the domain box, subdomain and country pickers, and recent lookups" />
+</Frame>
+
+## Looking up a domain
+
+<Steps>
+  <Step title="Enter a domain">
+    Type a domain into the search box, for example `botric.ai`. You can paste a full URL instead. Botric keeps only the domain and drops `www`.
+  </Step>
+  <Step title="Choose the scope">
+    **With subdomains** (the default) includes every subdomain. **Domain only** looks at the domain on its own.
+  </Step>
+  <Step title="Pick a country">
+    Results are for one country at a time. The picker starts on your workspace's target market when data covers it, and on the United States otherwise. Only countries with data are listed.
+  </Step>
+  <Step title="Choose Search">
+    A search usually takes 5–15 seconds.
+  </Step>
+</Steps>
+
+<Note>
+  Each search costs **100 credits**, shown under the search box. Searching the same domain and country again within 24 hours isn't charged. See [How credits work](/reference/credits).
+</Note>
+
+Your recent lookups appear as chips next to **Recent**, under the search box. Select a chip to load that domain again, or its **×** to remove it.
+
+## Reading the results
+
+The results card names the domain, the country and the scope. The data is Google organic data, refreshed weekly. Two headline numbers come first:
+
+- **Estimated organic traffic** — estimated visits per month from Google search.
+- **Organic keywords** — how many keywords the domain ranks for in Google.
+
+<Frame>
+  <img src="/images/search/domain-overview-results.jpg" alt="Domain Overview results with estimated organic traffic, organic keywords, keywords by position and top keywords by volume" />
+</Frame>
+
+Two charts follow:
+
+- **Keywords by position** — how many of those keywords rank in the **Top 10**, **11–20**, **21–30**, **31–50** and **50+**.
+- **Top keywords by volume** — the five keywords with the most searches per month, with the domain's rank for each.
+
+<Info>
+  If the domain doesn't rank for any tracked keyword in that country, you see **No Google rankings** instead of the charts and tables. Try another country or **With subdomains**. Below 50 ranking keywords, a **Limited data** notice warns that traffic estimates may be incomplete.
+</Info>
+
+## Top Keywords and Top Pages
+
+Under the charts, a table has two tabs. Both list 50 rows per page and start sorted by **Traffic**, highest first. Select a column heading to sort by it.
+
+**Top Keywords**
+
+| Column | What it shows |
+| --- | --- |
+| **Keyword** | The search term. |
+| **Rank** | The domain's position in Google for it. |
+| **Volume** | Searches per month. |
+| **Traffic** | Estimated monthly visits this keyword sends to the domain. |
+| **CPC** | Cost per click: the average price advertisers pay for one Google Ads click on this keyword, in USD. |
+| **URL** | The page that ranks. |
+| **Score** | Keyword difficulty from 0 to 100. Higher means harder to reach Google's top 10. Green is below 30, amber is 30–59 and red is 60 or more. |
+
+**Top Pages**
+
+| Column | What it shows |
+| --- | --- |
+| **Page** | The page on the domain. |
+| **Traffic** | Estimated monthly organic visits to this page. |
+| **Keywords** | How many keywords this page ranks for. |
+
+### Filtering
+
+Choose **Filters** to open **Refine results**:
+
+- **Include terms** and **Exclude terms** — comma-separated words. On Top Keywords these match keywords (for example `audit, checker, template`). On Top Pages they match page paths (for example `/blog, /pricing`).
+- **Min** and **Max** ranges — **Traffic**, **Volume**, **CPC (USD)**, **Score (KD)** and **Rank** on Top Keywords. **Traffic** and **Keywords** on Top Pages.
+
+Choose **Apply filters** to update the table, or **Clear all** to start again. You can use up to eight conditions at once. Each include or exclude term counts as one, each range counts as one, and **Domain only** uses up some of the budget too. The counter shows how many you've used.
+
+### Exporting
+
+**Export** works on the rows on the current page of the table:
+
+- **Export to Sheets** — copies the rows and opens a new Google Sheet for you to paste them into.
+- **Copy JSON** — copies the rows as JSON.
+- **Export CSV** and **Export Excel** — download a file.
+
+## Sharing a view
+
+The page address keeps the domain, country, scope, tab, sort order, page and filters. Copy it to share exactly what you're looking at. If the link opens within 24 hours of the last paid search for that domain, the results load by themselves. Otherwise, choose **Search** to load them, which costs credits again.
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="Site Audit" icon="globe" href="/search/site-audit">
+    Check your own site's technical health, page by page.
+  </Card>
+  <Card title="Competitors" icon="swords" href="/discoverability/competitors">
+    See how the domains you compete with show up in AI answers.
+  </Card>
+</CardGroup>

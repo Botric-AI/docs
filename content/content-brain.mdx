@@ -1,58 +1,79 @@
 ---
 title: Content Brain
-description: The context layer the Content Agent writes from — built from your audits, your visibility data and your market.
+description: What Blog Agent knows about your business before it writes — built inside Blog Agent from your Site Audit, AI Visibility and search data.
 icon: brain
 ---
 
-Before the Blog Agent writes anything, it builds a **Content Brain**: a consolidated understanding of your business, your market and your current performance. Everything the agent produces is grounded in it.
+Before Blog Agent can find ideas or write anything, it needs a **Content Brain**: what Botric knows about your business, your market and how your content is doing. Every idea and blog is based on it.
 
-{/* IMAGE: Content Brain build screen */}
+The Content Brain isn't a separate sidebar item. It lives inside **Blog Agent**. Until you've built one, Blog Agent opens on the **Wake up your Content Brain** screen. After that, it's a card at the bottom of Blog Agent's **Overview** tab.
 
-## The four signals
+<Frame>
+  <img src="/images/content/content-brain.jpg" alt="Content Brain card at the bottom of the Blog Agent Overview tab, with the Update Brain button" />
+</Frame>
 
-The Brain is assembled from up to four inputs. The build screen shows which are present.
+<Info>
+  **Before you start:** a completed [Site Audit](/search/site-audit) and [AI Visibility (GEO)](/discoverability/ai-visibility/overview) run. **Plan:** Bit, Byte or Infinity. The Content Agent isn't on Free. See [Plans](/account/plans).
+</Info>
 
-| Signal | Source | Contributes |
-| --- | --- | --- |
-| **Site Audit** | [Site Audit](/search/site-audit) | Technical health, on-page issues and crawlability of your pages |
-| **AI Visibility (GEO)** | [AI Visibility](/discoverability/ai-visibility/overview) | AI mentions, prompts, citations and content-coverage gaps |
-| **SERP Intelligence** | Run on demand | Keyword worthiness and platform gaps that sharpen your content |
-| **Search Console (GSC)** | [Integrations](/workspace/integrations) | Optional — real Google impressions and queries that further sharpen content |
+## The four sources
+
+The setup screen shows four source cards around the brain. Each card says **Required** or **Optional**, and shows **Connected** once that source is ready.
+
+| Source | Required? | What it adds | How to add it |
+| --- | --- | --- | --- |
+| **Site Audit** | Required | Your pages and their health | **Run** or **Open** takes you to [Site Audit](/search/site-audit) |
+| **AI Visibility (GEO)** | Required | Prompts you want AI to cite you for | **Run** or **Open** takes you to [AI Visibility](/discoverability/ai-visibility/overview) |
+| **SERP Intelligence** | Required on some plans, optional on others | Search demand for each topic idea | Choose **Run** on the card. It's available once AI Visibility has finished, and takes a few minutes |
+| **Search Console** | Optional | Real Google clicks and impressions | **Connect** takes you to [Integrations](/workspace/integrations) |
+
+**Build Content Brain** stays locked until every required source is connected. You also can't build while a SERP analysis is running, so wait for it to finish.
 
 <Note>
-  A completed **Site Audit** is required. GEO and SERP make the output substantially better; Search Console is optional but is the only signal that reflects real Google demand rather than modelled demand.
+  Search Console is optional, but it's the only source built on your site's real Google clicks and impressions.
 </Note>
 
 ## What the Brain knows
 
-It's organised into three views:
+On Blog Agent's **Overview** tab, choose **View context** (the eye icon) on the Content Brain card. The **Content Brain** window shows the version number and when it was last updated. It's organised into three tabs:
 
 - **My Business** — who you are, what you sell, how you position it.
 - **My Market** — who else competes, what your buyers ask, where the demand is.
 - **My Progress** — what you've published, what's working, what's still open.
 
+Two more tabs appear when they have something to show: **Search performance** when this version was built with Search Console data, and **Version history**, which lists every version with its status and date.
+
 ## Building it
 
 <Steps>
-  <Step title="Check your signals">
-    The setup screen lists each signal and whether it's ready. Run anything missing.
+  <Step title="Connect your sources">
+    On the **Wake up your Content Brain** screen, run or connect any required source that isn't ready yet.
   </Step>
-  <Step title="Set your content preferences">
-    Author name and content preferences shape tone and attribution. The author is pre-filled from your profile.
+  <Step title="Check the author">
+    The top of the screen shows **Written as** and your name, taken from your profile. To change it, choose **Edit** (or **Add author** if no name is set). You can add a name, designation, credential and profile URL, plus any terms and topics the agent should avoid.
   </Step>
   <Step title="Build">
-    The build runs through several stages with live progress. It takes a few minutes.
+    Choose **Build Content Brain**. The build runs through four steps: **Reading your site**, **Connecting AI visibility and search data**, **Writing your brand narrative** and **Finding your first blog topics**. It takes a few minutes, and you can leave the page while it runs.
   </Step>
-  <Step title="Discovery runs next">
-    On a first build, topic discovery is chained automatically so you land on a set of ideas rather than an empty page.
+  <Step title="Topic discovery runs next">
+    When the Brain is ready, Botric finds your first blog topics automatically. Discovery costs **20 credits**. If you have fewer than 20 credits, the Brain still builds and discovery is skipped. Add credits, then choose **Find blog ideas** in Blog Agent.
   </Step>
 </Steps>
 
 ## Rebuilding
 
-Rebuild after anything that changes your position: a fresh Site Audit, a new GEO run, a repositioning, or a batch of published content. The Brain reflects the signals as they were at build time.
+Rebuild after anything that changes your position: a fresh Site Audit, a new GEO run, a repositioning, or a batch of published content. The Brain reflects your data as it was when it was built.
 
-**View context** shows exactly what the current Brain contains, so you can judge whether it's stale.
+To rebuild, choose **Update Brain** on the Content Brain card, or **Rebuild new version** in the **View context** window. Both open **Build your Content Brain**:
+
+- **Authors** — at least one is required. Each has a name, plus an optional designation, credential and profile URL. **Add author** adds another.
+- **Avoid terms** and **Avoid topics** — words and subjects the agent should stay away from.
+
+Choose **Build Brain** to build a new version, or **Save preferences** to save your changes without building. The **Content preferences** button (the sliders icon) on the card opens the same window.
+
+Each build is a new version (v1, v2 and so on). Blog Agent stays usable while it runs, with a progress band at the top. Every rebuild also runs topic discovery again, at **20 credits**, to find new topics.
+
+**View context** shows exactly what the current Brain contains and when it was last updated, so you can judge whether it's stale.
 
 <Warning>
   A Brain built before your latest GEO run won't know about the gaps that run found. If your visibility data has moved meaningfully, rebuild before generating content.

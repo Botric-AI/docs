@@ -12,69 +12,63 @@ Your organization has one balance, made of two pools:
 
 | Pool | Refills | Expires |
 | --- | --- | --- |
-| **Plan credits** | At the start of each billing cycle | Yes — unused plan credits don't carry forward |
+| **Plan credits** | At the start of each billing cycle (a one-time grant of 800 on Free) | Yes — unused plan credits don't carry forward |
 | **Add-on credits** | When you buy a pack | No — they survive cycle resets |
 
 **Total available = plan credits remaining + all add-on packs remaining.**
 
-Spending draws from plan credits first, then add-on packs. That ordering is deliberate: it means the credits you paid extra for are the ones that survive the reset.
+Plan credits are used first, then add-on packs, oldest first. That ordering is deliberate: it means the credits you paid extra for are the ones that survive the reset.
+
+Add-on packs come in three sizes — 1,000 credits for $10, 2,000 for $20 and 10,000 for $100 — and need an active paid plan. See [Buying add-on credits](/account/credits#buying-add-on-credits).
 
 ## What costs what
 
-| Action | Unit | Notes |
+| Action | Cost | Notes |
 | --- | --- | --- |
-| Site Audit | Per run | Independent of page count |
-| GEO / AI Visibility | Per prompt | Billed on the full tracked cap plus add-on prompts |
-| Chat Agent | Per 200 messages | Charged in batches |
-| Topic discovery | 20 credits per run | Content Agent |
+| Site Audit | 100 credits per run | Independent of page count |
+| GEO / AI Visibility | 20 credits per prompt | Billed on the full tracked cap plus fixed prompts — see below |
+| Chat Agent | 100 credits per 200 messages | Charged in batches |
+| Page Agent | 200 credits per page | Refunded if the fix run fails |
+| Topic discovery | 20 credits per run | Content Brain, in Blog Agent |
 | Blog generation | 200 credits per blog | Refunded if generation fails |
 | Prompt Research | 20 credits per prompt | Maximum 10 prompts per run |
-| Creating a workspace | Site Audit + GEO cost | The first runs are triggered automatically |
+| [Domain Overview](/search/domain-overview) | 100 credits per search | The same domain and country isn't charged again for 24 hours |
+| [Ask](/workspace/ask) | Per question | Varies with the work the answer needs; each answer shows what it cost. Refunded if it fails |
+| Creating a workspace | Site Audit + GEO cost | The first runs are triggered automatically — see below |
 
-Per-unit prices for Site Audit, GEO and chat messages are shown live on the Credits page, since they can change.
+The Site Audit, GEO Agent and Chat Agent prices are also shown on [Settings → Credits](/account/credits#feature-costs), and can change. Other actions show their cost before you commit.
 
 ## The GEO billing rule
 
 This is the one that surprises people.
 
 <Warning>
-  A GEO run bills your plan's **full tracked-prompt cap plus every add-on prompt** — not the number of prompts currently in the list. Botric refills unlocked tracked slots to the cap on each run, so you're charged for the cap either way.
+  A GEO run bills your plan's **full tracked-prompt cap plus every fixed prompt** — not the number of prompts currently in the list. Botric refills unlocked tracked slots to the cap on each run, so you're charged for the cap either way.
 </Warning>
 
-Worked example, on a plan with a cap of 20 tracked prompts and 5 add-on slots filled:
+Worked example, on Byte (a cap of 20 tracked prompts) with all 5 add-on slots filled:
 
+```text
+(20 tracked + 5 add-on) × 20 credits per prompt = 500 credits per run
 ```
-25 prompts × per-prompt GEO rate = credits per run
-```
 
-The **Run Analysis** button shows the exact figure before you commit.
+Hover over **Run Analysis** to see the exact figure for your site before you run it.
 
-### Tracked prompt caps by plan
-
-| Plan | Tracked prompts per site |
-| --- | --- |
-| Free | 5 |
-| Bit | 10 |
-| Byte | 20 |
-| Infinity | 25 |
+Tracked caps and add-on slots for each plan are listed on [Plans → Tracked prompt caps](/account/plans#tracked-prompt-caps).
 
 ## Workspace creation
 
-Creating a workspace triggers a Site Audit and a GEO run, so it's charged as the sum of both. Onboarding shows the required amount and warns existing subscribers when their balance is short; the server enforces the limit regardless.
+Creating a workspace triggers a Site Audit and a GEO run, so it's charged as the sum of both: one Site Audit plus your plan's tracked-prompt cap at the GEO rate. On Byte, for example, that's 100 + (20 × 20) = 500 credits. Onboarding warns you if your balance is too low to create the workspace.
 
 ## Refunds
 
-A failed run is refunded automatically. You'll see the debit and the matching refund in your transaction history, and the item is marked as refunded in its own UI — a failed blog shows **Failed · refunded**.
+A failed run is refunded automatically. You'll see the charge and the matching refund in your [credit history](/account/credits#credit-history), and the item is marked as refunded where you ran it. A failed blog appears under **Couldn't finish** with *Your credits were refunded*, and a failed Page Agent fix shows **Failed · refunded**.
 
 ## When you run out
 
-Botric blocks the run before it starts and shows a dialog with:
+Botric blocks the run before it starts and shows **Not enough credits**: what the action requires and how many credits you're short. When you're creating a workspace, it also lists the first SEO audit and the AI Visibility (GEO) report separately.
 
-- What the action **requires**
-- What's **available**
-- The **shortfall**, broken down by component
-
-From there you can buy an add-on pack or upgrade. Nothing is charged partially — a run either has the credits it needs or doesn't start.
+Choose **Buy add-on credits** (active paid plans only) or **Upgrade plan**. Nothing is charged partially — a run either has the credits it needs or doesn't start.
 
 ## Budgeting
 
@@ -88,9 +82,11 @@ Ways to spend less:
 - Use [Prompt Research](/discoverability/prompt-research) to trial prompts instead of burning a tracked slot and a full run on a guess.
 - Re-run Site Audit after you've shipped a batch of fixes, not after each one.
 
+## Next steps
+
 <CardGroup cols={2}>
-  <Card title="Your credits" icon="coins" href="/account/credits">
-    Balance, history and top-ups.
+  <Card title="Credits" icon="coins" href="/account/credits">
+    Your balance, add-on packs and credit history.
   </Card>
   <Card title="Plans" icon="credit-card" href="/account/plans">
     Credit grants by tier.
